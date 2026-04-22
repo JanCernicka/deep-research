@@ -1,0 +1,56 @@
+Updated with new statistics on 12/28/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustsDouble BustsTriple BustsPerformanceTradingSee Also
+Busted Symmetrical Triangles: Summary
+Price can breakout of a symmetrical triangle in any direction. When price moves no more than 10%, reverses direction, and closes beyond the side opposite the breakout, it busts the chart pattern.
+For testing and safety, I used the top and bottom of the triangle as the price where a stockbuststhe triangle, not a trendline break. However, the first breakout still uses a trendline break.
+Symmetrical triangles with downward breakouts bust 48% of the time in bull markets. I'll discuss additional statistics inPerformance.
+Busted Symmetrical Triangles: Single Busts
+I show a chart of a single bustedsymmetrical trianglein Albemarle (ALB) on the daily scale. The symmetrical triangle is highlighted by red trendlines
+and price crosses the chart pattern from side to side, filling the white space and touching each trendline at least twice (five or more times for both trendlines, total, is best).
+Price breaks out of the triangle at A and drops to B. That move (from breakout to low) is less than 10% before price moves back into the chart pattern, pierces the top and closes at C above the
+top of the triangle (shown by the horizontal green line). When that happens, it busts the symmetrical triangle for the first time. Price continues moving up at least 10%, to D,
+completing the single busted triangle.
+For a single bust, look for:
+Price breaks out either upward or downward from an symmetrical triangle byclosingoutside of the trendline border. This occurs at A in the figure.Price must move no more than 10% before reversing (the move from A to B).For upward breakouts, price then closes below the bottom of the symmetrical triangle. For downward breakouts, price closes above the top of the symmetrical triangle (C).Price continues moving in the new direction by no more than 10% (the move up from the green line toward D).
+For the last point, 4, if price fails to move more than 10%, then it could be forming a double busted symmetrical triangle.
+More
+Busted Symmetrical Triangles: Double Busts
+The figure to the right shows an example of a double busted symmetrical triangle in Tredegar (TG).
+The triangle appears between the red lines. Price pokes its head out the top of the triangle, but that is too early in the chart pattern's development to matter. The breakout
+comes at A when price closes outside the pattern trendline boundaries. Price rises to B and then reverses, plunging to C. The move from the breakout price at A to B is less than
+10%.
+When price closes below the bottom green line, it busts the pattern for the first time. The move from the bottom green line to C is less than 10%, so we keep counting the number of busts.
+Price rebounds and moves up, closing above the top green line, busting the triangle for the second time. The move isn't over. It climbs to D, moving higher more than 10% above
+the top green line. That move (more than 10%) ends the search for the busted count. Thus, this pattern is a double busted triangle.
+For a double bust, look for these elements.
+Price busts a confirmed symmetrical triangle for the first time (point C in this figure).Price must move no more than 10% before reversing (the drop from the bottom green line to C).Price reverses direction again, closing either above the top or below the bottom of the triangle (The move from C to a close above the top trendline).Price moves more than 10% in the new direction. That is the move from the green line upward toward D.
+If price fails to move no more than 10% in the new direction, then it is a triple busted symmetrical triangle.
+More
+Busted Symmetrical Triangles: Triple Busts
+Fresh Del Monte Produce (FDP), pictured on the right, is an example of a triple busted symmetrical triangle.
+The triangle is outlined in red on the left of the chart. Price closes above the down-sloping trendline at A, staging an upward breakout. Price drifts up to B, but that move
+is less than 10% from the breakout price. Then the stock drops to C, busting the triangle for the first time. The drop below the bottom green line at C is less than 10%.
+Price moves up to D where it closes above the top green line (above the top of the triangle). This busts the triangle for the second time.
+The move from the green line to D is less than 10% before price reverses.
+Price drops to E. The drop is below the lower green line (the bottom of the triangle), busting it for the third time.
+If price were to continue dropping by more than 10% below the bottom green line, then the busting count would stop at three. This example continues to bust the triangle (not shown).
+For a triple (or more) busted symmetrical triangle, look for the following:
+Find a double busted symmetrical triangle except that price fails to move more than 10% after the second bust (the up and down moves to D in this example).Price reverses direction again and closes below the bottom or above the top of the chart pattern, busting it for a third time (E).If price fails to move by more than 10% before reversing and closing on the opposite side of the symmetrical triangle, additional up and down busted cycles may continue.
+More
+Busted Symmetrical Triangles: Performance
+Here's a few statistics from the book. This is for symmetrical triangles with downward breakouts (so they bust upward).
+48% of symmetrical triangles will bustOf those that bust...67% will single bust...6% will double bust...28% of them will triple bustSingle busted patterns will see price rise by 52% on averageNon-busted symmetrical triangles will see price rise by 34% on average
+Busted Symmetrical Triangles: Trading
+How could you trade a busted symmetrical triangle? The figure on the right gives an example.
+A symmetrical triangle appears in November 2010 in Headwaters (HW). Price breaks out downward from this pattern at A by closing outside of the bottom trendline (which is difficult
+to see in the figure) but quickly reverses.
+Price busts the triangle for the first time when price does not drop more than 10% below the breakout priceandit closes above the top of the triangle. That happens
+at B.
+In this example, price moves up to C before climbing off the chart.
+If you bought the stock the day after it closed above the top of the triangle (day after B), you would have received a fill at 4.25. Selling at the ultimate high in
+April 2011, at 6.41, would have made you 51%, not including commissions. That would represent a perfect trade.
+More
+-- Thomas Bulkowski

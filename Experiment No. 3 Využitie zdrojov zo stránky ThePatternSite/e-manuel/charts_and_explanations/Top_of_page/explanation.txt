@@ -1,0 +1,2 @@
+As explained in the example above, I used a target exit placed twice as high as the height of the downside weekly reversal pattern. I placed a stop loss a penny below the bottom of the pattern to help limit losses. 
+Tables 6 and 7 show results for bull markets with upward breakouts and an inbound upward price trend. I used 497 stocks in the test.

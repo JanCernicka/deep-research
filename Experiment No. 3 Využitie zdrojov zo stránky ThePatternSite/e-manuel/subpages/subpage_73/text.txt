@@ -1,0 +1,52 @@
+Updated with new statistics on 12/28/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustsDouble BustsTriple BustsPerformanceTradingSee Also.
+Busted Head-and-Shoulders Bottom: Summary
+A stock forms ahead-and-shoulders bottomwhich confirms as a valid pattern when price closes above the neckline or right armpit (depending on neckline slope).
+Price rises no more than 10% before dropping and closing below the bottom of the chart pattern. This busts the upward breakout.
+For busted patterns in bull markets, the average drop is 13. If you trade a single busted head-and-shoulders bottom, the average decline
+is 22%. Those are the results fromperfecttrades.
+Head-and-Shoulders Bottom: Single Busted
+The figure shows Stillwater Mining (SWC) on the daily scale, an example of a single busted head-and-shoulders bottom. Price breaks out upward from the chart pattern at A, but does not rise far. The
+stock tumbles to B where it closes below the bottom of the chart pattern (below the head). This busts the pattern.
+Price in this example recovers but does not exceed the top of the head-and-shoulders. Instead, price continues lower more than 10% below the bottom of the head-and-shoulders.
+That ends the bust counting at one.
+To identify a single busted head-and-shoulders bottom, look for:
+Price must confirm the head-and-shoulders bottom by closing above the neckline (down sloping necklines) or above the right armpit. That occurs at A in the figure.Price must rise no more than 10% above the neckline.Price then closes below the bottom of the head-and-shoulders bottom (B).Price continues dropping more than 10% without closing above the top of the head-and-shoulders.
+If price fails to drop more than 10% below the bottom of the head-and-shoulders bottom, then it could be forming a double bust.
+More
+Head-and-Shoulders Bottom: Double Busted
+I show a chart of MGE Energy (MGEE) on the daily scale. Price forms a head-and-shoulders bottom on the left side of the chart. Since the neckline, which normally connects
+the two armpits, slopes upward (not shown), I use a close above the right armpit to validate the chart pattern. That happens at A.
+Price eventually drops to B and closes below the head. This busts the head-and-shoulders bottom for the first time. Price drops less than 10% below the head before recovering
+and closing above the top of the chart pattern. That happens at C. Price eventually continues rising more than 10% above the top of the chart pattern.
+For a double bust, look for these elements.
+Price must confirm the head-and-shoulders bottom by closing above the neckline or right armpit (A).Price rises no more than 10% before reversing.Price closes below the bottom of the chart pattern (B). This busts the pattern for the first time.Price drops no more than 10% below the bottom of the head-and-shoulders bottom.Price closes above the top of the head-and-shoulders bottom. This busts the chart pattern for the second time (C).The stock rises more than 10% above the top of the head-and-shoulders bottom.
+A double busted head-and-shoulders bottom turns into a triple bust when the rise after the second bust is no more than 10% and price then closes below the bottom of the chart pattern.
+More
+Head-and-Shoulders Bottom: Triple Busts
+I show a picture of Monsanto (MON) on the daily scale. Since the neckline slopes downward (the diagonal blue line that looks black), a close above this line confirms the head-and-shoulders
+bottom as a valid chart pattern. That happens at A.
+Price does not rise much before collapsing and busting the chart pattern for the first time at B. Price drops little before zipping up to C, which is a close above the
+top of the chart pattern. This busts the head-and-shoulders bottom for the second time.
+Again, price rises no more than 10% before reversing and closing below the bottom of the chart pattern, at D. That busts the pattern for the third time. From there, I stop counting the busts.
+For a triple (or more) busted head-and-shoulders bottom, look for the following:
+Find a double busted head-and-shoulders bottom except that price fails to rise more than 10% after the second bust (the rise above the top red line at C). In this example, B is the first bust,
+and C is the second.Price closes below the bottom of the chart pattern, busting the pattern for the third time (D).Price may continue to bust the pattern if it crosses the pattern and then fails to move more than 10% above the top or below the bottom of the chart pattern. The busted count
+stops whenever the move is more than 10% above or below the head-and-shoulders bottom.
+More
+Busted Head-and-Shoulders Bottom: Performance
+Here's a few statistics from the book. This is for head-and-shoulders bottoms with upward breakouts (so they bust downward).
+16% of head-and-shoulders bottoms will bustOf those that bust...47% will single bust...36% will double bust...17% of them will triple bustSingle busted patterns will see price drop 22% on averageNon-busted head-and-shoulders bottoms (that is, head-and-shoulders tops) will see price drop by 16% on average
+Busted Head-and-Shoulders Bottom: Trading
+I show a picture of Metalico (MEA) on the daily scale. The head-and-shoulders bottom is shown with a blue neckline connecting the two armpits.
+Price confirms the chart pattern when it closes above the neckline at A. Price rises only to B before tumbling.
+When price closes below the bottom of the chart pattern, which I show as a horizontal blue line at C, it busts the chart pattern for the first time. Price continues lower to D and then
+on to E.
+If you place an order to short the stock a penny below the head, you would have entered the trade at 5.28. Since a straight-line run developed, placing an order to cover the
+short a penny above the prior candle's high would exit the stock at D, at 4.56 for a gain of almost 14%.
+If you were lucky enough to exit at E, the gain would have been 31%.
+-- Thomas Bulkowski
+More

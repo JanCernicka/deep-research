@@ -1,0 +1,5 @@
+The above chart shows all available data on the various indexes, ending 3/26/2010. I show the Dow utilities in green, the Dow transports in red, Dow industrials in blue,
+Nasdaq composite in pink, and S&P 500 in yellow. Values above 50 means the day closed higher; below 50 means lower closes predominated.For example, the utilities show Monday as having the most up days, at 54.3% of the total. The day with the fewest up closes over the Friday's close is Thursday, with only 48.6% closing
+higher.The following table picks out the highlights. I consider the best day to buy is when the index closes lower that day. You can buy in at a cheaper price. Columns above 50 have
+more higher than lower closes. Those are the best days to sell near the close.If you are a day trader, you might want to buy in at the market open and sell at the close on those days shown to post a higher close. For short sellers, do the reverse, sell at the open
+and cover at the close on those days more likely to post a lower close. That is just a general rule, of course, and market events will affect your strategy.

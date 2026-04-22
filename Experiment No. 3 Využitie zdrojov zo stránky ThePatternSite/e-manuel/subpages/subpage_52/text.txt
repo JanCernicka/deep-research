@@ -1,0 +1,37 @@
+Updated with trading lessons on 6/5/2024.
+A big W is a double bottom with tall sides. Price often confirms the double bottom and approaches the height of the left side trend start before retracing and forming a handle. 
+Once price completes the handle, the rise resumes.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+Other Examples
+Trading Lessons
+See Also
+A Big W chart pattern
+Big W: Important Bull Market Results
+Overall performance rank (1 is best): 11 out of 39
+Break even failure rate: 9%
+Average rise: 46%
+Throwback rate: 64%
+Percentage meeting price target: 74%
+The above numbers are based on more than 2,100 samples. See theglossaryfor definitions.
+Big W: Identification Guidelines
+CharacteristicDiscussionPrice trendDownward leading to the pattern.ShapeA big W shape with twin bottoms and tall sides.Reversal patternLook for a double bottom reversal pattern at the base of the big W.Tall sidesThe best performing big W chart patterns have tall, straight declines leading to the bottom of the big W.Rise between bottomsThe rise between the valleys of the double bottom is 10% to 20% or more.VolumeRecedes 69% of the time.Breakout ConfirmationThe pattern confirms as a valid one when price closes above the highest peak between the two bottoms.
+Big W: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak to the lowest valley (D-B) and then add the result to the 
+price of the peak high D). The result is the target price. The link to the left gives more information about the measure rule.BreakoutOccurs when price closes above the peak high (D).StallFor swing traders, buy at the double bottom low (E) and ride price upward to confirmation of the double bottom (the high between the two bottoms, D). Price often 
+	pauses there. If price drops below the low of the second bottom (E), exit the position immediately. If price confirms the double bottom, expect a rise approaching the left side high (A).Position tradersWait for confirmation of the double bottom before taking a position and be prepared to sell as the stock nears the 
+price of the left side high (the price at C approaches the price at A).
+Big W: Example
+The above figure shows an example of a big W chart pattern. Price begins its decline at A and reaches a low at B in just a few months. Price bounces and retraces to form
+a second low in September (C). TheEve & Adam double bottomconfirms as a valid chart pattern when price closes above the confirmation
+line, as shown. A pretty symmetrical triangle appears during October.
+More
+Other Big W ExamplesA big W trade in Hecla Mining.Big W: Trading LessonsI present the information in slider format, so be sure to click the left or right arrows to view another slide.Lessons SummarySlide 1. After an ABC correction ends, consider buying a motive wave up.Slide 2. A measured move down might see price retrace to the corrective phase before resuming the drop.Slide 3. Beware taking a position in a stock with a bad earnings surprise.Slide 4. Look for chart patterns and avoid bearish ones.1 / 4If you believe inElliott wave, then look for an ABC correction. After price advances in 5 waves (higher in this case), you'll see price drop, retrace, and drop again
+    as the red ABC lettering shows. After the ABC pattern ends, we see a Big W form. The belief is that you'll see price rise again in 5 or more waves. If that's true (I don't know if it is), then this setup 
+    is a high probability winner.The green circle outlines the ABC pattern.Next chart please.2 / 4In the chart pattern world, an ABC correction is called ameasured move down (MMD).In a MMD, price drops, retraces, and drops again. However, after the pattern completes,
+    look for a return to the corrective phase.Using letters, the measured move is ABCD. Leg CD is supposed to equal leg AB, but rarely does. The corrective phase is BC and it posed overhead resistance to an advance.In this example, the stock reversed in the corrective phase, causing a loss.Next chart please.3 / 4Here's an example of anevent patterncalled a bad earnings surprise. After the announcement of earnings, the market doesn't like the results and the stock gaps downward.
+    After a week to 10 days, you'll often see price bottom and start to rise. However, because earnings are so important, the stock may falter and reverse as in the case here, resulting in a losing trade.In other words, check news on the stock. If it's not good, then pick another stock.Next chart please.4 / 4Sometimes a chart screams that a pattern is forming. In this case, the chart pattern is ahead-and-shoulders top.I show the left shoulder and head. I drew a green line
+    to signal where to enter the trade, but already the potential head-and-shoulders was visible. I'd avoid the trade because of the bearish head-and-shoulders top.Indeed, a right shoulder formed and the stock returned to the level of the launch price.The end.❮❯-- Thomas BulkowskiSee AlsoThe Eve & Eve double bottom is the classic double bottom.What happens when a third bottom appears?Adam and Eve patterns.What are they and how can they help?Double bottoms, overview. Article explains the 4 varieties.The nature of bottoms.Finding the Market BottomSupport this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Any minute now I'll jump in with pointless observations.

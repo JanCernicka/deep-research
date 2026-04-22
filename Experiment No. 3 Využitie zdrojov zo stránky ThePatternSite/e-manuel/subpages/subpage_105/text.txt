@@ -1,0 +1,68 @@
+Trading lessons added 6/26/24.
+Ugly Double Bottoms: Summary
+Think of an ugly double bottom as a double bottom in which the second bottom is significantly higher than the first. Ugly double bottoms can help you time the entry when bottom fishing.
+The average rise is exactly the same as for all double bottoms (33.7% when compared to 1,452 double bottoms from 7/1991 to 11/2004) but the failure rate is worse, 8% (ugly double bottoms) versus 5% for 
+all double bottoms. The following statistics are based on a study of 562 patterns found in 100 stocks from July 1991 to July 1996. Discovered by Thomas N. Bulkowski in March 2006.
+$ $ $
+My book,Encyclopedia of Chart Patterns, 3rd Editiontakes an in-depth look at 63 chart and event patterns, including performance statistics. However,
+it does not include ugly double bottoms. I wonder why I left it out...
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Important ResultsIdentification GuidelinesTrading TipsTrading SetupExampleOther ExamplesTrading LessonsSee AlsoUgly Double Bottom Chart Pattern
+Ugly Double Bottoms: Important Bull Market Results
+Overall rank for up breakouts: 14.5 out of 23
+Break even failure rate: 8%
+Average rise: 34%
+Throwback rate: 59%
+Percentage meeting price target: 76%
+The above numbers are based on hundreds of perfect trades. See theglossaryfor definitions.
+Ugly Double Bottoms: Identification Guidelines
+CharacteristicDiscussionPrice trendDownward leading to the chart pattern. For best performance, choose patterns at the bottom of the downtrend, not as part of a congestion region in an uptrend.ShapeLooks like a double bottom with unequal bottoms. The second bottom should be at least 5% higher than the first, be similar in shape, and a consecutive
+                                    minor low (no intervening low).VolumeRecedes 81% of the timeBreakoutUpward when price rises above the highest high between the two bottoms.ConfirmationThe pattern confirms as a valid one when price closes above the peak between the two bottoms. If price does not close above the confirmation price then
+                                    it's not an ugly double bottom.
+As an example, consider the figure to the right. Points 1 and 2 show the two double bottoms after a price downtrend. The pattern becomes a true ugly double
+bottom when price closes above the horizontal blue line (the wordBuypoints to it in the figure).
+You may think that points A and B also form an ugly double bottom, but they do not. Price does not close above C (the highest 
+high between the two bottoms, shown as thegreenline) before making a new low at D. That is a very important distinction. 
+Pricemustrise above the highest high between the two bottoms to confirm the ugly double bottom as a valid chart pattern. Otherwise, you just have more squiggles on the price chart.
+More
+Ugly Double Bottoms: Trading Tips
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak (pointCin the Measure Rule figure to the right) to 
+the left bottom low (A) then multiply it by the above 'percentage meeting price target.' Add the difference
+to the breakout price (the price of the highest high between the two bottoms,C) to get a price target.Second LowThe second bottom (the right one,B, in the Measure Rule figure to the right) 
+should be at least 5% above the left one (A).TrendThe best performance comes from intermediate-term (3-6 months) downtrends leading to the chart pattern.BreakoutThe best performance comes from chart patterns that breakout within 3 days of completing the second bottom low.ReversalThe pattern acts as a reversal of the downtrend.Volume trendIf volume slopes downward, the pattern tends to perform better.Avoid yearly lowPatterns with breakouts within a third of the yearly low tend to under perform.ThrowbacksThrowbacks hurtperformance.
+More
+To improve performance, look for patterns with breakout day volume above the 30-day average and the bottom-to-bottom price difference of at least 5%. Ugly double bottoms
+qualifying show an average rise of 39% versus 34% for all ugly double bottoms.
+Ugly Double Bottoms: Trading Setup
+The figure to the right shows the preferred setup. The decline begins at point 1, usually several months before the ugly double bottom. 
+As price nears the ugly double bottom, it declines at a faster rate, usually forming a straight-line run that approximates 45 to 60 
+degrees (points 2 to 3). This is the blow-off stage and it usually lasts at least a month, often 6 weeks or so. The 
+panic selling ends at 3 and a bounce occurs which takes price back up to 4, forming the second bottom of an unconfirmed 
+ugly double bottom.
+After point 4, it should take just a few days (usually less than a week) for an upward breakout to occur in a strong 
+push upward on high volume. Price usually continues in a strong advance upward. If you see price rounding over and 
+closing below a trendline formed by joining points 3 and 4 and projected upward (thegreensell line), then consider 
+selling. Unless the trendline is unusually steep, a close below the trendline means the primary decline has work left 
+to do and price is going lower. Save your bucks and sell immediately. Otherwise, watch the rise and monitor the 3-4 
+trendline. Many times, price will break this trendline several months later when the rise ends. That's the time to sell.
+Ugly Double Bottoms: Example
+The above figure shows an example of an ugly double bottom chart pattern. Price moves nearly horizontally during
+October and into November and then takes a dive to the first low at1. A higher low
+occurs at2, forming the ugly double bottom, confirmed when price closes above the 
+blue confirmation line. A throwback occurs but it does not close below a line connecting bottoms1and2.
+More
+Other Ugly Double Bottom Examples
+An ugly double bottom trade in Charlotte Russe.Slider trading quiz.
+Ugly Double Bottoms: Trading Lessons
+I present the information in slider format, so be sure to click the left or right arrows to view another slide.
+Lessons Summary
+Slide 1. Gap down serves as a warning not to trade.Slide 2. Avoid multi-peak resistance.Slide 3. Buy signal: tall spike.Slide 4. Another multi-peak disaster.
+1 / 4This chart shows the stock gapping downward (at A) before the ugly double bottom forms. Should you take the trade? My answer was "no." Why? Because of the gap down. That happened on bad news (I'm assuming.
+    I didn't check but the market reacted to it by dropping). The stock recovered over the next three months before gapping down again. Because the spread was 3 months between the two gaps, the gaps could be due to
+    a bad earnings surprise. The stock never made it to the measure rule target before failing.Next chart please.2 / 4This is a trade I didn't take because of the multi-peak pattern. I underlined the peak in red (it's a head-and-shoulders top, too). The bottom of this pattern looks formidable from a resistance
+    perspective. As the chart shows, the stock moved up and reached the ultimate high (green dot) but fell short of the measure rule sell target. The stock eventually cratered for a loss.Next chart please.3 / 4This is a chart which shows a long tail (orspike, as it's called, circled). In this case, the downward plunge is bullish because the bulls drive price back up to close near the
+    top of the day's price range. It suggests bulls will remain in command. And they do, resulting in a winning trade.Next chart please.4 / 4This is another example of a multi-peak disaster. I circled the multi-peak in red but resistance to an upward move extends to the right as the horizontal red line shows. The stock hits that
+    resistance and tumbles to form the ugly double bottom. The stock climbs to the ultimate high (green dot) and then sinks. It does not reach the measure rule target.The end.❮❯
+-- Thomas Bulkowski

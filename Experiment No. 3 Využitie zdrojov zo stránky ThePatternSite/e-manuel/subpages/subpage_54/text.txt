@@ -1,0 +1,34 @@
+My book,Fundamental Analysis and Position Trading,
+shown on the left, devotes an entire chapter to book value.
+It covers hidden assets, limits of book value, investing using book value, effects of buybacks on book value, the price to book value ratio, as well as discussing complete tests of book value and in combination with other fundamental 
+analysis factors. If you use fundamentals in your trading, the book is amustread.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Summary
+Methodology
+Results
+Second Test
+See Also
+Price to Book Value: Summary
+Book value is a measure of a company's net worth. Some claim that the financial manipulations in recent years has made the measure obsolete, but others claim it still offers value
+when using fundamental analysis to analyze a company. I find it comforting when I discover a company is worth $20 per share, but sells for only $10.
+Value Line defines book value per share as "net worth (including intangible assets), less preferred stock at liquidating or redemption value, divided by common shares
+outstanding."
+A study of theprice to book value ratio shows that stocks having a low ratio outperform those with a high one 78% of the time. A low price to book 
+number means that the book value is high relative to the stock's price.
+A second test using almost 1,000 samples shows the same result, with stocks having price to book value ratios below the median beating the performance of those with ratios above the 
+median by almost two times.
+Price to Book Value: Methodology
+I used the Value Line investment survey and typed in their book value per share numbers to build a database of 178 stocks with data ranging from 12/30/1991 to 7/11/2008.
+After completing the database, I logged the close-to-close price change from 1 to 5 years out, looking 
+forward from the base year. The base year ranged from 1992 to 2006. Not all stocks covered the entire range.
+Years with no numbers were excluded. The price change measured from the close on the last trading day of each year.
+Years 2008 and later are not included since the year had not completed as of the time of this study.
+More
+Price to Book Value: ResultsThe following table shows the results of price to book value ratio (PBV) versus performance over time.Base YearPBVMedian PBV1 year2 years3 years4 years5 yearsSamples1992High2.02-0.3%-10.2%-2.0%8.6%14.2%34Low14.8%1.9%11.8%22.3%28.1%351993High1.81-18.6%-4.0%9.6%15.5%11.6%37Low-9.7%9.0%22.1%28.7%13.6%391994High1.6124.0%32.3%32.1%24.1%26.8%39Low20.7%38.6%47.6%21.1%21.1%401995High1.8540.4%37.0%17.2%21.5%22.6%42Low42.9%51.3%26.3%21.2%22.2%431996High2.5223.2%1.5%11.6%12.6%6.8%45Low42.5%14.8%9.8%11.7%13.7%451997High3.03-11.0%10.9%8.4%3.4%0.4%46Low-14.1%-7.0%1.0%4.0%1.0%471998High2.0742.8%7.0%6.1%-0.2%7.7%68Low26.4%25.1%15.1%9.8%16.2%681999High2.54-31.2%-14.1%-13.8%-4.8%-1.1%73Low20.3%13.4%5.7%13.6%19.6%732000High2.4-2.1%-8.0%2.6%7.3%9.6%75Low15.6%0.0%15.9%21.3%21.3%752001High2.26-14.8%6.5%10.4%11.0%11.8%76Low-10.0%12.1%20.8%22.8%25.2%762002High2.0132.4%26.9%21.8%19.1%17.3%78Low42.6%45.9%42.6%44.8%39.3%792003High2.3918.8%13.8%12.9%11.0%80Low30.3%27.2%28.4%24.8%802004High2.6318.7%15.6%17.7%83Low14.8%17.1%12.0%832005High2.798.6%11.4%86Low21.9%11.9%872006High3.0117.4%88Low-4.4%89Let's take an example using 2006. Stocks with a price to book value ratio above the median 3.01 had gains averaging 17.4% in 2007 compared
+to a loss of 4.4% for stocks with a price to book value ratio at or below the median. No more results appear for that row because the years had not ended when the study was done.
+There were 88 to 89 samples that qualified for the study.If you count the yearly performance of each entry when the price to book value ratio was above or below the median, you will find that stocks with a low price to book value ratio outperformed
+those with a high ratio 78% of the time (51/65).Price to Book Value: Second TestIn a second test, I compared stocks with price to book value ratios above and below the median of all stocks. The following table shows the results.Price/book value1 Year MoveSamplesOver 2.388.8%958Below or equal to 2.3815.7%951Using almost 1,000 samples, I found thatstocks with price to book value ratios below or equal to the median outperformed those with ratios above the 
+median from 1992 to 2007 on a 1 year basis. In other words, I computed each stock's price to book value ratio for 1992 and measured the price change from year end 1992 to year end 1993 
+and then moved to 1993 and started a new calculation, and so on until I ran out of data. Sorting the price to book value ratios and averaging the performance gave the results shown in the table.-- Thomas BulkowskiMoreSee AlsoReview other fundamental factors guiding price movement.Active value investing.A book review on value investing.Learn a technique that beats the market performance.Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Q: Why do men find it difficult to make eye contact? A: Because breasts don't have eyes.

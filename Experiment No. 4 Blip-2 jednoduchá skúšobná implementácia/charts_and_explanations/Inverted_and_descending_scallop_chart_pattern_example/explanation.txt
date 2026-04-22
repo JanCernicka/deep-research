@@ -1,0 +1,4 @@
+The above figure shows an example of an inverted and descending scallop chart pattern. Point A begins the inverted scallop pattern and price peaks at B and then trends down to C, 
+the end of the scallop. This one forms a handle, D, and that is quite common. Price resumes the downtrend after the handle completes.
+-- Thomas Bulkowski
+More

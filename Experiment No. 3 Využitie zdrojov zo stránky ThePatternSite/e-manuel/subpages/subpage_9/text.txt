@@ -1,0 +1,104 @@
+Released 2/26/2013. Updated with new performance information on 10/28/24.
+I found out about the inverted 3L-R pattern from an article inTraders.com(a printed magazine, not the website) and according to the author Paolo Pezzutti, it's based on the work 
+of Michael Harris.
+The article suggests using a 7% profit target and 7% stop loss, which I tested. I also tested placing a stop at the other end of the pattern (for a downward breakout, for example,
+it would be a penny above the pattern's highest high). One can infer that inverted 3L-R means the opposite of three lows and a reversal, which aptly describes the four-bar pattern 
+(three highs and a reversal).
+Important ResultsIdentification GuidelinesTrading TipsPerformance StatisticsPerformance and Failure RatesMeasure RuleTrading PerformanceTrading Performance with Pattern StopTrading ExampleTarget Exit, Stock PerformanceTarget Exit, ETF PerformanceTarget Exit, Crypto PerformanceSee AlsoInverted 3L-R
+Important Bull Market Results for Inverted 3L-R
+Overall performance rank (1 is best)**: 10/23
+Break even failure rate*: 46% (down breakouts)
+Average drop*: 6%
+Percentage meeting price target*: 45%
+The above numbers are based on hundreds of perfect trades as of 2/26/2013. See theglossaryfor definitions.
+* Based on the trend low, not the ultimate low. See text.
+** Based on the average drop compared to other small patterns with downward breakouts in a bull market
+Inverted 3L-R Identification Guidelines
+CharacteristicDiscussion4 barsThe pattern is composed of four bars, three highs and a reversal bar.Higher highsLook for two consecutively higher highs (using 3 bars) on the daily chart. It doesn't matter what the low prices of these bars look like, only that 
+each high is consecutively higher than the prior high.Lower lowThe last bar in the pattern has a low that is below the first bar in the pattern. It doesn't matter at what price the high is on this bar.
+Inverted 3L-R Trading Tips
+Trading TacticExplanationReversalThe pattern acts as a reversal pattern 52% of the time. In other words, the direction after the pattern completes is about random.Trade continuationsInverted 3L-Rs acting as continuations outperform those acting as reversals of the short-term trend. That means look for price to drop leading 
+into the inverted 3L-R (drops averaged 7% for continuations versus 6% for reversals). The trend was the same in bear markets (14% versus 13%, respectively).ShortShort at the open the day after the last bar in the pattern.Measure ruleThe Inverted 3L-R fulfills the measure rule 45% of the time (bull market). That is, measure the height of the pattern and subtract it from the low price to get a
+downward target.
+Inverted 3L-R Performance Statistics
+For the following statistics, I used 1,243 stocks, starting from December 1989 to February 2013, but few stocks covered the entire range. All stocks had a minimum price of $5.
+Since samples were so numerous, I chose one of every four patterns. 
+There were two bear markets in the 2000s (as determined by the S&P 500 index), from 3/24/2000 to 10/10/2002 and 10/12/2007 to 3/6/2009. 
+Everything outside of those dates represents a bull market.
+For each inverted 3L-R, I found where the trend started and when it ended. To find the trend peak or valley, I found the lowest valley and highest peak within plus or minus 10 days 
+(21 days total) each, before the inverted 3L-R and the same peak/valley test after the inverted 3L-R. The closest valley or peakbeforethe inverted 3L-R
+is where the trend began. The closest peak or valleyafterthe inverted 3L-R is where the trend ended. I compared the peak or valley to the average of the highest high and lowest 
+low price of the inverted 3L-R pattern.
+The 10-bar peak or valley number tends to find major turning points on the daily charts.
+I measured performance from the day after the pattern ended to the nearest trend peak or trend valley.
+Inverted 3L-R Performance and Failure Rates
+Table 1: Performance and Failure RatesMarket5% FailureAverageDropBull46%6%Bear29%14%
+Table 1lists the failure rates, sorted by market condition along with the average drop. Since the inverted 3L-R is supposed
+to act as a reversal of the upward trend, I assumed a downward breakout (downward move).
+A failure occurs when the stock fails to drop more than 5%.
+The failure rates may appear high, but that's typical for short-term patterns like the inverted 3L-R. The highest failures occur in a bull market: 46% fail
+to drop at least 5%. The average drop is just 6%.
+Inverted 3L-R Measure Rule
+Table 2: Measure Rule PerformanceMarketSuccessBull45%Bear53%
+Table 2shows how often the measure rule works. Use the measure rule to find an estimate of how far price is likely to drop.
+To do this, measure from the highest high to the lowest low in the pattern to get the height. Subtract the height from the lowest low to get the target.
+The best performance of the measure rule occurs in a bear market, with 53% of patterns reaching their target.
+Inverted 3L-R Trading Performance
+Table 3: Testing the Inverted 3L-RMarketBullBearNet profit/loss$(72.32)$52.46Wins44%52%Winning trades7,5382,565Average gain of winners$744.42$759.37Losses56%48%Losing trades9,7572,343Average loss($703.31)($721.43)Average hold time (calendar days)2514
+Table 3shows the performance based on 22,203 trades using $10 commissions per trade ($20 round trip), starting with $10,000 per trade. 
+No adjustments were made for interest, fees, slippage and so on.
+The results are sorted by bull or bear market. The trades used the same setup as listed inInverted 3L-R Performance Statistics.
+This test sold short a stock at the open the day after the pattern completed. If the opening price
+was unavailable (in my database, many from the 1990s were 0), then I assumed a penny below the bottom of the pattern as the entry price.
+A position was covered if the stock dropped at least 7% below the entry price. Again, if the opening price was lower than the target price, I used the open otherwise
+I used the target price. A stop was placed 7% above the entry price.
+For example, in a bull market, the net loss was $72.32 for all trades. The method won 44% of the time and there were 7,538 winning
+trades. The average gain of winning trades was $744.42.
+Fifty-six percent, or 9,757 trades were losers. They lost an average of $703.31.
+The average hold time was 25 calendar days.
+Notice how the gains and losses were pegged near 7%, which is how the test was setup.
+Inverted 3L-R Trading Performance With Pattern Stop
+Table 4: Testing the Inverted 3L-R with Pattern StopMarketBullBearNet profit/loss$(22.17)$39.84Wins34%47%Winning trades5,9032,295Average gain of winners$722.89$744.64Losses66%53%Losing trades11,4332,614Average loss($406.85)($578.95)Average hold time (calendar days)139
+Table 4shows the results of 22,246 trades, but this time, I used a penny above the top of the inverted 3L-R pattern as a stop instead of a 7% stop.
+For example, in a bull market the net loss was $22.17 for all trades. The method won 34% of the time and there were 5,903 winning trades. The average gain of winning trades was $722.89.
+Sixty-six percent, or 11,433 trades were losers. They lost an average of $406.85.
+The average hold time was 13 calendar days.
+When compared to the 7% stop method, placing a stop above the top of the pattern showed that losses dropped substantially, especially in a bull market.
+However, the win/loss ratio suffered and that impacted the net gain.
+Inverted 3L-R Trading Example
+The figure shows an inverted 3L-R pattern in 3M (MMM) on the daily scale.
+The Inverted 3L-R looks like the inset with three higher highs followed by a low below the first low in the inverted 3L-R.
+The four bar pattern ends the day before A. Sell short at the open at A, which is at a price of $91.92. The target is 7% below this, or $85.49.
+The stock drops and hits the sell target as shown in the chart, at B.
+A stop is placed 7% above the open, or 98.35 (not shown).
+If the pattern stop method were used, the red line at C, which is a penny above the top of the inverted 3L-R, would serve as the stop location.
+Inverted 3L-R: Target Exit, Stock Performance
+In the discussion that follows, I usetwice the height of the inverted 3L-R (added to the top of the 3LRi) as a price target to sell, and a stop loss order placed a penny below the patternto limit adverse moves.
+I show an example trade in 3D Systems (DDD) stock. Circled is the inverted 3L-R pattern. Price breaks out upward but it might be difficult to see on this chart. A stop placed a penny below the bottom of the 
+inverted 3L-R helps to limit losses, in theory. In this case, the stock breaks out upward and then declines, almost touching the stop loss order set a penny below the bottom of the pattern.
+However, the stock rebounds and rises to meet the sale target, shown.
+Testing
+As explained in the example above, I used a target exit placed twice the height of the pattern above the top of inverted 3L-R. I placed a stop loss order to trigger a penny below the bottom of the pattern. 
+For additional methodology details, see thelink.
+Tables 5, 6, and 7 show results for bull markets with upward breakouts and an inbound price trend either up or down. I used 497 stocks in the test.
+Table 5: Testing the inverted 3L-R in Stocks with Height ExitMetricInverted 3L-R inUp TrendUp TrendBenchmarkInverted 3L-R inDown TrendDown TrendBenchmarkTrades4,4725,7943,5045,187Average profit/loss per trade$74.81$88.58$91.06$100.27Win/loss ratio41%41%42%42%Average hold time (days)22262226Winning trades1,8312,3681,4702,154Average gain of winners9%9%9%10%Average hold time of winners (days)30363037Losing trades2,6413,4262,0343,033Average loss-5%-5%-5%-5%Average hold time of losers (days)19221823
+The results for the inverted 3L-R pattern show thatit doesn't beat the benchmark.Don't trade this pattern in a stock bull market (that is, after an upward breakout in a stock).
+Inverted 3L-R: Target Exit, ETF Performance
+I show a sample trade in iShares U.S. Aerospace & Defense ETF (exchange traded fund, ITA).
+The inverted 3L-R is circled in red. I placed a stop-loss order a penny below the pattern's low to protect against a big loss, and a buy stop a penny above the high to enter the trade quickly.
+The height of the pattern is the highest high minus the lowest low in the 4-bar pattern. Multiply that by two and add it to the pattern's high gives a price target for the setup. When price reaches the target, sell.
+As the chart shows, the ETF reached the target.
+Testing
+This is the same test as the prior one except I used 94 exchange traded funds (ETFs) instead of common stocks.
+Table 6: Testing the inverted 3L-R in ETFs with Height ExitMetricInverted 3L-R inUp TrendUp TrendBenchmarkInverted 3L-R inDown TrendDown TrendBenchmarkTrades2,7836,9261,8595,676Average profit/loss per trade$67.53$85.22$47.38$83.76Win/loss ratio43%44%42%43%Average hold time (days)20282028Winning trades1,2023,0187802,441Average gain of winners5%7%6%7%Average hold time of winners (days)27383044Losing trades1,5813,9081,0793,235Average loss-3%-4%-3%-4%Average hold time of losers (days)17221826
+Theperformance differences between the inverted 3L-R and the benchmark suggest this pattern isn't worth trading in ETFs.
+Inverted 3L-R: Target Exit, Crypto Performance
+This is an example trade in the cryptocurrency ATOM-USD on the daily scale. I highlight the inverted 3L-R pattern in the red circle.
+Entry is a penny above the top of the chart pattern with a buy-stop.
+A stop-loss order helps minimize the loss with a sell price of a penny below the bottom of the pattern. The two green lines show the approximate buy stop and stop-loss order locations.
+The currency broke out upward but was stopped out in mid June.
+Testing
+This is the same test as the prior one except I used 38 crypto currency stocks instead of common stocks.
+Table 7: Testing the inverted 3L-R in Crypto Currency with Height ExitMetricInverted 3L-R inUp TrendUp TrendBenchmarkInverted 3L-R inDown TrendDown TrendBenchmarkTrades120311162298Average profit/loss per trade$234.00$358.38$31.81$250.23Win/loss ratio47%53%37%47%Average hold time (days)11111111Winning trades5616660141Average gain of winners13%13%12%13%Average hold time of winners (days)911714Losing trades64145102157Average loss-7%-7%-7%-6%Average hold time of losers (days)1110109
+In both trend directions, the benchmark substantially outperforms the inverted 3L-R pattern.Don't trade crypto using the inverted 3L-R pattern.Note: The $31.81 gain in a downtrend is not a typo.
+-- Thomas Bulkowski

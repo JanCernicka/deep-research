@@ -1,0 +1,5 @@
+1 / 6
+This is a chart of the Dow utilities showing the percentage of closes each month. January, for example, shows an even number of up and down closes, on average (50% of each).
+The best time to buy is when the utility index is down for the month. That happens three times, in February, June, and November. Those three months have the fewest up closes.
+The best time to sell is in December, which closes higher 75% of the time.
+The next chart looks at the Dow transports.

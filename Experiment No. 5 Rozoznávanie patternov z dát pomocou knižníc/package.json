@@ -1,0 +1,10 @@
+{
+    "name": "project-root",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "concurrently \"cd backend && python backend.py\" \"cd FrontEnd\\my-app && npm run dev\""
+    },
+    "devDependencies": {
+        "concurrently": "^7.6.0"
+    }
+}

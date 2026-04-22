@@ -1,0 +1,6 @@
+The above figure shows an example of an ugly double bottom chart pattern. Price moves nearly horizontally during
+October and into November and then takes a dive to the first low at 1. A higher low
+occurs at 2, forming the ugly double bottom, confirmed when price closes above the 
+blue confirmation line. A throwback occurs but it does not close below a line connecting bottoms 1 and 2.
+
+More

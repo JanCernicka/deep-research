@@ -1,0 +1,20 @@
+This article discusses the various types of double bottom chart patterns. For more information about them, buy a copy of my book,Encyclopedia of Chart Patterns Second Edition,
+ shown on the right. Each variation has a chapter to itself.
+A double bottom pattern occurs when price drops to a low and forms a valley, rises, and then forms a second valley near or at the same price as the first one. The shape of the double bottom can
+vary from pattern to pattern.
+The chart shows the four types of double bottoms. Adam bottoms are narrow, often one-day price spikes. Eve bottoms are wider and more rounded looking. Eve bottoms may also contain
+price spikes, but they tend to be shorter and more numerous.
+Perhaps the best way to tell apart the various types of double bottoms is to ask if the two bottoms look similar or different. Similar means Adam & Adam or Eve & Eve. Different
+means Adam & Eve or Eve & Adam. Once you've figured that out, look at the height of the bottom. Adam bottoms tend to remain slender over the height whereas Eve bottoms
+tend to widen out.
+The figure shows a few statistics to help gauge performance. All four varieties perform similarly. The failure rate is a measure of how often price fails to rise at least 5%
+above the breakout price. The breakout price is the highest high between the two bottoms. Thus, the "break even failure rate," which I show, is an easy benchmark and that's why the
+numbers are so small, 4% or 5%.
+The average rise my cause your jaw to drop. It's a measure of the average rise from the breakout price to the ultimate high. The ultimate high is the highest high before
+price reverses trend. And that trend reversal means a drop of at least 20%. The numbers are based on hundreds of perfect trades, so your chance of duplicating such a rise on a consistent
+basis is probably zero.
+The Eve & Eve double bottom gives a trader the most bang for the buck. It has the smallest failure rate and the highest average rise. It's the best choice if you're going to
+trade double bottoms.
+-- Thomas Bulkowski
+More
+See AlsoConfirmation. How often does buying before confirmation work?Yes, you can improve trading results by buying before confirmation.Here's how.Double bottoms.Explains the various types.Double bottoms, Adam & AdamDouble bottoms, Adam & EveDouble bottoms, Eve & AdamDouble bottoms, Eve & EveDouble bottoms, uglyBusted chart patterns.The answer to profits?Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Xerox never comes up with anything original.

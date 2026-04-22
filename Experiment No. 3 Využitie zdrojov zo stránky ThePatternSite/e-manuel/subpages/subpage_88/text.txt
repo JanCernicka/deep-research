@@ -1,0 +1,28 @@
+I found the Chart pattern setup on the weekly scale (where it works best) when searching for ways to signal a sale from a long-term holding.I call it the CPSetup (chart pattern setup) since it is more than a chart pattern, but the real reason is I could not think of a better name for it.Please remember that all performance statistics in this article are from hundreds of perfect trades. Use them as comparisons to other chart patterns, not as indicators of how well you might do trading.First discovered in November 2015 by Thomas Bulkowski.Important ResultsIdentification GuidelinesTrading TipsExampleSee AlsoCPSetup
+CPSetup: Important Bull Market Results
+Overall performance rank (1 is best): Not ranked
+Break even failure rate: 6% (weekly: 3%)
+Average rise: 48% (weekly: 60%)
+Throwback rate: 57%
+Percentage meeting price target: 87% (weekly: 89%)
+The above numbers are based on hundreds of perfect trades. See theglossaryfor definitions.
+CPSetup: Identification Guidelines
+CharacteristicDiscussionComponents ABCE make up the CPSetupRiseLook for a long-term upward run leading to the start of the flat bottom (the median is 6 months from the trend start to the start of the chart pattern). In the picture to the right, 
+it's move A (I drew the trendline along the peaks for clarity).Flat bottomPrice forms a top, but the bottom of this pattern is flat with at least two touches of a horizontal (or nearly so) trendline. See B. This is an area of support.DipPrice drops at the end of the pattern, suggesting support has given way, leading to a downward move, C. This surprises traders who sell or sell short only to be fooled when the price rises.BreakoutThe dip is short lived before the stock rises and closes above the top of the chart pattern (a close above line E). When that happens, it breaks out upward and signals a buy. Line D shows the move upward
+after the breakout.ConfirmationThe stock mustcloseabove the top of the chart pattern or else you are just looking at squiggles on the price chart.
+CPSetup: Trading Tips
+The following tips for the CPSetup I found in my spreadsheet. It suggests ways to improve the selection of better performing patterns.
+I looked at 367 stocks and found 518 patterns on the daily scale and 213 on the weekly. The following is for the daily scale, as is most of this article.
+Trading TacticExplanationThe Measure RuleTrend startThe median time from the trend start to the start of the chart pattern is 178 calendar days. Patterns with shorter medians performed better with rises averaging 51% versus 44%, respectively.
+Presumably, you are entering the trade near the start of the trend, not near its end.RetraceAfter price pierces support, it drops a median of 4% below the bottom of that support (this is the drop from B to C in the adjacent figure). Patterns with larger drops perform better after an upward breakout (56% versus 40% average rise).StopA stop placed below B will trigger 19% of the time. Below C, means a 2% hit rate.Measure ruleMeasure the height of the chart pattern, from the top at E to the low at C (shown as vertical red line A). Add the height to E to get a target (shown as red line D). 
+Price reaches the target 87% of the time.
+CPSetup: Example
+The above chart shows two CPSetups on the daily chart. The first is in green, so let's talk about that one.
+The trend start is at A. If you don't know how to find the trend start, see theglossary.
+Price rises to E where the chart pattern begins. I'm not worried about the small peak (overshoot) before the start of the chart pattern. What's important is that B is flat, resting on support.
+Price drops to F, flushing out owners of the stock.
+The stock recovers and busts the downward breakout when it closes above the top of the chart pattern. That happens at G. This flushes out those traders that shorted the stock after the downward breakout.
+In this example, a throwback occurs at H.
+For the second CPSetup, the trend start is also at A. The pattern begins at B and ends at C. Price confirms the pattern when it gaps above the top of the chart pattern and closes there. The rise continues
+to D and beyond.
+-- Thomas Bulkowski

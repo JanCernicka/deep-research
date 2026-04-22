@@ -1,0 +1,4 @@
+This is an example trade in the cryptocurrency AAVE on the daily scale. I highlight the 3LR pattern in the red circle.
+Entry is a penny above the top of the chart pattern with a buy-stop.
+A stop-loss order helps minimize the loss with a sell price of a penny below the bottom of the pattern. The two green lines show the approximate buy stop and stop-loss order locations.
+The currency broke out upward and soared, far surpassing the target.

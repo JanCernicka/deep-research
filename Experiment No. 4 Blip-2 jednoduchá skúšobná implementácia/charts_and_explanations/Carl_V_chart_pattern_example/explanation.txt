@@ -1,0 +1,5 @@
+"Honestly, I rarely use the break-even stop once price goes beyond 50%: I have seen too often profit evaporate while, with the "last pivot low" thing, I at least get paid for my trade.
+On a day trade, if it is late in the day and I intend to quit my desk and price is above the 50% target, I will just take my profit and call it a day."For the exit, look at the chart on the right. He buys when price reaches the 25% line. In this example, price continues to rise above 50% but then retraces for a day. That's the pivot,
+a day when price makes a lower low and lower high before resuming the uptrend.
+In this example, he raises his stop from the breakeven price (near the 25% line) to a tick below the pivot low. When price drops to the pivot low (minus a tick), the stock's triggered and
+he's cashed out.If the trade goes well, here's what he does.

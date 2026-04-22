@@ -1,0 +1,5 @@
+The above figure shows an example of a dead-cat bounce.On July 5, 2001, a broker issued a report that said Amazon.com would beat the consensus estimate for earnings. It didn't. When Amazon.com announced earnings results
+on July 23, they were below expectations. Price gapped open and closed 25% lower. The next day, price made a lower low and then started a recovery. It bounced upward for about a week and
+then turned down. When price finally began a recovery, it had bottom 66% below the close the day before the earnings announcement.
+-- Thomas Bulkowski
+More

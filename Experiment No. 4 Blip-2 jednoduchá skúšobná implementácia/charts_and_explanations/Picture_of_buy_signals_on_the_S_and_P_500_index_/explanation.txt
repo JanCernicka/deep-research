@@ -1,0 +1,8 @@
+The figure above shows the entry signal as the tallest black bar near the bottom of the chart. These are the same entry signals as in the prior chart. The retracement exit is
+the lowest black bar, and the trend analysis index is the black bar that ends midway between those two. TAI is on (okay to sell) or off (hold longer) as a switch for the retracement sell signal. 
+For example, multiple entry signals occur at A (since the bar is wider than others of the same height). Notice that price is trending up at the start of the black bar.
+At B, the trend analysis index says it's okay to sell and it's likely that the retracement signal is also triggered but hidden by the taller black bar.
+Notice that B occurs when price drops.
+Entry at C occurs when price turns up and the exit comes at D when price drops. Notice that the retracement bar between C and D would have signaled an exit except for the trend analysis 
+index said not to sell. The trend analysis index works great by turning off the retracement sell in a rising price trend, but it also turns off retracement as price falls and that leads 
+to larger losses. I adjusted the parameters to limit those losses and tuned the setup for today's markets.

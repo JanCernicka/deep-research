@@ -1,0 +1,18 @@
+The picture on the right shows a version of the
+traditional
+bullish flakey pattern.
+I couldn't find any specific configuration for the pattern, just general pictures. I show all candles in shades of gray because of the lack of details. The candles could be white or black.
+The size of these candles, their color, their position in relation to each other may have been defined by someone, somewhere, but I couldn't find it. So the figure is a generic representation
+of the traditional bullish fakey.
+Candles 1 and 2 make up the
+inside day
+pattern. That is, candle 2 fits inside the high-low range of candle 1. You'll often see candle 1 as white and candle
+2 as black, but they can be either color.
+Candle 3 shows a strong downward
+thrust
+. Often this candle is portrayed as black (bearish, with a close below the day's open) and tall.
+Candle 4 is the reversal of the downward
+thrust
+. I write "thrust" for both candles 3 and 4 (instead of breakout) because of the lack of configuration details on the pattern. 
+Often this candle is portrayed as white and tall.
+Do NOT use this picture to define where the open-high-low-close prices should be in relation to the other candles. Again, I found no rules for that.

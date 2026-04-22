@@ -1,0 +1,13 @@
+obrazky z pdf, charty, ticker, od kedy do kedy je chart, extrahovat, nejako vymysliet ako vybrat grafy z knih a dat ich do formatu co vie citat gpt., z clanku ako robil fine tuning, encoding of chart
+
+
+kde najst graphs with labels
+
+idea: zacat s labels, z nich generovat grafy a tieto data potom pouzit na trening. alebo data parsing z nejakej databazy grafov
+
+
+softver na rozoznavanie patternov
+
+https://stooq.com/db/h/
+
+schabacher technical analysis pdf

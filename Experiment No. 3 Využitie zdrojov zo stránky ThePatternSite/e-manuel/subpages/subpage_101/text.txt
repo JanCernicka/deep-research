@@ -1,0 +1,49 @@
+On 9/18/2020, I decided to ignore volume shapes because it's too hard to apply the shape to various chart patterns consistently. Long chart patterns, for example, might be composed of
+several volume shapes with a mix of peaks and valleys. Perhaps a more refined (mechanical) or consistent way of categorizing the volume shapes might give better results.
+Volume Shapes: Summary
+Volume has in five distinct shapes but two types appear most often during the formation of chart patterns: U and dome. 
+The other shapes, up, down, and flat, I lump together as a random shape because they are rare. Think of the random volume shape as not U and not dome.
+Usually, the volume shape is obvious except in long chart patterns, such as rounding turns, which may have several volume shapes.
+Use the most recent volume shape (the volume shape closest to the breakout) as the determining pattern. At the end of this page is a table of patterns that don't have a volume preference.
+$ $ $
+My book,Encyclopedia of Chart Patterns Second Editionpictured on the left, takes an in-depth look at 63 chart and event patterns, including performance statistics.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+U-shaped volume
+Dome shaped volume
+Random shaped volume
+No Performance Difference
+See Also
+Volume Shapes: U-shaped
+Volume is higher at the ends
+                                    of the chart pattern than in the middle. Usually, the volume peaks correspond to 
+                                    price turning points in the chart pattern.
+                                    U-shaped volume has the most chart patterns in its list – 27. The following 
+                                    table shows which chart patterns do better
+                                    post breakout with U-shaped volume.
+Chart Patterns in a bull marketBig W, up and down breakoutsBroadening formation, right-angled and ascending, down breakoutsBroadening formation, right-angled and descending, up breakoutsBroadening tops, down breakoutsBroadening wedge, ascending, up breakoutsBroadening wedge, descending, down breakoutsBump-and-run reversal bottomsCup with handleDiamond tops, down breakouts (tie with dome-shape)Double bottoms, Eve & EveDouble tops, Adam & EveDouble tops, Eve & Eve (tied with random)Flags, down breakoutsHead-and-shoulders bottomsHead-and-shoulders bottoms, complex (tied with random)Head-and-shoulders topsHead-and-shoulders tops, complexIsland reversals, up breakoutsPennants, up or down breakoutsRounding tops, up or down breakoutsScallops, ascending, up breakoutsThree falling peaksThree rising valleysTriangles, ascending, down breakouts.Triangles, descending, up breakouts.Triangles, symmetrical, up breakouts (tied with dome shape)Triple topsWedges, rising, up breakouts
+More
+Volume Shapes: Domed
+Dome shaped volume is the
+                                    inverted version of the U-shape. Volume is higher in the middle of the chart 
+                                    pattern than at the ends. Dome shaped volume
+                                    has 17 patterns in its list, the smallest of the three shapes. The following table 
+                                    shows which chart patterns do better with
+                                    dome-shaped volume.
+Chart Patterns in a bull marketBroadening formation, right-angled and ascending, up breakoutsBroadening tops, up breakoutsDiamond bottoms, up breakoutsDiamond tops, down breakouts(tie with U-shape)Double bottoms, Adam &AdamDouble bottoms, Adam &EveDouble bottoms, Eve &AdamDouble tops, Eve & AdamIslands, long, up or down breakoutsRectangle tops, down breakoutsScallops, ascending, down breakoutsScallops, descending, up breakoutsTriangles, descending, down breakouts (tied with random shape)Triangles, symmetrical, up breakouts (tied with U shape)Triple bottomsWedges, falling, down breakouts (tied with random shape)Wedges, rising, down breakouts
+More
+Volume Shapes: Random
+A random volume shape is
+                                    one that is not domed and not U-shaped. It may be flat, inclined, declined, or just 
+                                    have a rugged appearance with no discernable
+                                    shape. The random volume shape has 20 entries in its list, second only to the U 
+                                    shape. The following chart patterns perform
+                                    better with a random volume shape.
+Chart Patterns in a bull marketBroadening bottoms, up or down breakoutsBroadening formation, right-angled and descending, down breakoutsBroadening wedge, descending, up breakoutsDiamond bottoms, down breakoutsDiamond tops, up breakoutsDouble tops, Adam & AdamDouble tops, Eve & Eve (tied with U-shape)Flags, up breakoutsFlags, high and tightHead-and-shoulders bottoms (tied with U-shape)Island reversals, down breakoutsRectangle bottoms, up or down breakoutsRectangle tops, up breakoutsRounding bottomsScallops, descending, down breakoutsTriangles, ascending, up breakouts.Triangles, descending, down breakouts (tied with dome shape)Triangles, symmetrical, down breakoutsWedges, falling, up breakoutsWedges, falling, down breakouts (tied with dome shape)
+More
+Volume Shapes: No Performance Difference
+The following chart patterns show no volume shape preference. That means performance is the same across all volume shapes.
+Chart Patterns in a bull marketBroadening wedge, ascending, down breakoutsBump-and-run reversal topsCup with handle, invertedScallops, ascending and invertedScallops, descending and inverted
+-- Thomas Bulkowski
+More

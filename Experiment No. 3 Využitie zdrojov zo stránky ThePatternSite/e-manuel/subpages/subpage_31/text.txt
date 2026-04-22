@@ -1,0 +1,33 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns,
+pictured on the right. That book gives a complete review of the chart pattern, compared to what is described below.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Overview
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Ascending Scallop: Overview
+Ascending scallops are arguably the most common chart pattern. They are mid-list performers.
+Important Bull Market Results for Ascending ScallopsOverall performance rank for up/down breakouts (1 is best): 20 out of 39/22 out of 36Break even failure rate for up/down breakouts: 11%/23%Average rise/decline: 42%/15%Throwback/pullback rate: 68%/64%Percentage meeting price target for up/down breakouts: 62%/29%The above numbers are based on more than 1,600 hundreds of perfect trades. See theglossaryfor definitions.Ascending Scallop
+Ascending Scallop: Identification Guidelines
+CharacteristicDiscussionPrice trendUpward leading to the chart pattern.ShapeThe chart pattern looks like the letter J. Find two peaks with a rounded valley in between and a higher right peak.NarrowingScallops tend to be wider near the start of a price trend than near the end.Breakout, confirmationA close above the highest high signals an upward breakout. Downward breakouts are a close below the pattern's low. A 
+breakout confirms the scallop as a valid chart pattern.
+More
+Ascending Scallop: Trading TipsConsult the associated figures on the right.Trading TacticExplanationThe Measure RuleScallop HandleMeasure ruleCompute the height from the highest peak (A) to the lowest valley in the pattern (B) and then multiply it by the 
+			above 'percentage meeting price target.' Add the difference to the highest peak (A) to get a price target for upward breakouts (C) or subtract it from the lowest valley 
+			(B) for downward breakouts to get a target price. The link to the left provides more information on the measure rule.HandleWhen price peaks on the right of the pattern, it often retraces, forming a handle or another scallop. When price bottoms, buy. The figure on the lower 
+			right shows an example.StopPlace a stop below the lowest valley (B in the figure to the upper right) if it's not too far away. The associate 
+			link provides more information about stop placement.Breakout volumeAscending scallops with heavy breakout volume outperform. The link to the left provides more information while 
+            thislinkprovides performance information.Yearly middleUpward breakouts from scallops in the middle third of the yearly price range do best. See the link to the 
+            left for more information.ThrowbackThrowbacks hurt post breakout performance. The link on the left defines a throwback and thislinkgives performance information.SeriesAscending scallops in a rising price trend tend to get shorter and narrower as the trend end approaches.MoreAscending Scallop: ExampleThe figure on the right shows an example of an ascending scallop chart pattern. Price bottoms at point
+A and then rises to B where it rounds downward to
+C.To calculate a price target, subtract the price of valley A from peak 
+B. That finds the height. Multiply the height by the 'percentage 
+meeting price target' from Important Bull Market Results table near the top of this page, and add the result to the
+price at B.Place a stop loss order a few pennies below C
+if the ascending scallop forms a handle. If no handle appears, a stop below A may be
+too far away, but consider it. Raise the stop as price rises.For downward breakouts, subtract the B-A height from A to get a lower target. Ignore targets less than zero.-- Thomas BulkowskiMoreSee AlsoTrading pattern pairs: Scallop, ascendingAscending scallops. Slider quiz!Have you found a rounding bottom instead?Cup with handles have a poor track record. Find out why.Ascending and inverted scallopsDescending and inverted scallopsDescending scallopsSupport this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰I'm paranoid! Stop following me!

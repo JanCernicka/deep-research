@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="author" content="Thomas N. Bulkowski" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <title>Inverted Dead-Cat Bounce</title>
+  <meta name="description" content="The inverted dead-cat bounce is an event pattern with a large 1-day price rise followed by a decline. Read more for trading tips and ID guidelines, written by internationally known author and trader Thomas Bulkowski." />
+  <meta name="keywords" content="dcb,inverted dead cat bounce,event patterns,bulkowski,dead cat bounce" />
+  <link rel="stylesheet" href="Buttons/stdtheme.css">
+
+<!-- This tells how big a new window should be. Needed for grid (B-Result.txt) window popups -->
+<script>
+      <!--//BEGIN Script
+      function new_window(url){
+      link = window.open(url,"Link","toolbar=0,location=0,directories=0,status=0,menubar=0,scrollbars=1,resizable=1,width=600,height=250");
+      }
+      //END Script-->
+</script>
+
+<!-- I added the auto ad code from google, 7/15/2022 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6340791105798510"
+     crossorigin="anonymous"></script>
+
+<!-- prevent image theft by limiting right mouse click -->
+<script>
+<!--
+function clickIE4(){
+	if (event.button==2){
+		return false;
+	}
+}
+
+function clickNS4(e){
+	if (document.layers||document.getElementById&&!document.all){
+		if (e.which==2||e.which==3){
+			return false;
+		}
+	}
+}
+
+if (document.layers){
+	document.captureEvents(Event.MOUSEDOWN);
+	document.onmousedown=clickNS4;
+}
+else if (document.all&&!document.getElementById){
+	document.onmousedown=clickIE4;
+}
+
+document.oncontextmenu=new Function("return false")
+// -->
+</script>
+
+
+</head>
+<body class="BlogPages">
+
+<!-- This file creates the menubar at screen top. It includes google search -->
+<div class="MenuBar" id="myTopNav">
+	<a href="http://thepatternsite.com/">Home</a>
+	<a href="/Blog.html">Blog</a>
+	<a href="/faq.html">FAQs</a>	
+		
+  <div class="SubNav" id="myTopNav1">  
+  	<button class="SubNavBtn">Chart<br>Patterns &dtrif;</button>	  <!-- You can try &diams; for the down arrow &dtrif; or &#8626; (bent down arrow) &#xf0d7; (caret down)-->
+    <div class="SubNav-content">
+    	<a href="/Busted.html">Busted</a>
+    	<a href="/chartpatterns.html">Index</a>
+    	<a href="/visualcpindex.html">Pic Index</a>
+    	<a href="/eventpatterns.html">Event</a>
+    	<a href="/CPIUpdate.html#PZT">Indicator</a>
+    	<a href="/rank.html">Rank</a>
+    	<a href="/SmallPatsList.html">Small</a>
+    	<a href="/uglypatterns.html">Ugly</a>    
+    </div>
+  </div> 
+  
+  <div class="SubNav" id="myTopNav2">
+    <button class="SubNavBtn">More<br>Patterns &dtrif;</button>
+    <div class="SubNav-content">
+    	<a href="/CandleEntry.html">Candle Index</a>
+    	<a href="/CandleVisual.html">Candle Pic Index</a>
+    	<a href="/Elliott.html">Elliott Wave</a>
+    	<a href="/volpatterns.html">Volume</a>
+    </div>
+  </div> 
+  
+  <div class="SubNav" id="myTopNav3">
+    <button class="SubNavBtn">Trading<br>Help &dtrif;</button>
+    <div class="SubNav-content">
+    	<a href="/mybooks.html">Books</a>
+    	<a href="/tradinghelp.html">Class</a>
+    	<a href="/quiz.html">Quizzes</a>
+    	<a href="/setups.html">Setups</a>
+    	<a href="/studies.html">Studies</a>
+    	<a href="/Traps.html">Traps</a>    	
+    	<a href="/Tutorials.html">Tutorials</a>
+    </div>
+  </div>
+
+  <div class="SubNav" id="myTopNav4">  
+  	<button class="SubNavBtn">Other &dtrif;</button>
+    <div class="SubNav-content">
+    	<a href="/about.html">About</a>
+    	<a href="/years.html">Forecast</a>
+    	<a href="/Fundamentals.html">Fundamentals</a>
+    	<a href="/glossary.html">Glossary</a>
+    	<a href="/scoring.html">Scoring</a>
+    	<a href="/sitemap.html">Site map</a>
+    	<a href="/PatternzNew.html">Software<br></a>
+    </div>    
+  </div>
+  
+  <a href="/WhatsNew.html">What's New</a>
+    
+  <div class="SubNav" id="myTopNav5">    
+   <table><tr><td>&nbsp;</td></tr><tr><td>
+<script async src="https://cse.google.com/cse.js?cx=6584be04ac899baac"></script>
+<div class="gcse-search"></div>
+   </td></tr></table>
+  </div>
+<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a> <!-- &#9776; is the hamburger icon code -->	 
+</div>
+
+
+
+<div class="desktop">
+<table class="grid" style="margin: auto;">
+<tr>
+<td class="grid"><div style="text-align: center; font-weight: bold;">As of 11/27/2024</div>
+<div>&nbsp;&nbsp;Indus: 44,722 <span style="color: red">-138.25&nbsp;-0.3%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Trans: 17,609 <span style="color: red">-88.01&nbsp;-0.5%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Utils: 1,079 <span style="color: red">-0.58&nbsp;-0.1%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Nasdaq: 19,060 <span style="color: red">-113.82&nbsp;-0.6%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;S&amp;P 500: 5,999 <span style="color: red">-22.89&nbsp;-0.4%&nbsp;&nbsp;</span></div>
+</td>
+<td class="grid"><div style="text-align: center; font-weight: bold;">YTD</div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+18.7%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+10.8%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+22.4%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+27.0%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+25.8%&nbsp;&nbsp;</span></div>
+</td>
+<td class="grid">
+<div style="text-align: center"><span style="color: green">&nbsp;&nbsp;<A HREF="javascript:new_window('https://thepatternsite.com/Updates/TTEXPLAN.HTM')"><span style="font-weight: bold;">Targets</span></a></span>&nbsp;&nbsp;&nbsp;&nbsp;<A HREF="javascript:new_window('https://thepatternsite.com/Updates/OVERVIEW.HTM')"><span style="font-weight: bold;">Overview:</span></a>&nbsp;<span style="font-weight: bold;">11/12/2024&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJI.HTM')">46,000</a> or 43,000 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJT.HTM')">18,000</a> or 16,600 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJU.HTM')">1,200</a> or 1,000 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^IXIC.HTM')">20,000</a> or 18,400 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^GSPC.HTM')">6,100</a> or 5,800 by 12/01/2024</div>
+</td></tr>
+<tr><td class="grid" colspan="3"><div style="text-align: center"><a href="https://thepatternsite.com/CPIUpdate.html">Chart Pattern Indicator</a>: <img alt="Arrows" width="45" height="9" src="https://thepatternsite.com/Buttons/Up3f.JPG"> on <A HREF="javascript:new_window('https://thepatternsite.com/Updates/CPIMSG.HTM')">11/20/24</a></div></td></tr></table></div>
+<div class="phone"><table class="grid" style="margin: auto;"><tr>
+<td class="grid"><div style="text-align: center; font-weight: bold;">As of 11/27/2024</div>
+<div>&nbsp;&nbsp;Indus: 44,722 <span style="color: red">-138.25&nbsp;-0.3%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Trans: 17,609 <span style="color: red">-88.01&nbsp;-0.5%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Utils: 1,079 <span style="color: red">-0.58&nbsp;-0.1%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;Nasdaq: 19,060 <span style="color: red">-113.82&nbsp;-0.6%&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;S&amp;P 500: 5,999 <span style="color: red">-22.89&nbsp;-0.4%&nbsp;&nbsp;</span></div>
+</td>
+<td class="grid"><div style="text-align: center; font-weight: bold;">YTD</div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+18.7%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+10.8%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+22.4%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+27.0%&nbsp;&nbsp;</span></div>
+<div class="DivAlignRt"><span style="color: green">&nbsp;+25.8%&nbsp;&nbsp;</span></div>
+</td></tr>
+<tr><td class="grid" colspan="2">
+
+<div style="text-align: center"><span style="color: green">&nbsp;&nbsp;<A HREF="javascript:new_window('https://thepatternsite.com/Updates/TTEXPLAN.HTM')"><span style="font-weight: bold;">Targets</span></a></span>&nbsp;&nbsp;&nbsp;&nbsp;<A HREF="javascript:new_window('https://thepatternsite.com/Updates/OVERVIEW.HTM')"><span style="font-weight: bold;">Overview:</span></a>&nbsp;<span style="font-weight: bold;">11/12/2024&nbsp;&nbsp;</span></div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJI.HTM')">46,000</a> or 43,000 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJT.HTM')">18,000</a> or 16,600 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^DJU.HTM')">1,200</a> or 1,000 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^IXIC.HTM')">20,000</a> or 18,400 by 12/01/2024</div>
+<div>&nbsp;&nbsp;<img alt="Up arrow" width="26" height="14" src="https://thepatternsite.com/images/UpArrow.JPG"><A HREF="javascript:new_window('https://thepatternsite.com/Updates/B-^GSPC.HTM')">6,100</a> or 5,800 by 12/01/2024</div>
+</td></tr>
+<tr><td class="grid" colspan="3"><div style="text-align: center"><a href="https://thepatternsite.com/CPIUpdate.html">Chart Pattern Indicator</a>: <img alt="Arrows" width="45" height="9" src="https://thepatternsite.com/Buttons/Up3f.JPG"> on <A HREF="javascript:new_window('https://thepatternsite.com/Updates/CPIMSG.HTM')">11/20/24</a></div></td></tr></table></div>
+
+
+<h1 class="Center">Bulkowski on the Inverted Dead-Cat Bounce Chart Pattern</h1>
+
+
+<p>For more information on this pattern, read 
+<a href="http://www.amazon.com/gp/product/0471668265/ref=as_li_qf_sp_asin_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0471668265&linkCode=as2&tag=bulkowskschar-20" target="_blank">Encyclopedia of Chart Patterns Second Edition<img alt="Encyclopedia of Chart Patterns 2nd Edition book." border="0" src="images/EOCP2e.jpg" align="right" vspace="5" hspace="15"></a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=bulkowskschar-20&l=as2&o=1&a=0471668265" width="81" height="110" border="0" alt="" style="border:none !important; margin:0px !important;" />,
+pictured on the right, pages 844 to 854. That chapter gives a complete review of the chart pattern, including tour, identification guidelines, focus on failures, performance statistics, trading tactics, and sample trade. Below is just a sliver of the information contained in the book.
+</p>
+<p>The inverted dead-cat bounce is the name for this event pattern. Price makes a dramatic rise, 
+from 5% to 20% or more, before declining at a more leisurely rate.</p>                        
+
+
+
+<DIV><a href="#IDCB1">Identification Guidelines</a></DIV>
+<DIV><a href="#IDCB2">Trading Tips</a></DIV>
+<DIV><a href="#IDCB3">Example</a></DIV>
+<DIV><a href="#OE">Other Examples</a></DIV>
+<DIV><a href="#SA">See Also</a></DIV>
+<p>&nbsp;</p>
+
+
+                        <p align="left"><img class="BlogResponsiveImgs" style="border: 1px solid black;" alt="Inverted dead cat bounce event pattern" width="177" height="182" src="images/idcb.jpg"></p>
+                        <div>Inverted Dead-Cat Bounce</div>
+
+                                    
+<a id="IDCB1"></a>
+<h2>Inverted Dead-Cat Bounce: Identification Guidelines</h2>
+
+<div style="overflow-x:auto;">
+<table class="BlogTableTiling MyTable">
+<tr><td class="Center" style="font-weight: bold;">Characteristic</td><td class="Center" style="font-weight: bold;">Discussion</td></tr>
+<tr><td>Price rise</td><td>Look for an event that causes price to jump at least 5% but it can be 20%, 50%, or even higher. Avoid those stocks with takeover rumors as they tend
+to stay high or move even higher.</td></tr>
+<tr><td>Higher high</td><td>Price typically moves higher the day following the event.</td></tr>
+<tr><td>Decline</td><td>After that, price tends to decline.</td></tr>
+</table></div>
+
+                                                                      
+
+<p><a href="#Top"><img alt="Top of page" src="images/Top.jpg" width="80" height="30" title="Top of page"></a>
+
+<a href="http://www.amazon.com/gp/product/0471668265/ref=as_li_qf_sp_asin_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0471668265&linkCode=as2&tag=bulkowskschar-20" target="_blank" title="Want more information on this chart pattern? Visit Amazon.com to buy the book, 'Encyclopedia of Chart Patterns, Second Edition'">More</a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=bulkowskschar-20&l=as2&o=1&a=0471668265" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+</p>
+
+
+
+<a id="IDCB2"></a>
+<h2>Inverted Dead-Cat Bounce: Trading Tips</h2>
+
+                                    <p>The following is based on
+                                    tens of thousands of samples covering both a bull and bear market. Since it uses 
+                                    averages, your results will vary. Trade it
+                                    appropriately for the situation. I have seen a number of cases in which price 
+                                    continues to climb after an event. Thus, a sale
+                                    after the initial price rise might cause you to miss a substantial upward move. 
+                                    Trade this one carefully.</p>
+                   
+
+<div style="overflow-x:auto;">
+<table class="BlogTableTiling MyTable">
+<tr><td class="Center" style="font-weight: bold;">Trading Tactic</td><td class="Center" style="font-weight: bold;">Explanation</td></tr>
+<tr><td>Measure</td><td>Measure the close-to-close price difference from the day before the event to the event day (the day price 
+shoots upward). Then match the percentage rise with the one in the left column below.</td></tr>
+<tr><td>5% rise</td><td>Sell the day after the initial rise. Buy back in during week 2 for a rise that lasts through week 4.</td></tr>
+<tr><td>10% rise</td><td>Sell the day after the initial rise. Price trends lower thereafter.</td></tr>
+<tr><td>15% rise</td><td>Sell the day after the initial rise. Price may bottom on day 3. Buy back in and hold until week 4 when price peaks.</td></tr>
+<tr><td>20% rise</td><td>Sell the day after the initial rise. Buy back on days 3 or 11 and sell early in week 2 or week 4. Price trends downward at the end of week 4.</td></tr>
+</table></div>
+
+
+<p><a href="#Top"><img alt="Top of page" src="images/Top.jpg" width="80" height="30" title="Top of page"></a>
+
+<a href="http://www.amazon.com/gp/product/0471668265/ref=as_li_qf_sp_asin_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0471668265&linkCode=as2&tag=bulkowskschar-20" target="_blank" title="Want more information on this chart pattern? Visit Amazon.com to buy the book, 'Encyclopedia of Chart Patterns, Second Edition'">More</a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=bulkowskschar-20&l=as2&o=1&a=0471668265" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+</p>
+
+
+
+
+<a id="IDCB3"></a>
+<h2>Inverted Dead-Cat Bounce: Example</h2>
+<p align="center"><img class="BlogResponsiveImgs" style="border: 1px solid black;" alt="Inverted dead-cat bounce event pattern example" width="456" height="430" src="images/idcbexample.jpg"></p>
+<p>The above figure shows an example of an inverted dead-cat bounce event pattern. Price soars by 28%, measured close 
+to close. The company reaffirmed earnings projections for the year and said earnings would be at the high end of the
+range. A broker downgraded the stock but that did not prevent price from jumping up. Price made a new high a day later
+and then started a slide back down. Price reached a high of 15 before dropping to a low of 9.95, a decline of over 33%.
+</p>
+
+
+<p>-- Thomas Bulkowski</p>
+
+
+<p><a href="#Top"><img alt="Top of page" src="images/Top.jpg" width="80" height="30" title="Top of page"></a>
+
+<a href="http://www.amazon.com/gp/product/0471668265/ref=as_li_qf_sp_asin_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0471668265&linkCode=as2&tag=bulkowskschar-20" target="_blank" title="Want more information on this chart pattern? Visit Amazon.com to buy the book, 'Encyclopedia of Chart Patterns, Second Edition'">More</a><img src="http://ir-na.amazon-adsystem.com/e/ir?t=bulkowskschar-20&l=as2&o=1&a=0471668265" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+</p>
+
+
+
+<a id="OE"></a>
+<h2>Inverted Dead-Cat Bounce: Other Examples</h2>
+<ul>
+<li><a href="CNOTrade.html">CNO 2.0</a>. I made 90% but it took 2 months.</li>
+<li><a href="CNO.html">CNO 1.0</a>. I made 110% in 6 days.</li>
+<li><a href="YRCW.html">YRC Worldwide</a>. I made 34% in 1 day.</li>
+<li><a href="WIRE.html">Inverted dead-cat bounce in WIRE as trade exit.</a></li>
+</ul>
+
+
+<a id="SA"></a>
+
+			<h2>See Also</h2>
+			<ul>
+<li><a href="TradingIDCB.html">Trading the inverted dead-cat bounce.</a> The most important event pattern every trader should know.</li>
+<li><a href="DCBRates.html#DCB14">Discover what industries have the most and fewest inverted dead-cat bounces.</a></li>
+<li><a href="earnsgood.html">A good earnings surprise shows a similar pattern, but it takes longer to unfold.</a></li>
+<li><a href="StocksDoubling.html">Stocks that double.</a> Discover what attributes they share.</li>
+<li><a href="ValueInvesting.html">Focus on fundamentals.</a> Picking stocks using fundamental analysis.</li>
+<LI><a href="PriceDoubling.html">Price doubles, then what?</a> Stocks that double or drop in half show surprising performance a year later.</LI>
+<LI><a href="mountain.html">Price mountains.</a> How long to recover after a price run-up and run-down?</LI>
+<li><a href="SwingRule.html">Swing rule.</a> A reliable way to predict price targets.</li>
+
+			</ul>
+	
+<div class="Bot">
+<p>&nbsp;</p>
+<p style="text-align: center;">Support this site! Clicking any of the books (below) takes you to
+<a target="_blank" href="https://www.amazon.com/gp/product/B0921PN8GW/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B0921PN8GW&linkCode=as2&tag=bulkowskschar-20&linkId=b3b2716989e90772390e6ef3bb000746">Amazon.com</a> If you buy ANYTHING while there, they pay for the referral. <br>Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."
+</p>
+
+
+<div style="overflow-x:auto;">
+<table class="BlogTableTiling">
+<tr><td class="Left" width="70%">
+  <div style="text-align: left;"><span style="font-size: 1.25em;">My Stock Market Books</span></div>
+      <div><a target="_blank" href="https://amzn.to/48WlT9T">Invest for Two-Comma Wealth</a></div>
+      <div><a target="_blank" href="https://amzn.to/3SZVxOv">Chart Patterns: After the Buy</a></div>
+<!--      <div><a target="_blank" href="https://amzn.to/49R3oof">Encyclopedia of Candlestick Charts</a></div> -->
+      <div><a target="_blank" href="https://amzn.to/3IidDWK">Encyclopedia of Chart Pattern, 3rd Edition</a></div>
+      <div><a target="_blank" href="https://amzn.to/49V1uTv">Fundamental Analysis and Position Trading</a></div>
+      <div><a target="_blank" href="https://amzn.to/48DW7Hs">Getting Started in Chart Patterns, 2nd Edition</a></div>
+      <div><a target="_blank" href="https://amzn.to/42XINwk">Swing and Day Trading</a></div>
+      <div><a target="_blank" href="https://amzn.to/3V11ld5">Trading Basics</a></div>                
+<!--      <div><a target="_blank" href="https://amzn.to/3T7fl2y">Trading Classic Chart Patterns</a></div>                -->
+</td><td class="Left" valign="top">
+      <div style="text-align: left;"><span style="font-size: 1.25em;">My Novels</span></div>
+      <div><a target="_blank" href="https://amzn.to/3P63el4">Bumper's Story</a></div>
+      <div><a target="_blank" href="https://amzn.to/3XQ17qG">Foresight</a></div>      
+      <div><a target="_blank" href="https://amzn.to/3TjbdO2">Head's Law</a></div>                
+      <div><a target="_blank" href="https://amzn.to/48DQLfp">Remember Me</a></div>
+</td></tr></table></div>
+
+
+<br>
+<div style="text-align: center;">
+	<div><a href="/Copyright.html">Copyright</a> &copy; 2005-2024 by Thomas N. Bulkowski. All rights reserved.</div>
+	<div>Disclaimer: You alone are responsible for your investment decisions. See <a href="/privacy.html">Privacy/Disclaimer</a> for more information.</div>
+	<div> Some pattern names are registered trademarks of their respective owners.</div>
+</div>
+
+
+<div class="BottomNav" id="BotNavbar"> 
+  <a href="https://thepatternsite.com/">Home</a>
+  <a href="/Advertisers.html">Advertise</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy.html">Privacy/Disclaimer</a>
+  <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="BottomNavFunction()">&#9776;</a> <!-- &#9776; is the hamburger icon code -->
+</div>
+</div>
+
+<script>
+/* Toggle between adding and removing the "responsive" class to the navbar when the user clicks on the icon */
+function BottomNavFunction() {
+  var x = document.getElementById("BotNavbar");
+  if (x.className === "BottomNav") {
+    x.className += " BotResponse";
+  } else {
+    x.className = "BottomNav";
+  }
+} 
+</script>
+
+ <script src="Buttons/MenuBar.js"></script>
+
+<p class="Center"><span style="font-size: 16px;">Disinformation is not as good as datinformation.<img alt="Smiley" width="15" height="18" src="images/smile.gif"></span></p>
+
+  </body>
+</html>

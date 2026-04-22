@@ -1,0 +1,59 @@
+Updated with new statistics 12/28/20.
+Information on busted chart patterns is discussed in the third edition of my book,Encyclopedia of Chart Patterns.
+I show a picture of the book on the right.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+SummarySingle BustsDouble BustsTriple BustsPerformanceTradingSee Also.
+Busted Descending Triangles: Summary
+Price can breakout of a descending triangle in any direction. When price moves no more than 10%, reverses direction, and closes beyond the side opposite the breakout, it busts the chart pattern.
+For testing, I used the top and bottom of the triangle as the price where a stock busts the triangle, not a trendline break.
+As one might imagine, a descending triangle with a downward breakout that busts results in a higher gain. The rise averages 40%. I'll discuss more statistics later.
+Busted Descending Triangles: Single Busts
+I show a chart of a single busted descending triangle in QLogic on the daily scale. The descending triangle is outlined with blue trendlines (which really look black on my 'puter).
+Price pierces the bottom trendline at A and confirms the chart pattern with an downward breakout. However, price does not drop far before it reverses.
+When price closes above the top of the triangle, which occurs at B
+(red line), it busts the downward breakout. If price continues to move higher by at least 10% above the red line, as in this case, then the chart pattern becomes a single
+busted descending triangle.
+For a single bust, look for:
+Price breaks out either upward or downward from a descending triangle byclosingoutside of the trendline border. This occurs at A in the figure.Price must move less than 10% before reversing.For upward breakouts, price then closes below the bottom of the descending triangle. For downward breakouts, price closes above the top of the descending triangle (B).Price continues moving in the new direction by more than 10%.
+For the last point, 4, if price fails to move more than 10%, then it could be forming a double busted descending triangle.
+More
+Busted Descending Triangles: Double Busts
+The figure to the right shows an example of a double busted descending triangle in Colgate-Palmolive (CL).
+The descending triangle forms between the two blue trendlines. This one has price closing above the down-sloping trendline for an upward breakout, at A. The upward
+move reverses and drops to B. When price closes below the bottom of the triangle, it busts the upward breakout for the first time. Price continues dropping, but not much --
+less than 10% below the bottom of the triangle.
+Then price makes a straight-line run up. When it closes above the highest peak in the descending triangle, it busts the chart pattern for the second time. That happens at C.
+Price continues rising (not all of the rise is shown) at least 10% above the red line (which highlights the highest peak in the pattern).
+For a double bust, look for these elements.
+Price busts a confirmed descending triangle for the first time (point B in this figure).Price must move less than 10% before reversing (the drop below B).Price reverses direction again, closing either above the top or below the bottom of the triangle, and price moves at least 10% in the new direction. That is the move from C, upward.
+If price fails to move more than 10% in the new direction, then it is a triple busted descending triangle.
+More
+Busted Descending Triangles: Triple Busts
+Intel, pictured on the right, is a good example of a triple busted descending triangle.
+The triangle is outlined in a thin blue line on the left of the chart. Price closes above the down-sloping trendline at A, making an upward breakout. Price drifts lower to B,
+busting the triangle for the first time, before reversing direction. The drop below the blue line at B is less than 10%.
+Price continues moving higher to C, where it closes above the red line (the top of the triangle). The move above the red line is less than 10% before price reverses, meaning price
+busted the triangle a second time.
+Price drops to D. The drop below the lower red line is still less than 10% before price reverses. The triangle busts for the third time.
+If price continues rising by more than 10% above the top red line, then the busting process would end at three busts. Otherwise, the stock can continue busting the triangle additional
+times by making tall swings above and below the chart pattern.
+For a triple (or more) busted descending triangle, look for the following:
+Find a double busted descending triangle except that price fails to move more than 10% after the second bust (the up and down moves to C in this example).Price reverses direction again and closes below the bottom or above the top of the chart pattern, busting it for a third time.If price fails to move by 10% or more before reversing and closing on the opposite side of the descending triangle, additional up and down busted cycles may continue.
+More
+Busted Descending Triangles: Performance
+Here's a few statistics from the book. This is for descending triangles with downward breakouts (so they bust upward) in bull markets, from 276 busted patterns found out of 650.
+42% of descending triangles will bustOf those that bust...71% will single bust...5% will double bust...24% of them will triple bustSingle busted patterns will see price rise by 54% on averageNon-busted descending triangles will see price rise by 38% on average
+Busted Descending Triangles: Trading
+How could you trade a busted descending triangle? The figure on the right gives an example.
+A descending triangle appears in December 2010 in Family Dollar (FDO). Price breaks out downward from this pattern at A then gaps upward two days later. To bust the triangle,
+I require price to close above the top
+of the triangle and that occurs at B. Even if you placed a buy order at a penny above the top of the triangle, it would not have done any good except getting you in at or near the
+opening price the day the stock gapped higher. Assuming a fill at the open, the buy order completed at 30.20.
+Price fades for several days until getting another boost and moving higher in a straight-line run up.
+Not shown, but the stock peaked in late May at 42.03, retraced to a low of 35.31 before another leg up to 51.81, eventually reaching a high of 56.92.
+If you traded this one perfectly and sold in May, you could have made 39%. If you closed your eyes and weathered the two large drops along the way, the gain to 56.92 in May 2011
+(oddly, the same day a year later) would be 88%
+More
+-- Thomas Bulkowski

@@ -1,0 +1,3 @@
+The chart above shows an example of the trend change method applied to downward price trends. Point A is the highest high on the chart (on the left half, that is), point B is 
+the lowest low. The trendline connecting the two does not cross prices until after point B. Point 1 is the trendline break. Point 2 is the retest and 3 is a close above the 
+high between points 1 and 2. Point 3 is where price changes trend.

@@ -1,0 +1,57 @@
+Updated with new statistics on 12/28/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustsDouble BustsTriple BustsPerformanceTradingSee Also.
+Busted Ascending Triangles: Summary
+Price can breakout of an ascending triangle in any direction. When price moves no more than 10%, reverses direction and closes beyond the side opposite the breakout, it busts the chart pattern.
+In a bull market, price averages a drop of 13% (upward breakout, downward bust) and 36% (downward breakout, upward bust), but can be much higher if it busts just once.
+Busted Ascending Triangles: Single Busts
+I show a chart of a busted ascending triangle in Bassett Furniture on the daily scale. The ascending triangle is outlined with red trendlines. Price pierces the top trendline
+at A and confirms the chart pattern with an upward breakout. However, price does not rise far before it reverses. When price closes below the bottom of the triangle, which occurs at B,
+it busts the upward breakout. If price continues to move lower by at least 10%, then the chart pattern becomes a single busted ascending triangle.
+For a single bust, look for:
+Price breaks out either upward or downward from an ascending triangle byclosingoutside of the trendline border. This occurs at A in the figure.Price must move less than 10% before reversing.For upward breakouts, price then closes below thebottomof the ascending triangle (B). For downward breakouts, price closes above thetopof the ascending triangle.Price continues moving in the new direction by at least 10%.
+For the last point, 4, if price fails to move more than 10%, then it could be forming a double busted ascending triangle.
+More
+Busted Ascending Triangles: Double Busts
+The figure to the right shows an example of a double busted ascending triangle in Oneok.
+The ascending triangle forms between the two red trendlines. This one has price closing below the up-sloping trendline for a downward breakout. At A, the downward
+move reverses and climbs to B. When price closes above the top of the triangle, it busts the downward breakout for the first time. Price continues climbing to E, which is
+less than 10% above the highest peak in the triangle.
+Then price tumbles. When it closes below the lowest valley in the ascending triangle, it busts the chart pattern for the second time. That happens at C. Notice that price
+continues at least 10% below the blue trendline (which shows the lowest valley in the pattern).
+For a double bust, look for these elements.
+Price busts a confirmed ascending triangle for the first time.Price must move less than 10% before reversing (the move from the red line at D to E, in this example).After an upward breakout, price closes below the bottom of the ascending triangle (C) or above the top after a downward breakout.Price then moves at least 10% in the new direction.
+If price fails to move at least 10% in the new direction, then it is a triple busted ascending triangle.
+More
+Busted Ascending Triangles: Triple Busts
+Exelon, pictured on the right, is a good example of a triple busted ascending triangle.
+The triangle is outlined in a thin blue line on the far left of the chart. To the right of A, price closes below the up-sloping trendline, constituting a breakout. Price drifts lower to B before
+reversing direction.
+When price closes above the top of the triangle at C, it busts the triangle for the first time. Price continues to move higher to D, but that move is less than 10% above the blue line.
+Price reverses and drops to E. Notice that E is below the red line which highlights the bottom of the ascending triangle. The drop from the red line to E is less than 10%. The D to E move
+busted the triangle for the second time.
+Then price stock reverses again and rises to G, closing above the blue line and busting the triangle for the third time. If price continues rising by at least 10% above
+the blue line, then the busting process would end at three busts. Otherwise, the stock can continue busting the triangle additional times by making tall swings above and below the chart pattern.
+For a triple (or more) busted ascending triangle, look for the following:
+Find a double busted ascending triangle except that price fails to move more than 10% after the second bust (the drop from the red line to E). In this example, C is the first bust,
+and E is the second.Price reverses direction again and closes below the bottom or above the top of the chart pattern, busting it for a third time.If price fails to move more than 10% before reversing and closing on the opposite side of the ascending triangle, additional up and down cycles may continue, busting the ascending triangle
+more than three times.
+More
+Busted Ascending Triangles: Performance
+Here's a few statistics from the book. This is for ascending triangles with downward breakouts (so they bust upward).
+46% of ascending triangles will bustOf those that bust...67% will single bust...5% will double bust...29% of them will triple bustSingle busted patterns will see price rise by 51% on averageNon-busted ascending triangles will see price rise by 43% on average
+Busted Ascending Triangles: Trading
+How could you trade a busted ascending triangle? The figure on the right gives an example.
+An ascending triangle appears in December 2010. Price breaks out downward from this pattern at A then curls upward. To bust the pattern, I require price to close above the top
+of the triangle and that occurs at C. However, if you placed a buy order at a penny above the top of the triangle, that would get you into the trade at B (34.00). If you waited for a close,
+then you would buy into the stock at the open the day after C (35.60)
+Waiting for a close above the top of the pattern before buying in the next day is the safer choice.
+Price climbed in a strong push higher, joining a market that was also making a straight-line run up.
+In late February, the market faltered, but the stock waited until March to weaken. Nevertheless, it too, tumbled and then moved sideways until finding firmer ground in May.
+After that, another strong push higher saw the stock reach D, at 41.58, about two weeks after the market peaked. Point D was the high-water mark for the stock. It returned to below
+30 within 5 months.
+If you traded this one perfectly, you could have made between 22% (buying at B) to 17% (entering at the open the day after C).
+More
+-- Thomas Bulkowski

@@ -1,0 +1,37 @@
+Statistics updated: 8/27/2020.
+My book,Encyclopedia of Chart Patterns Second Edition(pictured on the right),
+takes an in-depth look at the three falling peaks chart pattern. This formation appears often, not only in the stock market, but in other markets as well. It is a reliable performer that 
+shines in a bear market.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+The 3 falling peaks chart pattern sports three peaks, each successive one is below the prior one. When price closes below the lowest valley between the three peaks, it confirms the 
+three falling peaks chart pattern as valid.
+The first sign of a trend change from up to down begins with a lower peak, so this chart pattern can be used as an indicator of the start of a bear trend either
+in an individual stock or the entire market (when it occurs in an index or average). Unfortunately, waiting for the pattern to confirm before exiting a position may mean a loss or large profit
+give-back, so its use as a bear market indicator is not recommended. Nevertheless, if the pattern appears, it means to avoid long positions.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Important Bull Market Results for Three Falling Peaks
+Overall performance rank (1 is best): 21 out of 36Break even failure rate: 22%Average decline: 15%Pullback rate: 66%Percentage meeting price target: 23%The above numbers are based on 2,300 perfect trades. See theglossaryfor definitions.The Three Falling Peaks Chart Pattern
+More
+Three Falling Peaks Identification Guidelines
+CharacteristicDiscussionPrice trendUpward leading to the pattern then price trends downward.ShapeThree peaks, each one lower than the prior one.SymmetryEach peak should look similar to the others. If you select wide, thick peaks, they should all look that way. The peaks do NOT have to follow a trendline.ConfirmationThe pattern confirms as valid when price closes below the lowest valley in the pattern.
+Trading Tips for Three Falling Peaks
+Trading TacticExplanationMeasure RuleMeasure ruleReference the Measure Rule figure to the right. Compute the height from highest peak (1) to lowest valley (2) then multiply it by the above 'percentage 
+		meeting price target.' Subtract the result from the lowest valley (2) in the pattern to get a price target (3). The link highlighted on the left provides 
+		more information on the measure rule.Valley shortReference theValley Shortfigure to the right. For aggressive traders: If the first valley (pointA, between peaks 1 and 2) is below the second (pointBbetween peaks 2 and 3), use the second valley (B) as the confirmation price, not the lowest valley (A).StopPlace a stop slightly above the most recent minor high (point 3) in the three falling peaks chart pattern. If you are unfamiliar with stop placement, click the link to the left.CoverIf price rises above any of the peaks, then cover the short.Valley ShortPullbacksPullbacks hurt performance. The link to the left provides more information about pullbacks and thislinkprovides performance.
+More
+Three Falling Peaks Example
+The above figure shows an example of the three falling peaks chart pattern. Peaks 1, 2, and 3 mark the three peaks of
+the chart pattern. Point 4 is the confirmation price, the price at which squiggles on the stock chart become a three falling
+peaks chart pattern.
+Taking the height from peak 1 (the highest high in the three falling peaks chart pattern) and valley 4 (the lowest
+low between the three peaks), multiplying it by 23% (thepercentage meeting price targetfrom Important Bull Market
+Results table) gives a target of about 77. When the stock opened after the company issued anearnings warning, price gapped lower and reached the target the same day. Basing a new target on the full height (point 1 minus point 4, subtracted
+from point 4) gives a target of about 69. The stock reached that target within the month.
+-- Thomas Bulkowski
+More

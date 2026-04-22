@@ -1,0 +1,26 @@
+Statistics updated on 8/27/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns,
+pictured on the right. The book gives a complete review of the chart pattern, including tour, identification guidelines, focus on failures, performance statistics, trading tactics, and sample trade. Below is just a sliver of the information contained in the book.
+Inverted and descending scallops are robust performers in bull markets. Once the downward trend ends - if you can tell when that occurs - then buy and ride the 
+new uptrend. Discovered by Thomas Bulkowski in mid 2004, but others may have found them sooner.
+Important ResultsIdentification GuidelinesTrading TipsExampleSee AlsoInverted and Descending Scallop
+Inverted and Descending Scallops: Important Bull Market Results
+Overall performance rank (1 is best): 9 out of 39/10 out of 36
+Break even failure rate (up/down breakouts): 16%/17%
+Average rise/decline: 47%/16%
+Throwback/pullback rate: 58%/66%
+Percentage meeting price target (up/down breakouts): 62%/29%
+The above numbers are based on more than 1,500 perfect trades. See theglossaryfor definitions.
+Inverted and Descending Scallops: Identification Guidelines
+CharacteristicDiscussionPrice trendUsually downward leading to the scallop or at bearish turning points.ShapeLooks line an inverted J.Smooth topLook for a rounded top, not V-shaped, but be flexible.Down moveFrom the start of the pattern (point A in the above chart) to its high (B) averages 56% of the following down move from highest peak (B) to scallop end (C, the lowest valley).EndsBoth the scallop start and end should form at price turning points.ProportionThe height and width of the scallop should look proportional.ConfirmationThe scallop confirms as valid when price closes below the lowest valley in the pattern without first closing above the scallop's peak.
+More
+Inverted and Descending Scallops: Trading Tips
+Trading TacticExplanationMeasure ruleCompute the height from highest peak (point B in the Measure Rule chart to the right) to lowest valley (C) then multiply
+			 it by the above 'percentage meeting price target.' Subtract the result from the lowest valley in the pattern (C) to get a price target for a downward breakout. Add the height
+			 to the top of the pattern for an upward breakout.ShortFor downward breakouts, short the stock when price closes below the lowest valley in the pattern (C in the Measure Rule figure to the right).CoverIf price retraces (rises) 67% of the decline from B to C in the Measure Rule figure to the right, then cover the short.Volume trendScallops with upward breakouts and a rising volume trendperformbest.ConfirmationWait for confirmation before placing a trade.HeightTall scallopsperformbetter than short ones.TrendScallops get narrower and shorter the lower they appear in a price trend.ThrowbacksThrowbacks hurtperformance.The Measure Rule
+More
+Inverted and Descending Scallops: Example
+The above figure shows an example of an inverted and descending scallop chart pattern. Point A begins the inverted scallop pattern and price peaks at B and then trends down to C, 
+the end of the scallop. This one forms a handle, D, and that is quite common. Price resumes the downtrend after the handle completes.
+-- Thomas Bulkowski
+More

@@ -1,0 +1,26 @@
+Statistics updated on 8/28/2020.
+Identification guidelines for the bullish butterfly use Fibonacci ratios to locate the turning points. In the tests performed and discussed below, I used publicly available information
+to identify the Fibonacci ratios and applied them in a manner that I believe is correct. Additional guidelines may allow you to tune the performance of the chart pattern 
+so that it makes for a better trading vehicle.
+Important ResultsIdentification GuidelinesTrading TipsTrading ExampleSee AlsoBullish Butterfly
+Important Results for Bullish Butterfly
+Overall performance rank (1 is best): 2 out of 5 (versus other Fibonacci patterns, only)
+Break even failure rate: 11%
+Average rise: 40%
+Percentage turning at point D: 91%
+The above numbers are based on just over 700 perfect trades in bull markets only. See theglossaryfor definitions.
+Bullish Butterfly Identification Guidelines
+See the below table and associated figure.
+CharacteristicDiscussionThe Bullish Butterfly RetracesXABPrice rises from X (see figure on the right, not drawn to scale) to peak at A and retraces 78.6% to B.ABCAnother retrace occurs as price rises from B to C. The Fibonacci ratios which apply are shown in the figure as CB/AB.BCDThe extension CD as a percentage of CB covers the ratios shown (see CD/CB).AD/AXThe final leg of the pattern sees price drop from peak C to valley D. The AD move measures 127% of AX.
+Bullish Butterfly Trading Tips
+Trading TacticExplanationFibonacciUse the length of AX to help predict the price at which the stock will turn at D. AD should be 1.27 times as long as AX.Go longOnce price turns at D, buy the stock. Price may continue dropping below D but that happens just 9% of the time.StopIf price closes below D, then exit the trade.Measure RuleAfter price turns at D, I found price rises to A 39% of the time, to B 79% of the time, and to C 49% of the time.
+Bullish Butterfly Trading Example
+Let's take a look at a trading example.
+I show the butterfly on the daily chart of LSB Industries. X has a low of 7.64, A peaks at 9.93, B has a range of 8.49 to 8.08, C has a range of 9.70 to 9.05 and D has a range of 7.80 to 7.03.
+Using these numbers, the AB/AX retrace ranges from 63% to 81%, depending if you use the high or low at B. The 78.6% Fibonacci ratio rests near the high end of that range, so I consider it a
+valid turning point.
+Similarly, the CB/AB retrace ranges between 52% and 88%, depending on the high/low value of C. Three of the Fibonacci ratios (61.8%, 70.7%, and 78.6%) are within the high/low range.
+The CD/CB extension ranges between 117% and 165% (using high/low values of D), comfortably snuggling in the Fibonacci ratio of 161.8%
+Lastly, the AD/AX extension measures between 93% and 127%, depending on the high/low choice of D. However, I use a 3 percentage point window (3% above or below) for this last ratio (because it's an exact match), so a Fibonacci ratio of 127% works anyway.
+The stock peaks at H (the ultimate high after which price drops at least 20% or closes below the bottom of the pattern), at a price of 11.70 for a rise above D of 66%.
+-- Thomas Bulkowski

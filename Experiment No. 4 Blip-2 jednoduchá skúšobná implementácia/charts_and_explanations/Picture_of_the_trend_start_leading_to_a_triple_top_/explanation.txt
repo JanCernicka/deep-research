@@ -1,0 +1,11 @@
+The glossary defines the trend start as: "Where the price trend begins, as measured from a major price turning point. To determine 
+the trend start, look backward in time for the lowest low followed by a rise of at least 20%, or the highest high followed by a decline of at least 20%. Those turning points, the lowest low 
+or highest high, represent where the trend starts. Whether to search for the lowest low or highest high, I use whichever drops below or rises above the bottom/top of the chart pattern first."
+The chart shows how to make this work.Begin with a busted triple top ABC. From the top of peak A, look to the left for a trend change -- price should either drop from a peak or rise from a valley by at least 20%.
+In this example, looking backward in time, the trend start began with a low price and the stock climbed at least 20% before that low. The 20% rise is not the distance from
+the trend start to peak A. Rather it is the rise from the trend start to D.
+Price need not look like this V-shaped turn, from trending down to up leading
+to the start of the triple top. If you imagine everything to the left of peak A as inverted, the stock climbs by 20%, peaks, and then slides downward into the triple top. The peak
+is where the trend starts. In this drawing, the valley is where the trend starts.Once you find the trend start, the time from that point to the first peak should be less than 100 days or about 3 months.
+More
+-- Thomas Bulkowski

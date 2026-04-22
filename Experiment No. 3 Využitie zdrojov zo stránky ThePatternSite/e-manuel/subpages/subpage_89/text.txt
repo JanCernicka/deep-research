@@ -1,0 +1,29 @@
+Lessons added 3/27/24.
+For more information on this pattern, readEncyclopedia of Chart Pattern, 3rd Edition. The associated chapter gives a complete review of the chart pattern, compared to what is described below.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+Trading Lesson
+See Also
+Cup-with-Handle
+Cup with Handle: Important Bull Market Results
+Overall performance rank (1 is best): 3 out of 39
+Break even failure rate: 5%
+Average rise: 54%
+Throwback rate: 62%
+Percentage meeting price target: 61%
+The above numbers are based on 913 perfect trades. See theglossaryfor definitions.
+Cup with Handle: Identification Guidelines
+CharacteristicDiscussionPrice trendPrice rises into the start of the cup.ShapeA rounded turn that looks like a cup with a handle on the right.U-shaped cupThe cup should be U-shaped, not V-shaped.HandleThe cup must have a handle on the right.Cup durationFrom 7 to 65 weeksHandle1 week minimum with no maximum, forming in the upper half of the cup.CupCup rims should be near the same price level but be flexible.
+MoreCup with Handle: Trading TipsConsult the associated figure on the right.Trading TacticExplanationThe Measure RuleMeasure ruleMeasure the height from the right cup lip (A) to the lowest valley 
+(B) then multiply by the above 'percentage meeting price target.' Add the result to the breakout price 
+(A) to get a target.Inner cupCups often form within cups (points1and2), so trade the 
+inner cup when price rises above the handle (the dashedgreenline at point3).TrendlineIf possible, draw a down-sloping trendline along the handle peaks. A close above the trendline signals an early buy. I show this as the blue
+line extending down from pointAon the chart to the right.BuyBuy when price closes above the right cup rim (pointA, and the top horizontalredline).StopThe handle low (pointC) is a good place to put a stop. Raise the stop as price rises.ThrowbacksThrowbacks hurtperformance.Short handleStocks with handles shorter than the median 22 days show superior post breakout performance.Cup with Handle: ExampleThe figure on the right shows an example of a cup with handle chart pattern. The rise leading to the cup with handle begins 
+atCand reaches the left cup lip at pointA. Since this is
+on the weekly scale, the price chart appears narrower than usual, but price rounds downward forming a cup with the
+right cup lip atB. The handle lasts a few weeks before price begins moving up. The next
+week, price rockets upward about seven points.Cup with Handle: Trading LessonI looked at 300 cup with handle patterns, stretching from 1990 to March 2024. For this lesson, I usedPatternz's List formto find that a significant retrace
+happens after the handle shows an upward breakout. I found that 47% of the cup with handle patterns dropped substantially within two months of the breakout.I present the information in slider format, so be sure to click the left or right arrows to view another slide.Lessons SummarySlides 1 to 4. After an upward breakout from a cup with handle chart pattern, 47% of the time, the stock retraces significantly.Almost a quarter (23%) of cup with handles see price rise no more than 15% before dropping.1 / 4After the cup with handle confirmed as a valid chart pattern, Valaris (VAL) coughed up a fur ball at A. The stock plummeted down to B, busting the upward breakout.The next chart shows a less extreme example.2 / 4This is a chart of Williams-Sonoma (WSM) on the daily scale. The cup with handle breaks out upward and the stock rises to A before retracing to B. It might not look like a big drop but it measures 15%.The next chart show a recent example.3 / 4This is a more recent example (Alarm.com Holdings) of the drop after the cup breaks out upward. The breakout is at A and price drops to B. This is from 2023.The next slide shows a delay before the drop.4 / 4I show this (Allstate) to illustrate how price can rise for a time before plunging. The horizontal green line shows the handle. The pattern confirms when price closes above the line (A). After that, the stock
+    retraces back to the thin blue line (about midway down the handle) before rising to B. Then we see the drop to C.The end.❮❯-- Thomas BulkowskiMoreSee AlsoCup with handle, invertedThe rounding bottom is a similar pattern with fewer requirements.Have you thought about an ascending scallop?Are you hungry? How about some descending scallops?Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Your dreams have been answered. I'm here.

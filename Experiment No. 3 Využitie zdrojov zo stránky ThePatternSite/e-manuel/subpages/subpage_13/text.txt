@@ -1,0 +1,28 @@
+Statistics updated 8/27/2020.
+The three rising valleys chart pattern is one you will often see in the stock market and other markets. The reason for this begins with the rules for identification, where almost any three
+rising valleys qualify for a valid pattern. It is slightly more complicated than that with each succeeding valley resting above the prior one and the three valleys appearing similar. But
+beyond that, anything goes.
+Based on test results discussed in my book,Encyclopedia of Chart Patterns(pictured on the right), the chart pattern is a very good performer in a bull market. It confirms as a valid chart pattern when price closes above the highest peak in the pattern.
+Since every trend change from down to up has to post a higher low, this pattern can signal a trend change when three higher lows appear. This type of "inside information" can be 
+invaluable to traders, but just remember that the turn upward may not last long. In a bear market, the rise is just over half what it is in a bull market.
+And by the time the third bottom appears and the pattern confirms, price may be a long way from the bottom.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Three Rising Valleys: Important Bull Market Results
+Overall performance rank (1 is best): 6 out of 39Break even failure rate: 10%Average rise: 48%Throwback rate: 66%Percentage meeting price target: 57%The above numbers are based on 3,061 perfect trades. See theglossaryfor definitions.Three rising valleys
+Three Rising Valleys: Identification Guidelines
+CharacteristicDiscussionWeekly or dailyThe pattern appears on either the daily or weekly chart.Price trendUsually upward leading to the pattern.ShapeLook for three valleys -- the bottom of each valley must be above the prior one.ProportionalEach valley should look similar. Select all narrow ones or all wide ones, all short, or all tall. Don’t mix them.VolumeTrends downward 64% of the time.ConfirmationThe pattern confirms when price closes above the highest peak the pattern.
+More
+Three Rising Valleys: Trading TipsTrading TacticExplanationMeasure RuleEarly EntryMeasure ruleReference the Measure Rule figure to the right. Compute the height from the highest peak (2) to the lowest
+		valley (1) (between the 3 valleys of the three rising valleys chart pattern) and then multiply it by the above 'percentage meeting price target.'
+		Add the difference to the highest peak (2) in the 3rv to get a price target (3). The link to the left provides more information on the measure rule.Early entryReference the lower right figure (Early Entry). If the highest peak (point A) in the three rising valley chart pattern is between
+		the first two valleys (1 and 2), then draw a down-sloping trendline connecting the two highest peaks in the 3rv chart pattern. A close above the trendline signals a buy.StopReference the lower right figure (Early Entry). Place a stop slightly below the last minor low (point 3) in the three rising valleys chart pattern. The link to the left 
+		discusses stop placement in depth.Yearly highPatterns that breakout within a third of the yearly high perform best.ContinuationsPatterns that act as continuations perform better than reversals.Breakout volumeBelow average breakout volume suggests better performance for this chart pattern. For more information, click the link to the left.GainThe farther up the price trend the pattern appears, the smaller the potential gain. These two,Study 1andYearly lowdiscuss the findings.MoreThree Rising Valleys: ExampleThe above figure shows an example of the three rising valleys chart pattern. Valleys 1, 2, and 3 mark the outline of
+the chart pattern. Point 4 is the confirmation price, the price at which squiggles on the chart become a three rising
+valleys chart pattern.Taking the height from peak 4 (the highest high in the three rising valleys chart pattern) and valley 1 (the lowest
+low between the three valleys), multiplying it by the 'percentage meeting price target' from Important Bull Market
+Results table near the top of this page, gives a target of about 45. The stock climbed to the target a few weeks after
+the breakout. Shown on the log scale.-- Thomas BulkowskiMoreSee AlsoTrading pattern pairs: 3 rising valleysThree rising valleysslider quiz.Triple bottoms can look similar to three rising valleys. Have you misidentified it?You could be looking at a complex head-and-shoulders bottom.Three falling peaks is the compliment to three rising valleys. Find out why.Visit the visual chart pattern index to hunt for other chart patterns.The alphabetical chart pattern index covers more topics than the visual index.Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Always late but worth the wait.

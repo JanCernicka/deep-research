@@ -1,0 +1,7 @@
+Pictured above is a line chart of monthly closing prices of the S&P 500 index along with a 12-month moving average of those closes (shown in red).Notice that during the start of the 2000 to 2002 bear market, the index dropped below the moving average at A. That was a signal to sell and move into cash. In the 2007 to 2009 bear market,
+the index also dropped below the moving average (at B). In both cases, the index remained below the moving average until the recovery began at C and D.
+If you were to use the 10-month moving average instead of the 12, price would pierce the average in the blue circle and also along the CB move at the first touch.
+Those would have caused an unnecessary transaction (buy then sell, or the reverse), so a 12-month simple moving average works better. The slightly longer simple moving average will get
+you back into the market slightly later at C and D than would the 10-month simple moving average.
+If you were to test this, make sure you use monthly closing prices and not the highs or lows during the month. You'll find that the moving average reduces draw down and risk
+over buy-and-hold.

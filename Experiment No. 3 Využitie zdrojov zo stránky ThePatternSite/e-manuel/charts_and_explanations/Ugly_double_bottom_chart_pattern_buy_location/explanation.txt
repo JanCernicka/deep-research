@@ -1,0 +1,5 @@
+As an example, consider the figure to the right. Points 1 and 2 show the two double bottoms after a price downtrend. The pattern becomes a true ugly double
+bottom when price closes above the horizontal blue line (the word Buy points to it in the figure).You may think that points A and B also form an ugly double bottom, but they do not. Price does not close above C (the highest 
+high between the two bottoms, shown as the green line) before making a new low at D. That is a very important distinction. 
+Price must rise above the highest high between the two bottoms to confirm the ugly double bottom as a valid chart pattern. Otherwise, you just have more squiggles on the price chart. 
+More

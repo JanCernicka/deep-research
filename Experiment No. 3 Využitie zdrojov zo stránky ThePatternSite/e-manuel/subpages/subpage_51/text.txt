@@ -1,0 +1,34 @@
+Updated with new statistics on 8/25/2020.
+The Big M chart pattern is a double top with tall sides. Price often approaches the low of the left side trend start (the launch point -- see the below picture) before recovering.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Ideal example of a Big M
+Big M: Important Bull Market Results
+Overall performance rank (1 is best): 8 out of 36
+Break even failure rate: 14%
+Average decline: 17%
+Pullback rate: 67%
+Percentage meeting price target: 55%
+The above numbers are based on over 2,000 samples. See theglossaryfor definitions.
+Big M: Identification Guidelines
+CharacteristicDiscussionPrice trendUpward leading to the pattern, often a long, straight-line run upward.ShapeA big M shape with twin peaks and tall sides.Reversal patternLook for adouble topreversal pattern at the top of the big M.Tall sidesThe double top should have twin peaks with highs less than 4% apart, but be flexible.Drop between topsThe drop between the peaks of the double top is 10% to 20% or more, but be flexible.Breakout confirmationThe pattern confirms as a valid one when price closes below the lowest valley between the two tops.
+Big M: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak (A) to the lowest valley (B). Subtract the height from the confirmation point (B) to get
+	a target (D). The result is the target price. The link to the left explains the measure rule. If you are lucky, price will bottom (D) at the launch price (E). For a closer target, use 
+	half the height in the above steps instead of the full height.BreakoutDownward breakouts occur when price closes below the confirmation price (the lowest valley between the two peaks, B in this case).StallFor swing traders, sell short at the second double top peak (F) and ride price downward to confirmation of the double top (the price of B). If price rises 
+	above the highest peak in the pattern (A), consider exiting the position because price is likely to continue higher. If price confirms the Big M, expect the decline to approach the left 
+	side low (E). It usually does not make it all the way down, but it will be close.Position tradersWait for confirmation of the Big M (price to close below B) before taking a position and be prepared to exit the position as the stock nears the price 
+	of the left side low (E).
+Big M: Example
+The figure on the right shows an example of an unusual Big M chart pattern. In this example, a triple top 
+(ABC) replaces a double top (AB) in the Big M. In my trading (but not for the statistics in this article where I use only double tops), 
+I allow many reversal patterns, such as ascending, descending or symmetrical triangles, triple tops, and so on, to replace the double top.
+In this example, price breaks out when it closes below the horizontal red confirmation line thenpulls backbefore resuming the downward march. Price at E, 
+reaches the launch price of D almost exactly before staging a recovery. Notice the tall, straight-line run up from D to A and the slower decline from C to E. That's typical.
+-- Thomas Bulkowski
+More
+See AlsoBig W. What's the compliment like?Adam and Eve patterns.What are they and how can they help?Adam & Adam double top.Adam & Eve double top.Eve & Adam double top.Eve & Eve double top.Double tops.Shows a new way to predict the time to reach a price target.Price mountains.How long to recover after a price run-up and run-down?Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Beauty is in the eye of the beer holder.

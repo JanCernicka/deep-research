@@ -1,0 +1,7 @@
+9 / 10
+BFS (Bread Financial from 31 October 2014 to 13 January 2015) shows an inset taken from
+Patternz
+. It looks like a well-shaped broadening top, and it is. The problem
+    appears when the stock isn't done with its up and down gyrations. A buy signals when price rises above the buy stop placed a penny above the top of the chart pattern (using the high shown in the inset). Then the stock reverses and stops out
+    a trader who places a stop loss order a penny below the bottom of the chart pattern.
+Next slide: An uptrend goes horizontal.

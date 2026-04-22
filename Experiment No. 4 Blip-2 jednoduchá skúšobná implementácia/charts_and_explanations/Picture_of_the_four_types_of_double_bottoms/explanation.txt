@@ -1,0 +1,6 @@
+The figure shows a few statistics to help gauge performance. All four varieties perform similarly. The failure rate is a measure of how often price fails to rise at least 5%
+above the breakout price. The breakout price is the highest high between the two bottoms. Thus, the "break even failure rate," which I show, is an easy benchmark and that's why the
+numbers are so small, 4% or 5%.The average rise my cause your jaw to drop. It's a measure of the average rise from the breakout price to the ultimate high. The ultimate high is the highest high before
+price reverses trend. And that trend reversal means a drop of at least 20%. The numbers are based on hundreds of perfect trades, so your chance of duplicating such a rise on a consistent
+basis is probably zero.The Eve & Eve double bottom gives a trader the most bang for the buck. It has the smallest failure rate and the highest average rise. It's the best choice if you're going to
+trade double bottoms.-- Thomas Bulkowski

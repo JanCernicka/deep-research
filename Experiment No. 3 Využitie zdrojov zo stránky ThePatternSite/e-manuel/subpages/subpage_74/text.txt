@@ -1,0 +1,54 @@
+Updated with new statistics on 12/28/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustDouble BustTriple BustPerformanceTradingSee Also.
+Busted Head-and-Shoulders Top: Summary
+Busted head-and-shoulders tops arehead-and-shoulders topsin which price breaks out downward and drops no more than 10%, turns around, and then closes above the top of the head-and-shoulders.
+Busted head-and-shoulders tops (all varieties: single, double, and triple or more busted) see price gain an average of 35%. Single busted patterns gain an average of 67%.
+Busted Head-and-Shoulders Top: Single Bust
+Busted head-and-shoulders tops come in three varieties: single busts, double busts, and three or more busts.
+Single busted head-and-shoulders tops look like the chart on the right, from Headwaters (HW), on the daily scale.
+Price forms a head-and-shoulders top which confirms as a valid head-and-shoulders when price closes below the chart pattern's neckline. That happens at A.
+Price doesn't drop far before recovering and closing above the top of the chart pattern, at B. This busts the head-and-shoulders top.
+Price continues rising more than 10% above the blue line, to C.
+For a single bust, look for:
+Price must confirm the head-and-shoulders top by closing below the neckline (or right armpit if the neckline slopes downward, as in this case) of the head-and-shoulders top
+(that happens at A in this example).Price must drop no more than 10% below the breakout price of the head-and-shoulders top.Price rises and closes above the top of the head-and-shoulders top (B).Price continues rising more than 10% (C).
+The last point, 4, means the ultimate high must be more than 10% above the top of the head-and-shoulders top. If price fails to climb more than 10%, then it could be forming
+a double bust.
+More
+Busted Head-and-Shoulders Top: Double Bust
+The chart of Con-way (CNW), pictured on the daily scale, shows an example of a double busted head-and-shoulders top.
+Price forms a head-and-shoulders top chart pattern that confirms when price closes below the up-sloping neckline, at A.
+Price does not drop far before it rises and closes above the top of the chart pattern, at B. This busts the head-and-shoulders top for the first time.
+Price rises less than 10% above the top blue line (the top of the chart pattern) before tumbling to C. C is the next close below the bottom of the chart pattern. This busts
+the head-and-shoulders top a second time. Price then continues down at least 10% (D), completing the busted count at two.
+For a double bust, look for these elements.
+Price must confirm the head-and-shoulders top by breaking out downward: closing below an ups-sloping neckline or armpit when the neckline slopes downward (A).Price must drop no more than 10% as measured from the breakout price.Price rises and closes above the top of the head-and-shoulders top (this happens at B).Price fails to rise more than 10% above the highest peak in the head-and-shoulders top before reversing.Price closes below the lowest valley in the head-and-shoulders top a second time (point C).Price drops more than 10% below the bottom of the chart pattern (the drop toward D).
+More
+Head-and-Shoulders Top: Triple Bust
+Triple busts are rare, but the wordtripleis misleading. I counted every pattern that had threeor morebusts.
+The chart of Delphi Financial Group (DFG) is an example of a multiple bust head-and-shoulders top.
+The head-and-shoulders confirms when price closes below the neckline at A.
+After that, price rebounds to B where it closes above the top of the chart pattern. That represents the first bust. Price rises less than 10% before tumbling to C, the
+next close below the bottom of the head-and-shoulders top.
+Again, price drops less than 10% below the bottom blue line (signifying the lowest low in the chart pattern) before rising to D. D is the next close above the top of the
+chart pattern, busting it for the third time. If price rises more than 10% above the top of the chart pattern then the busted counting ends, otherwise it continues. I stopped
+counting at three for research purposes. Delphi busts a fourth time in this chart.
+For a triple (or more) busted head-and-shoulders top, look for the following:
+Find a double busted pattern in which price, after the second bust, fails to drop more than 10% below the bottom of the head-and-shoulders top. That is point C in the figure.Price rises and closes above the top of the head-and-shoulders top (D).Price must rise more than 10% above the top blue line to stop the busted count at three. If not, then additional down and up cycles (each no more than 10% from the nearest blue line)
+may continue, busting the head-and-shoulders top.
+More
+Busted Head-and-Shoulders Top: Performance
+Here's a few statistics from the book. This is for head-and-shoulders tops with downward breakouts (so they bust upward).
+32% of head-and-shoulders will bustOf those that bust...67% will single bust...3% will double bust...30% of them will triple bustSingle busted patterns will see price rise by 67% on averageNon-busted head-and-shoulders will see price rise by 45% on average
+Busted Head-and-Shoulders Top: Trading
+I show a chart of Church and Dwight (CHD) on the daily scale.
+A head-and-shoulders top confirms when price closes below the neckline at A. Price drops to B, which is less than 10% below the breakout price of the chart pattern, and then
+rises above the top of the chart pattern, at C. This busts the head-and-shoulders top.
+To trade this busted chart pattern, place a buy order a penny above the head (the highest high in the chart pattern). That will get you into the stock automatically.
+The order fills at 36.25.
+When you decide to sell is up to you. As I write this (October 27, 2011), the stock is near to making a new high at 45.52, for a potential gain of 26%.
+More
+-- Thomas Bulkowski

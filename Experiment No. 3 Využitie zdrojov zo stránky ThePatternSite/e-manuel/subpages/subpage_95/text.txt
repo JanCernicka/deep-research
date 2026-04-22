@@ -1,0 +1,51 @@
+Trading lessons added 6/21/24.
+For more information on this pattern, readEncyclopedia of Chart Patterns, 3rd Edition. It has a chapter dedicated to descending triangles.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+At one time, I didn't have a favorite chart pattern because I considered them just buy or sell signals. However, I was starting to show affection for descending triangles with upward 
+breakouts. I've made a lot of money trading this pattern, certainly more than from trading theirascending trianglebrothers. However, updated performance numbers say
+performance hasdropped substantiallyover the decades (almost in half since the 1990s).
+Clickdescending triangleto read about the Elliott wave version.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+Trading Lessons
+See Also
+Descending Triangle
+Descending Triangle: Important Bull Market Results
+Overall performance rank for up/down breakouts (1 is best): 33 out of 39/15 out of 36
+Break even failure rate for up/down breakouts: 22%/23%
+Average rise/decline: 38%/15%
+Throwback/pullback rate: 60%/58%
+Percentage meeting price target for up/down breakouts: 64%/50%
+The above numbers are based on more than 1,300 perfect trades. See theglossaryfor definitions.
+Descending Triangle: Identification Guidelines
+CharacteristicDiscussionPrice trendCan be any direction leading to the pattern.ShapeA price pattern bounded by two trendlines, the bottom one horizontal and the top sloping downward.TouchesPrice should touch one trendline at least three times and the other trendline at least twice as distinct peaks or valleys.CrossingThis is important: Price must cross the pattern from trendline to trendline, nearly filling the available space. Avoid descending triangles with abundant white 
+	space.VolumeRecedes 78% of the time and gets quite low just before the breakout.BreakoutCan be in any direction but is upward 53% of the time.ConfirmationThe pattern confirms as a valid one when price closes outside one of the trendlines.
+More
+Descending Triangle: Trading Tips
+Consult the associated figure on the right.
+Researchshows that after the breakout, the market turns when it reaches the triangle apex.
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak (A) to the horizontal trendline (B) and then multiply it by the above 'percentage 
+	meeting price target.' Add (upward breakouts) or subtract (downward breakouts) the difference to the breakout price (the point at which price crosses the trendline) to get a 
+	price target (C).BustedPrice sometimes breaks out in one direction and then reverses to bust out in a new direction. Trade the new direction for a powerful move.BreakoutThe median distance to the breakout is 61% to 65% of the way to the triangle apex (where the trendlines join).TrendTriangles that appear far up a rising price trend tend to flame out quicker. Look for triangles with upward breakouts near the start of an uptrend.ContinuationIf price rises into the pattern it breaks out upward 63% of the time.Volume trendIf volume slopes upward, themedianperformance improves dramatically.Score your pattern forperformanceYearly lowDownward breakouts within a third of the yearly low do well. Upward breakouts do best either within a third of the yearly high or low (stay out of the middle third).ThrowbacksandpullbacksThrowbacksandpullbackshurt performance.
+More
+Descending Triangle: Example
+This descending triangle chart pattern obeys the identification guidelines set for the pattern. At point 
+A, price peaks below the horizontal trendline but few chart patterns are perfect. At 
+point B, price stages a breakout and that results in a swift upward move. Such a strong
+advance is unusual.
+More
+Descending Triangles: Trading Lessons
+I present the information in slider format, so be sure to click the left or right arrows to view another slide.
+I found descending triangles hard to trade. Those that I thought would work properly didn't, while others that I thought were destined to fail, worked. Go figure.
+Lessons Summary
+Slide 1. Sell stop location.Slide 2. Resistance causes failure.Slide 3. Support and winning trade.Slide 4. Multi-peak loser.Slide 5. Multi-peak trap variation.
+1 / 5This chart shows an upward breakout from a descending triangle (outlined in red). The breakout happens when the stock closes above the top red trendline (at A). A stop-loss order placed a penny below
+    the bottom red trendline (B) would get you out of the trade before the downward momentum started in earnest, dropping the stock to C. In other words, DO use a stop loss order.Next chart please.2 / 5This is an easy trade to avoid. Look for overhead resistance setup by a sideways move, which I've circled in green. The stock hit this and reversed.Next chart please.3 / 5This is also an easy trade to make. The stock formed support in 2016 (mostly below the green line) and the triangle rested on that support. Support suggested that the stock wouldn't decline, or if it did, the drop would be modest.
+    Indeed, the stock broke out upward (trade entered: blue dot) and reached the target at the red dot.Next chart please.4 / 5Highlighted in green is a multi-peak pattern that sets up a trap. The double bottom looks bullish but with heavy overhead resistance, the stock can't rise far and the trade fails. Notice that the double
+    bottom is below resistance (blue line), which could be a key to the failure (meaning the stock has to push through overhead resistance). Be aware that this type of trap doesn't work all the time.Next chart please.5 / 5Here's another variation of the multi-peak trap. Here we see a descending triangle with an upward breakout. However, if you use your imagination, you can picture ahead-and-shoulders top, perhaps acomplex one(two shoulders on the left and two on the right that are yet to appear). I would expect the stock to rise up to the price level of the left
+    shoulder and then drop. And that's what happened, resulting in a failed trade.The end.❮❯
+-- Thomas Bulkowski

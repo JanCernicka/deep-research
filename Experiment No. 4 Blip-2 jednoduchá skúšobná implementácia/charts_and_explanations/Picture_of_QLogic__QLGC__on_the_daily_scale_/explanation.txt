@@ -1,0 +1,5 @@
+I show a chart of a single busted descending triangle in QLogic on the daily scale. The descending triangle is outlined with blue trendlines (which really look black on my 'puter).
+Price pierces the bottom trendline at A and confirms the chart pattern with an downward breakout. However, price does not drop far before it reverses.
+When price closes above the top of the triangle, which occurs at B
+(red line), it busts the downward breakout. If price continues to move higher by at least 10% above the red line, as in this case, then the chart pattern becomes a single
+busted descending triangle.For a single bust, look for:

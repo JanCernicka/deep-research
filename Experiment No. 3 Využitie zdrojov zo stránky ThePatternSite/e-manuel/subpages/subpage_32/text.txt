@@ -1,0 +1,55 @@
+Trading lessons added 6/14/24.
+For more information on this pattern, readEncyclopedia of Chart Patterns, 3rd Edition. If you click on the link and then buy the book (or anything) 
+during the visit at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Overview
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+Other Examples
+Trading Lessons
+See Also
+Ascending Triangle
+Ascending Triangle: Overview
+The ascending triangle is a decent performer after an upward breakout but suffers after a downward breakout.
+Clickascending triangleto read about the Elliott wave version.
+Ascending Triangle: Important Bull Market Results
+Overall performance rank for up/down breakouts (1 is best): 16 out of 39/30 out of 36
+Break even failure rate for up/down breakouts: 17%/38%
+Average rise/decline: 43%/13%
+Throwback/pullback rate: 64%/63%
+Percentage meeting price target for up/down breakouts: 70%/44%
+The above numbers are based on more than 1,400 perfect trades. See theglossaryfor definitions.
+Ascending Triangle: Identification Guidelines
+CharacteristicDiscussionPrice trendCan be any direction leading to the chart pattern.ShapeTriangular. Prices move between two converging trendlines.TrendlinesTwo trendlines bound prices; the top trendline is horizontal and the bottom one slopes upward.CrossingPrice must cross the pattern from side to side, filling the triangle with price movement, not white space.TouchesPrice must touch one trendline at least three times, the other at least twice, forming distinct valleys and peaks.VolumeTrends downward at least 78% of the time.BreakoutUpward 63% of the time and 64% of the way to the triangle apex (for both breakout directions).
+More
+Ascending Triangle: Trading Tips
+Consult the figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the price of the horizontal trendline (B) to the lowest valley in the pattern (A) and then multiply it 
+	by the above 'percentage meeting price target.' Add it (upward breakouts) or subtract it (downward breakouts) from the breakout price. The breakout price is the point at 
+	which price pierces the trendline. The associated link provides more information.StopPlace a stop loss order on the side opposite the breakout unless that would be too far away. Click the link on the left for stop placement 
+	information. For example, if the breakout is upward, a stop at any of the minor lows on side A would work well. For downward breakouts, use the price of B as the stop price.RisePatterns with aintermediate-term rise(between 3 and 6 months) leading to the triangle show price rising an average of 49% after an upward breakout.Score your chart pattern forperformance by clickinghereThrowbackandPullbacksThrowbacks and pullbacks hurt post breakout performance. The links on the left define terms. 
+	For performance information onthrowbacksandpullbacks, click the associated link.
+More
+Expect the market to turn when it reaches the apex of the triangle. SeeTriangle Apex and Turning Points.
+Ascending Triangle: Example
+The figure shows an example of an ascending triangle. Price bounces between two converging trendlines, the top one is horizontal and the bottom one slopes upward.
+To calculate a price target, subtract the price of the lowest valley in the chart pattern (A) from the price of the top trendline (B). That gives the height. Multiply 
+the height by the 'percentage meeting price target' from the Important Bull Market Results table near the top of this page, and add it to the price of the 
+top trendline B. In this example, point C makes for a good stop location.
+For downward breakouts, compute the height in the same manner only subtract the height from C.
+More
+Other Ascending Triangle Examples
+Ascending triangle trade in EZA.Trade using an ascending triangle in NFG.
+Ascending Triangles: Trading Lessons
+I present the information in slider format, so be sure to click the left or right arrows to view another slide.
+Lessons Summary
+Slide 1. Buy busted downward breakouts?Slide 2. Another busted downward breakout example.Slide 3. Beware multi-peaks.Slide 4. Another multi-peak pattern.
+1 / 4This chart shows the stock breaking out of the triangle downward (blue dot), reversing, and shooting out the top of the triangle, busting the downward breakout. Almost half (46%) of ascending triangles
+    with downward breakouts will bust (move higher), rising an average of 36% (to the ultimate high). Most (67%) of the busts are single ones (a move down followed by a move higher), so the chance of additional up-down
+    cycles is less.Next chart please.2 / 4Here's another example of a busted ascending triangle. The breakout is downward, the stock reverses course, and rises to a big gain.Next chart please.3 / 4I had to hunt through a lot of ascending triangle charts to find a picture of a multi-peak/ascending triangle combination. Multi-peak patterns are bearish. Any bullish pattern may breakout upward
+    but the rise often fails without price rising far. In this case, the breakout is downward from the triangle, the pattern busts (which is bullish), but the rise after the bust is tiny (to the green dot, which is the ultimate
+    high). The stock tumbles thereafter.Next chart please.4 / 4The chart says it all. Traders had two days to sell.The end.❮❯
+-- Thomas Bulkowski

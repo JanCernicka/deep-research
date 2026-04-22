@@ -1,0 +1,49 @@
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 934 to 949.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+A stock rating downgrade by a broker is a bearish event, but one that makes a repeatable pattern. Even if 
+                           the breakout is upward, price soon peaks and then drops. The breakout, however, is usually
+                           downward. Discovered by author and trader Thomas Bulkowski in the fall of 2003.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Downgrades: Upward and Downward Breakouts
+Stock Downgrade: Important Bull Market Results
+Overall performance rank for up/down breakouts (1 is best): 3 out of
+                                    6; 2 out of 5
+Break even failure rate for up/down breakouts: 25%; 26%
+Average rise/decline: 27%; 14%
+Throwback/pullback rate: 49%, 48%
+Percentage meeting price target for up/down breakouts: 71%, 69%
+More
+Stock Downgrade: Identification Guidelines
+CharacteristicDiscussionAnnouncementA broker downgrades the stock and makes the information public.Wide swingLook for announcements in which price makes a large intraday swing, 2 or 3 times the average daily intraday price swing over the last month.Downward breakoutThe breakout is usually downward, and it occurs when price closes below the low made on the announcement day.VolumeHeavy on the announcement day.BehaviorFor upward breakouts, price rises, rounds over, and then declines. For downward breakouts, price drops but pulls back almost half the time.
+More
+Stock Downgrade: Trading Tips
+Stock downgrades are middle
+                                    of the range performers. Upward breakouts see prices rise but only for a time. Downward breakouts have a tendency to bottom
+                                    quickly, so they are not good short candidates either. Regardless of the breakout direction, 50% of the time price reverses
+                                    in a week or two. Almost two-thirds reverse in less than 3 weeks.
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleSee the figure to the right. Using the announcement day, 
+                                    subtract the intraday low (B) from the high 
+                                    (A) and multiply it by the above “percentage 
+                                    meeting price target.” Add the result to the intraday high 
+                                    (A) for upward breakouts, or subtract it from the 
+                                    intraday low (B) for downward breakouts to get a 
+                                    target price.ConfirmationPrice confirms the pattern when it closes above the announcement day high, or closes below the announcement day low. Wait for price to confirm the pattern 
+because the breakout can be in any direction.Don't buyDon't buy after a downgrade because price usually collapses.SellConsider selling a long holding immediately or after a pullback completes.Short a downward breakoutPrice breaks out downward but has a tendency to recover in a week or two. If you are a swing trader, then short at the breakout and cover at 
+the first sign of a turn. This works best in a bear market. For other traders, don't trade this event pattern.Short upward breakoutTry shorting the stock after an upward breakout when the stock begins tumbling. Watch for the rebound after a throwback completes as price 
+might continue rising instead of continuing down.Yearly lowThe best performing downgrades occur near the yearly low.
+More
+Stock Downgrade: Example
+The above figure shows an example of a broker rating downgrade of the stock. It takes price a week before it 
+closes below the line atB. Then it bottoms the same day (A)
+before beginning an extended rise. Notice how thedowngradecomes just before the price trend bottoms.
+This happens more than you would expect.
+-- Thomas Bulkowski
+More

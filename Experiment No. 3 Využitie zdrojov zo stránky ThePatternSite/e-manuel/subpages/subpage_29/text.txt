@@ -1,0 +1,41 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 639 to 653. That chapter gives a complete review of the chart pattern, compared to what is described below.
+If you click on this link and then buy the book (or anything) at Amazon.com, the referral will help support this site.Thanks. -- Tom Bulkowski
+$ $ $
+Overview
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Ascending and Inverted Scallop Overview
+The inverted and ascending scallop looks like the right half of an umbrella. The beauty of this chart pattern is that it performs so well in both bull and bear 
+markets, sporting a low break even failure rate and a large average rise.
+Discovered by Thomas Bulkowski in the early 2000's but it may have been uncovered by others earlier.
+Important Bull Market Results for Ascending and Inverted Scallops
+Overall performance rank (1 is best): 14 out of 39
+Break even failure rate: 9%
+Average rise: 45%
+Throwback rate: 66%
+Percentage meeting price target: 64%
+The above numbers are based on 1,776 perfect trades. See theglossaryfor definitions.
+Ascending and Inverted Scallop Identification Guidelines
+CharacteristicDiscussionPrice trendMost often you'll see these in an upward trend leading to the pattern or at the bullish turning point of a downward price trend.ShapeInverted and backward J shape. It looks like the right half of an umbrella. The rise should be a straight, or nearly straight run up, then rounded at the top followed
+by a small decline.Smooth topThe peaks should form a rounded turn but larger patterns may not be as smooth.RetraceThe end of the pattern on the right usually retraces 54% of the prior up move. Avoid 100% retraces.VolumeTrends downward 70% of the timeConfirmationThe pattern confirms when price closes above the highest high in the pattern.
+More
+Ascending and Inverted Scallop Trading Tips
+Consult the associated figures on the right.
+Trading TacticExplanationThe Measure RuleNew Stop LocationMeasure ruleCompute the height from the highest peak (B) to the lowest 
+					valley in the pattern (A) and then multiply it by the above 'percentage meeting price target.' Add the difference to the 
+					highest peak (B) to get a price target C. The link to the left provides more information on the measure rule.StopIf price drops below the right scallop edge, sell. See the measure rule figure to the right for the proper stop location.BuyBuy when price closes above the highest peak in the pattern (B).SwingersSwing traders will want to buy when price bottoms on the right and sell when it climbs to the top of the pattern.AvoidIf price drops below the start of the pattern (A), then avoid this one.Avoid valleyIf price forms a distinct right valley and then price drops below the valley, sell. The figure to the right ("New Stop Location") shows the 
+					proper location for a stop in this situation.Breakout volumeHeavy breakout volume suggests better performance. The link shown to the left discusses statistics 
+					on breakout volume. The followinglinkgives additional information on other chart patterns that also do well after heavy breakout volume.
+More
+Ascending and Inverted Scallop Example
+The figure on the right shows an example of an inverted and ascending scallop chart pattern. Price bottoms at point A and then rises to B where it rounds downward to C.
+To calculate a price target, subtract the price of valley A from peak B. That finds the height. Multiply the height by 61% 
+(the percentage meeting price target from Important Bull Market Results table near the top of this page) and add the result to the price at B. Place a stop 
+loss order a few pennies below C, and raise the stop as price climbs.
+-- Thomas Bulkowski
+More

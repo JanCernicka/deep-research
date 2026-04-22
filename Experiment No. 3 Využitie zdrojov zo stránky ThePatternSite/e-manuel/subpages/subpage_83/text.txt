@@ -1,0 +1,82 @@
+Updated with new performance, corrected, information on 11/22/24.
+Important ResultsIdentification GuidelinesTrading TipsPerformance StatisticsPerformance and Failure RatesMeasure RuleTrading PerformanceTrading Performance with Pattern StopTrading ExampleTarget Exit, Stock PerformanceTarget Exit, ETF PerformanceTarget Exit, Crypto PerformanceSee AlsoClosing Price Reversal, Uptrend
+Closing Price Reversal: Important Bull Market Results
+Overall performance rank (1 is best)**: 23/23
+Break even failure rate*: 52% (Down breakouts)
+Average drop*: 6%
+Percentage meeting price target*: 64%
+The above numbers are based on hundreds of perfect trades as of 3/8/2013. See theglossaryfor definitions.
+* Based on the trend low, not the ultimate low. See text.
+** Based on the average drop compared to other small patterns with downward breakouts in a bull market
+Closing Price Reversal, Uptrend: Identification Guidelines
+CharacteristicDiscussion1 barThe pattern is composed of one bar, but it uses the closing price of the prior bar.UptrendLook for the pattern in a short-term uptrend.OpenThe open must be within 25% of the intraday high.CloseThe close must be within 25% of the intraday low and be below the prior day's close.
+Closing Price Reversal, Uptrend: Trading Tips
+Trading TacticExplanationReversalThe pattern is supposed to act as a reversal of the uptrend. However, with 52% failing to show moves more than 5%, the reversal theme is probably wrong.ShortSell short at the open the next day after the pattern.Measure ruleThe closing price reversal fulfills the measure rule 64% of the time (bull market). That is, measure the height of the pattern and subtract it from 
+the low price to get a downward target.
+Closing Price Reversal, Uptrend: Performance Statistics
+For the following statistics, I used 1,199 stocks, starting from January 1990 to March 2013, but few stocks covered the entire range. All stocks had a minimum price of $5.
+Since samples were so numerous, I chose one of every ten patterns. 
+There were two bear markets in the 2000s (as determined by the S&P 500 index), from 3/24/2000 to 10/10/2002 and 10/12/2007 to 3/6/2009. 
+Everything outside of those dates represents a bull market.
+For each uptrend closing price reversal, I found when the trend started and when it ended. To find the trend peak or valley, I found the lowest valley and highest peak within plus or minus 10 days 
+(21 days total) each, before the closing price reversal and the same peak/valley test after the closing price reversal. The closest valley or peakbeforethe closing price reversal
+is where the trend began. The closest peak or valleyafterthe closing price reversal is where the trend ended. I compared the peak or valley to the average of the highest high and lowest low price of the 
+closing price reversal pattern.
+The 10-bar peak or valley number tends to find major turning points on the daily charts.
+I measured performance from the day after the pattern ended to the nearest trend peak or trend valley.
+To determine the inbound price trend (I was looking for an up trend), I used two methods. One was linear regression on the average of the high-low prices in the five days before the pattern. That caught the short-term trend.
+I also used the price of the closest minor high or low compared to the average high-low price of the pattern. Anything that wasn't a reversal was thrown out. For example, if the 
+average price of the closing price reversal was $10 and the prior minor high was below $10, then the pattern acted as a reversal of the up trend (that is price must have climbed into
+the closing price reversal with an assumed downward breakout).
+Closing Price Reversal, Uptrend: Performance and Failure Rates
+Table 1: Performance and Failure RatesMarket5% FailureAverageDropBull52%6%Bear34%14%
+Table 1lists the failure rates, sorted by market condition along with the average drop. Since the closing price reversal is supposed
+to act as a reversal of the upward trend, I assumed a downward breakout.
+A failure occurs when the stock fails to drop more than 5%.
+The failure rates may appear high, but that's typical for short-term patterns like the closing price reversal. The highest failures occur in a bull market: 52% fail
+to see price drop at least 5%. The average drop is just 6%.
+Closing Price Reversal, Uptrend: Measure Rule
+Table 2: Measure Rule PerformanceMarketSuccessBull64%Bear70%
+Table 2shows how often the measure rule works. Use the measure rule to estimate of how far price is likely to drop.
+To do this, measure from the highest high to the lowest low in the pattern to get the height. Subtract the height from the lowest low to get the target.
+The best performance of the measure rule occurs in a bear market, with 70% of patterns reaching their target.
+Closing Price Reversal, Uptrend: Trading Performance
+Table 3: Testing the Closing Price Reversal, UptrendMarketBullBearNet profit/loss$(137.97)$(45.53)Wins39%46%Winning trades5,6011,278Average gain of winners$744.18$750.97Losses61%54%Losing trades8,7961,501Average loss($699.70)($723.69)Average hold time (calendar days)2715
+Table 3shows the performance based on 17,252 trades using $10 commissions per trade ($20 round trip), starting with $10,000 per trade. No adjustments were made for interest, 
+fees, slippage and so on.
+The results are sorted by bull or bear market. The trades used the same setup as listed inClosing Price Reversal, Uptrend, Performance Statistics.
+Here's the setup.
+Find an uptrend closing price reversalShort at the open the next day.Cover when price drops 7%.If price rises by 7%, close out the trade for a loss.
+For example, in a bull market, the net loss was $137.97 for all trades. The method won 39% of the time and there were 5,601 winning
+trades. The average gain of winning trades was $744.18.
+Sixty-one percent, or 8,796 trades were losers. They lost an average of $699.70.
+The average hold time was 27 calendar days.
+Notice how the gains and losses were pegged near 7%, which is how the test was setup.
+Closing Price Reversal, Uptrend: Trading Performance With Pattern Stop
+Table 4: Testing the Closing Price Reversal, Uptrend, with Pattern StopMarketBullBearNet profit/loss$(44.35)$(51.85)Wins24%32%Winning trades3,483889Average gain of winners$688.30$740.96Losses76%68%Losing trades10,9761,890Average loss($276.84)($424.77)Average hold time (calendar days)107
+Table 4shows the results of 17,252 trades, but this time, a penny above the top of the closing price reversal pattern was used as a stop instead of a 7% stop.
+For example, in a bull market the net loss was $44.35 for all trades. The method won 24% of the time and there were 3,483 winning
+trades. The average gain of winning trades was $688.30.
+Seventy-six percent, or 10,976 trades were losers. They lost an average of $276.84.
+The average hold time was 10 calendar days.
+When compared to the 7% stop method, placing a stop above the top of the pattern showed that losses dropped dramatically.
+However, the win/loss ratio suffered and that could not make the pattern a profitable one.
+Closing Price Reversal, Uptrend: Trading Example
+The figure shows a closing price reversal pattern in Arkansas Best (ABFS) on the daily scale, at A.
+Price rises leading to the one-day pattern. Price opens near the high for the day and closes near the low for the day, and below the prior day's close, as required by the
+pattern.
+The next day, B, short the stock at the open, or 7.94.
+The stock drops and hits the target (7.38 or 7% below the buy price) as shown in the chart, at C.
+A stop is placed 7% above the short sale price would exit the trade if needed.
+If the pattern stop method were used, the trade would exit a penny above the high at A.
+Closing Price Reversal, Uptrend: Target Exit, Stock Performance
+The following tests are different from the ones above.
+Trading using a target exit is simple to explain. Look at the adjacent chart.
+I drew a square around the CPRU pattern in red. Entry happens when the stock climbs above a buy stop placed a penny above the top of the pattern. The sell target is twice the height of the CPRU 
+added to the top of the pattern.
+A stop loss order placed a penny below the bottom of the pattern triggers to help prevent a bigger loss.
+In this example, the stop triggers when the stock gaps open lower.
+For a more detailed explanation of the method I used to test the CPRU, see thelink.
+Testing
+As explained in the example above, I used a target exit placed twice as high as the height of the CPRU pattern added to the top of it. I placed a stop loss a penny below the bottom of the pattern.Table 5shows results for bull markets with upward breakouts and an inbound upward price trend leading to the CPRU (because an uptrend is built into the CPRU identification guidelines). 
+I used 492 stocks in the test.Table 5: Testing the CPRU in Stocks with Height ExitMetricCPRU inUptrendUptrendBenchmarkTrades3,3125,682Average profit/loss per trade$64.48$32.55Win/loss ratio44%43%Average hold time (days)108Winning trades1,4692,430Average gain of winners (days)6%5%Average hold time of winners119Losing trades1,8433,252Average loss-3%-3%Average hold time of losers (days)97For stocks,the CPRU pattern almost doubles the performance of the benchmarkusing the same set of stocks ($64.48 versus $32.55 for the benchmark).Closing Price Reversal, Uptrend: Target Exit, ETF PerformanceThe associated chart shows an example of how I tested the CPRU pattern in exchange traded funds (ETFs).The red square highlights the CPRU. The day after the pattern ends, we have an upward breakout.The target exit is twice the height of the pattern added to the top of it, but a stop loss order triggers before the stock can rise that far, booking a loss.TestingThis is the same test as the prior one except I used 94 exchange traded funds (ETFs) instead of common stocks.Table 6: Testing the CPRU in ETFs with Height ExitMetricCPRU inUptrendUptrendBenchmarkTrades3,8376,095Average profit/loss per trade$46.01$38.39Win/loss ratio48%51%Average hold time (days)86Winning trades1,8393,120Average gain of winners3%3%Average hold time of winners (days)97Losing trades1,9982,975Average loss-2%-2%Average hold time of losers (days)76Table 6. The CPRU pattern doesn't performs as well in ETFs as it does in stocks. However, it still beats the benchmark.Closing Price Reversal, Uptrend: Target Exit, Crypto PerformanceThis is an example trade in the cryptocurrency AAVE on the daily scale. I highlight the CPRU pattern in the red box.Entry is a penny above the top of the chart pattern with a buy-stopA stop-loss order helps minimize the loss with a sell price of a penny below the bottom of the pattern. The two green lines show the approximate buy stop and stop-loss order locations.The currency broke out upward and climbed far enough to reach the exit target for a profitable trade.TestingThis is the same test as the prior one except I used 38 cryptocurrencies instead of common stocks.Table 7: Testing the CPRU in Crypto Currency with Height ExitMetricCPRU inUptrendUptrendBenchmarkTrades4013,147Average profit/loss per trade$177.69$146.81Win/loss ratio46%45%Average hold time (days)65Winning trades1831,420Average gain of winners11%10%Average hold time of winners (days)54Losing trades2181,727Average loss-6%-6%Average hold time of losers (days)54The CPRU works well in cryptocurrencies by outperforming the benchmark.-- Thomas BulkowskiSee AlsoBelow are other short patterns...How did I testsmall patterns in stocks, ETFs, and crypto currency?Small pattern performance.Updated daily list of short patterns.Closing price reversal, downtrendOne-day reversal topOne-day reversal bottom (downtrend)Wide ranging day downside reversalWide ranging day upward reversalSupport this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰No word in the English language rhymes with month, orange, silver, and purple.

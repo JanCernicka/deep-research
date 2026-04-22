@@ -1,0 +1,17 @@
+The figure above shows an example of a bearish crab pattern that isn't very bearish. The pattern begins at X and ends at D.
+You might complain that X isn't a turning point, but it's a minor high, the highest peak in five price bars, so it's acceptable.
+Notice that the stock dips after D, but then recovers
+and breaks out at E (the first close above the green line, setup by the high at D).
+Here are the high/low prices of the various turns
+X: 127.80 - 126.26
+A: 116.12 - 113.57
+B: 121.57 - 119.82
+C: 118.49 - 115.74
+D: 136.24 - 133.01
+Here are the ratios.
+BA/XA = (121.57-113.57)/(127.80-113.57) or 56% (using the high at B). Using the low at B gives: (119.82-113.57)/(127.80-113.57) or 44%. This means the high-low range of B encompasses the 
+50% Fibonacci ratio.
+BC/BA = (121.57-115.74)/(121.57-113.57) or 73% (using the low at C). Using the high at C gives (121.57-118.49)/(121.57-113.57) or 38.5%, which is almost exactly the 38.2% ratio.
+DC/BC = (136.24-115.74)/(121.57-115.74) or 352%. Using the low at D gives (133.01-115.74)/(121.57-115.74) or 296%. The 352% to 296% range encompasses the target 314% value, so it qualifies.
+DA/XA = (136.24-113.57)/(127.80-113.57) or 159% which is within three percentage points of 161.8%, so it's allowed.
+-- Thomas Bulkowski

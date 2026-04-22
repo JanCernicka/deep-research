@@ -1,0 +1,59 @@
+Updated with new statistics on 12/28/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustsDouble BustsTriple BustsPerformanceTrading Busted Double TopsSee Also.
+Busted Double Tops: Summary
+Busted double tops aredouble topsin which price breaks out downward and drops no more than 10%, turns around, and then closes above the top of the double top.
+The following move in the busted direction (upward) averages 38%. I'll discuss more statistics inPerformance.
+Busted Double Tops: Single Busts
+Busted double tops come in three varieties: single busts, double busts, and three or more busts.
+Single busted double tops look like the chart on the right. Price forms adouble topat AB which confirms as a valid double top when price closes
+below the chart pattern's low, which is at C. That occurs at D.
+Notice that price doesn't drop far before recovering and closing above the top of the chart pattern, at E. A close above the top of the pattern busts the double top.
+Not shown, but price continues rising more than 10% above the top blue line. For your viewing pleasure, I show horizontal blue lines that represent the highest peak and lowest valley 
+in the chart pattern.
+For a single bust, look for:
+Price must confirm the double top by closing below the bottom of the double top (that happens at D in this example).Price must drop no more than 10% below the bottom of the double top (the difference between C and the low after D).Price rises and closes above the top of the double top (E).Price continues rising at more than 10% before either closing below the bottom of the double top or dropping by more than 20% from a peak.
+The last point, 4, means the ultimate high must be at more than 10% above the top of the double top. If price fails to climb more than 10%, then it could be forming
+a double bust.
+More
+Busted Double Tops: Double Busts
+The chart of Sherwin-Williams (SHW), pictured on the daily scale, shows an example of a double busted double top.
+Price forms a double top at AB, confirmed when price closes below the low between the two peaks at C. Price continues lower to D, which is less than 10% below
+the bottom blue line (which marks the lowest low in the chart pattern).
+Price rises and eventually closes above the top blue line (the top of the chart pattern) at E. When that happens, it busts the double top for the first time.
+Notice that price does not rise much above the blue line (less than 10%) before reversing and dropping.
+Price busts the double top a second time at F when it closes below the bottom blue line. Price continues lower, to G in this example, eventually dropping more than
+10% below the bottom of the double top (not shown) and ending the search for busted turns.
+For a double bust, look for these elements.
+Price must confirm the double top by closing below the bottom of the double top (below the blue line at C).Price must drop no more than 10% (the move to D below the bottom blue line).Price rises and closes above the top of the double top (this happens at E).Price fails to rise more than 10% above the highest peak in the double top before reversing (the rise from the blue line to the peak at E).Price closes below the lowest valley in the double top a second time (point F).Price drops more than 10% below the bottom of the chart pattern.
+More
+Busted Double Tops: Triple Busts
+Triple busts are rare, but the wordtripleis misleading. I counted every pattern that had threeor morebusts.
+The chart of AON (AON) is an example of a multiple bust double top.
+The double top occurs at AB. When price closes below the lowest low in the pattern at C, it confirms the double top. Price in this example drops to D, which is less than 10% below
+the bottom blue line (which shows the lowest low in the double top).
+Price recovers and rises to E, which busts the chart patterns for the first time. Price does not rise more than 10% above the top blue line before reversing and dropping to F.
+F closes below the bottom blue line and busts the double top for the second time. The drop to F is less than 10% below the bottom blue line before price reverses again and
+closes above the top of the double top at G.
+At G, price busts the double top for a third time.
+In this case, the busting continues when price climbs less than 10% above the top blue line before dropping to H, which is the next close below the bottom blue line. That busts
+the double top again.
+For a triple (or more) busted double top, look for the following:
+Find a double busted pattern in which price, after the second bust, fails to drop more than 10% below the bottom of the double top. That is point F in the figure.Price rises and closes above the top of the double top (point G).Price must rise more than 10% above the top blue line to stop the busted count at three. If not, then additional down and up cycles (each less than 10% from the nearest blue line)
+may continue, busting the double top.
+More
+Busted Double Tops: Performance
+Here's a few statistics from the book. This is for Eve & Eve double tops with downward breakouts (so they bust upward).
+36% of double tops will bustOf those that bust...67% will single bust...5% will double bust...28% of them will triple bustSingle busted patterns will see price rise by 54% on averageNon-busted double tops (which is a double bottom) will see price rise by 50% on average
+More
+Busted Double Tops: Trading
+I show a chart of Conns (CONN) on the daily scale.
+AnAdam & Adam double topappears at A and B, confirmed at D when the stock closed below the low at C.
+Price did not drop far before climbing up to E and closing above the highest peak in the pattern. That busted the stock.
+A buy stop placed a penny above the price at A would work well in this situation.
+Price continued its strong straight-line run upward until rounding over and peaking at F. If you did not take profits near that peak, they were surrendered to the market.
+The move from E to F measured (9.98 - 6.92)/6.92 or 44%.
+More
+-- Thomas Bulkowski

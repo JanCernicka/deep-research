@@ -1,0 +1,38 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 307 to 320.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Adam is a term that describes how the top looks, in this case, Adam sports a narrow, pointed top, perhaps with a one-day upward spike. The Eve top is more rounded looking and wider. If Eve
+has spikes, they tend to be more numerous and shorter. Many times the difference between Adam and Eve is the width of each over their entire height. Adam tops tend to remain narrow but
+Eve tops widen substantially over their height. When trying to decide which is which, ask yourself if the two tops appear different or similar. With Eve & Adam, the two should look
+different (the first wide and the second narrow).
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Eve & Adam Double Tops: Important Bull Market Results
+Overall performance rank (1 is best): 16 out of 36Break even failure rate: 21%Average decline: 15%Pullback rate: 64%Percentage meeting price target: 55%The above numbers are based on 662 perfect trades. See theglossaryfor definitions.Score your patternfor performance
+More
+Eve & Adam Double Tops: Identification Guidelines
+CharacteristicDiscussionConfigurationPrice trendUpward leading to the pattern.ShapeTwo distinct tops that look different. Eve appears first and is rounded looking and wider than Adam. Adam comes second and is narrow, an inverted V, often appears 
+as a 1-day price spike.ValleyThe valley drop between the tops should measure at least 10%, but allow exceptions. The figure to the right shows the details.Top priceThe variation between price peaks is small, often less than 3%. The two tops should appear to peak near the same price. The figure to the right shows 
+the details for generic double tops.SeparationThe twin peaks are several weeks apart with most falling in the 2 to 6 week range. The figure to the right shows the details.ConfirmationThe double top confirms as a true double top once price closes below the valley between the two peaks.VolumeUsually higher on formation of the left peak.
+More
+Eve & Adam Double Tops: Trading Tips
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak (B in the figure to the right) to the lowest valley (A) in the pattern then multiply by the above 
+'percentage meeting price target.' Subtract the result from the breakout price (A) to get the target (C).Price reversalPrice must have something to reverse, so if the rise leading to the double top is small, expect a small decline.ConfirmationWait for confirmation -- price to close below the valley floor (point A in the figure to the right). If you don't wait, there's a 60% chance that price 
+will continue higher without confirming the double top.Trend endIf a double top appears after a long-termdecline(meaning the double top appears as part of an upward retrace in a downtrend), confirmation of the top 
+may mean that the end of the decline is near (10% to 20% below and a month away).TrendsA short-term rise (0-3 months) leading to the double top results in the best post breakout performance.Yearly lowDouble tops with breakouts in the lowest third of the yearly price range outperform.PullbacksPullbacks hurt post breakoutperformance.
+More
+Eve & Adam Double Top: Example
+The figure on the right shows an example of an Eve & Adam double top chart pattern. The Eve top has several days at about the same price level. Adam has a long, single price spike. 
+The two topslookdifferent. Eve is wider than Adam and more rounded looking.
+The Eve & Adam double top chart pattern confirms when price closes below the valley between the two tops, shown here as pointA.
+Price at pointBattempts a pullback but does not quite make it up to the price level of the breakout (A).
+Just by looking at this example, you can see that it fulfills the measure rule. That means the decline after this pattern confirms is well below the height of this pattern projected 
+downward fromA.
+-- Thomas Bulkowski
+More

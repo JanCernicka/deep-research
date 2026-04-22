@@ -1,0 +1,46 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 132 to 148. That chapter gives a complete review of the chart pattern, compared to what is described below.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+The bump-and-run reversal top is a chart pattern that is an excellent good performer in both bull and bear markets, judging by the high average decline after the breakout. 
+The chart pattern was discovered by Thomas Bulkowski in 1996 while researching price prediction techniques using trendlines. Originally 
+called the bump-and-run formation (BARF), the name was changed for obvious reasons.
+Important ResultsIdentification GuidelinesTrading TipsExampleSee AlsoBump-and-Run Reversal Top
+Bump-and-Run Reversal Top: Important Bull Market Results
+Overall performance rank (1 is best): 3 out of 36
+Break even failure rate: 14%
+Average decline: 17%
+Pullback rate: 64%
+Percentage meeting price target: 44%
+The above numbers are based on 1,488 perfect trades. See theglossaryfor definitions.
+Bump-and-Run Reversal Top: Identification Guidelines
+Consult the associated figure on the right.
+CharacteristicDiscussionBARR TopArithmetic scaleUse the arithmetic chart, not the semi logarithmic one because you will use it to measure vertical distances.Rising trendlineA trendline connecting the price valleys rises upward at 30 to 45 degrees, but this varies with scaling. Do not use horizontal or near-horizontal trendlines
+	and avoid patterns with steep (over 60 degrees) trendlines.Lead-in phaseThe lead-in is the section at the start of the pattern and it precedes the bump phase. Price follows a rising trendline. The figure to the lower right 
+	shows an example.Lead-in heightThe tallest distance in the first quarter of the chart pattern, measured vertically, is the lead-in height. Must be at least $1, but 
+preferably $2 or more. The chart on the right shows the measure between the two blue dots, vertically, from trendline to price low.Lead-in durationAt least a month, but be flexible.Bump phasePrice rises in the bump phase following a steeper trendline (45 to 60 degrees) on high volume usually after a favorable event (earnings report, rating upgrades). 
+	Price rounds over and eventually returns to the lower, 30-degree trendline setup in the lead-in phase. The chart on the right shows an example.Bump heightMeasured from the peak to the 30-degree trendline, it should be at least twice the lead-in height (but be flexible). The chart on the right shows an example 
+between the two blue dots.Downhill runAfter price returns to the 30-degree trendline, price may bump up and form additional bumps or slide along the trendline before plunging 
+lower in a downhill run. The figure to the right shows one bump up followed by the downhill run.VolumeHigh at the start of the pattern, at the bump start, and at the downward breakout (where price pierces the 30-degree trendline).ConfirmationThe pattern confirms as a valid one when price closes below the 30-degree trendline. If price does not close below the trendline, then you do NOT have a valid 
+pattern.
+More
+Bump-and-Run Reversal Top: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleUse the bottom of the chart pattern (A) as the target.BreakoutSell an existing holding or sell short when price closes below the 30-degree trendline AB at B.ConfirmationWait for confirmation before placing a trade.Warning lineDraw a line parallel to the 30-degree trendline and lead-in height above it (the lowest line parallel to AB). The line warns that the stock is making a move 
+	and is entering the sell zone, an area between the warning and sell lines.Sell lineDraw additional trendlines parallel to the warning line, each lead-in height above it (E, shown as the green arrows). Consider selling when price touches the 
+	sell line, especially if the bump is narrow not rounded. Delay selling if price continues moving up. When the stock rounds over and touches a lower sell line (C), then close out 
+	your position. The figure to the right shows the sell lines and price piercing a lower sell line, suggesting it is time to take profit.PullbacksPullbacks hurt performance. The link to the left defines a pullback, and thislinkshows 
+    performance.Dual bumps18% to 21% show additional bumps after the first one. The second bump would begin at B, rise up, round over and crash through the 30-degree trendline for a 
+    downward breakout.
+More
+Bump-and-Run Reversal Top: Example
+The above figure shows an example of a bump and run reversal top chart pattern, highlighted by the blue trendline.
+Price begins the bump and run reversal at A and moves up in a confined trading range 
+until the bump phase begins at B. Price zooms upward and then moves in a wide trading
+range, forming a descending triangle chart pattern (red lines). Price tumbles downward
+out of the descending triangle and pierces the 30-degree trendline at C, staging a 
+breakout.
+-- Thomas Bulkowski
+More

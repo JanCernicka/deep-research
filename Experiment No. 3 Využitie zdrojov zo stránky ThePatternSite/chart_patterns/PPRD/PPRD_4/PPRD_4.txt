@@ -1,0 +1,2 @@
+The PPRD is highlighted by the red box on the chart. The entry is a buy stop a penny above the top of the PPRD and a stop loss order is placed a penny below the bottom of the pattern.
+In this example, the entry triggers the day after the pattern completes. Price climbs far enough to reach the target exit where the position is sold. It reaches the target before the stop loss, so the trade is profitable.

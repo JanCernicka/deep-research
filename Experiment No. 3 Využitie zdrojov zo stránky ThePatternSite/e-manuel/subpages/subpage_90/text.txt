@@ -1,0 +1,31 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 164 to 178. That chapter gives a complete review of the chart pattern, including tour, identification guidelines, focus on failures, performance statistics, trading tactics, and sample trade. Below is just a sliver of the information contained in the book.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Important ResultsIdentification GuidelinesTrading TipsExampleSee AlsoInverted Cup with Handle Chart Pattern
+Inverted Cup with Handle: Important Bull Market Results
+Overall performance rank (1 is best): 6 out of 36
+Break even failure rate: 18%
+Average decline: 17%
+Pullback rate: 67%
+Percentage meeting price target: 62%
+The above numbers are based on 556 perfect trades in a bull market. See theglossaryfor definitions.
+Inverted Cup with Handle: Identification Guidelines
+CharacteristicDiscussionRounded turnLook for a smooth, rounded looking turn (an inverted cup), but allow exceptions.Cup rimsThe two cup rims should bottom near the same price.Cup handleTo the right of the cup should be a handle.Cup retraceHandle must not rise above the cup top but often retrace 30% to 60% up the height of the cup.ConfirmationThe pattern confirms as a valid one when price closes below the right cup lip.
+More
+Inverted Cup with Handle: Trading Tips
+Trading TacticExplanationThe Measure RuleTrendlineMeasure ruleCompute the handle height (the distance between the tworedlines in the Measure Rule figure to the
+right). Subtract the result from the price of the right rim low. The result is the price target.Head-and-shoulders topIf another handle forms to theleftof the cup, you might have a head-and-shoulders top chart pattern with a fat head,
+the shoulders being the cup handles.ShortWhen price closes below the right rim low, short the stock.TrendlineDraw a trendline down (if possible) from the handle tops and extend it into the future. When price closes above this 
+trendline, cover your short. I show this in the Trendline figure to the right as price crossing theredline.Measured move downThe handle may be the corrective phase of a measured move down chart pattern. Use the MMD measure rule to compute a 
+price target.Yearly lowPerformsbest when the breakout is near the yearly low.Even rimsWhen the cup rims bottom at the same price, the chart pattern tends to perform better than do those with uneven rims. The Trendline figure shows this as the 
+even lows atAandB.PullbacksPullbacks hurt post breakoutperformance.
+More
+Inverted Cup with Handle: Example
+The above figure shows an example of an inverted cup with handle chart pattern (inred). Price makes a gentle rounding turn,
+forming the inverted cup. Following the cup is the handle, a flat region in this example that stretches from March and
+into April. Price jumps upward for several weeks and creates another inverted cup (ingreen) before starting a new trend downward.
+-- Thomas Bulkowski
+More

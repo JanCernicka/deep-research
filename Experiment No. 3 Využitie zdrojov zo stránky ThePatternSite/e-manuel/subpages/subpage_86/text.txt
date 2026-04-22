@@ -1,0 +1,40 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns,
+pictured on the right. The chapter gives a complete review of the chart pattern, compared to what is described below.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Complex Head-and-Shoulders Top
+Complex Head-and-Shoulders Top: Important Bull Market Results
+Overall performance rank (1 is best): 7 out of 36
+Break even failure rate: 18%
+Average decline: 17%
+Pullback rate: 66%
+Percentage meeting price target: 47%
+The above numbers are based more than 650 perfect trades. See theglossaryfor definitions.
+Complex Head-and-Shoulders Top: Identification Guidelines
+CharacteristicDiscussionPrice trendUpward leading to the pattern.ShapeA head-and-shoulders top with multiple shoulders or multiple heads, but rarely both.SymmetryThe shoulders should peak near the same price, be nearly the same distance from the head, and look similar (both wide or both narrow peaks) compared to their mirror opposite.VolumeUsually higher on the left side of the pattern.NecklineJoins the lowest armpits and is often nearly horizontal. Rarely does it slope steeply.ConfirmationThe pattern confirms as valid when price closes below an up-sloping neckline or below the right armpit when the neckline slopes downward.
+More
+Complex Head-and-Shoulders Top: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleInner Head & ShouldersMeasure ruleCompute the height from the highest head (A) to the neckline directly below 
+(B) and then multiply it by the "percentage meeting price target" (see "Important Bull Market Results") before subtracting it from the breakout
+price (C). The breakout price is where price crosses
+an up-sloping neckline, or when the neckline slopes downward, use the right shoulder armpit. The figure to the right shows an example, but uses ahead-and-shoulders
+top.Price reversalPrice must have something to reverse, so if the rise leading to the pattern is small, expect a small decline.ConfirmationWait for confirmation before placing a trade.TrendsA short-term rise leading to the pattern results in the best post breakout performance.Price velocityA high velocity rise leading to the pattern often results in a larger decline post breakout. The link to the left explores this.Inner H&SIf the pattern shows an inner head-and-shoulders top, then trade it. The figure to the right shows an example.NecklinePatterns with near horizontal necklines perform best.Yearly middlePatterns in the lowest third of the yearly price range perform best (this may change with more study samples).PullbacksPullbacks hurt post breakout performance. The link to
+the left defines terms while thislinkexplains performance details.SymmetryPatterns with an extended right shoulder perform marginally better.
+More
+Complex Head-and-Shoulders Top: Example
+The figure on the right shows an example of a complex head-and-shoulders top chart pattern.
+This example has two left shoulders (LS), and two right shoulders (RS). The blue
+neckline is not very steep but if you use that as the standard breakout method, where price closes below adown-slopingneckline,
+it will be at a lower price than if you use the right shoulder armpit low (the dashedredline). The neckline, incidentally, joins the lowest low (armpit) to the left of the head with the lowest low (armpit) to the right of the head.
+Notice how price atBreturns to the launch point,A. 
+This often occurs when price moves up quickly leading to the chart pattern -- a decline takes price nearly back to the staring price.
+-- Thomas Bulkowski
+More

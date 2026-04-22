@@ -1,0 +1,4 @@
+I show a sample trade in iShares U.S. Aerospace & Defense ETF (exchange traded fund, ITA).
+The 3LR is circled in red. I placed a stop-loss order a penny below the pattern's low to protect against a big loss, and a buy stop a penny above the high to enter the trade quickly.
+The height of the pattern is the highest high minus the lowest low in the 4-bar pattern. Multiply that by two and add it to the pattern's high gives a price target for the setup. When price reaches the target, sell.
+As the chart shows, the ETF missed the target and booked a loss.

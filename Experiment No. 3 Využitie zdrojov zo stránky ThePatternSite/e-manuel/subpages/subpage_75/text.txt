@@ -1,0 +1,59 @@
+Updated with new statistics on 12/29/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+SummarySingle BustedDouble BustedTriple BustedPerformanceTradingSee Also.
+Busted Rectangle: Summary
+Price can breakout of a rectangle in any direction. When price moves no more than 10%, reverses direction, and closes beyond the side opposite the breakout, it busts the chart pattern.
+For the statistics, I'll share with you numbers from rectangle tops because they have more busts than rectangle bottoms.
+Busted rectangle tops with upward breakouts see price drop an average of 11%. Downward breakouts rise an average of 49%. That's for all types of busted rectangles (single, double, triple and more).
+If you are lucky enough to ride a single busted rectangle, then the average drop is 22% (upward breakouts which bust downward) and the average rise is 71% (yes, 71% for downward breakouts which bust upward).
+Busted Rectangles: Single Busted
+I show a chart of a single bustedrectanglein Bemis (BMS) on the daily scale. The rectangle is highlighted by red trendlines
+and price crosses the chart pattern from side to side, filling the white space and touching each trendline at least twice.
+Price breaks out of the rectangle at A and rises to B. That move is no more than 10% before price crosses the rectangle and closes below the bottom of the rectangle at C.
+When that happens, it busts the rectangle. Price continues down more than 10% (not shown), completing the single busted rectangle.
+For a single bust, look for:
+Price breaks out either upward or downward from an rectangle byclosingoutside of the trendline border. This occurs at A in the figure.Price must move no more than 10% before reversing (the rise from the top red line to B).For upward breakouts, price then closes below the bottom of the rectangle (C). For downward breakouts, price closes above the top of the rectangle.Price continues moving in the new direction by more than 10% (the move below C).
+For the last point, 4, if price fails to move more than 10%, then it could be forming a double busted rectangle.
+More
+Busted Rectangles: Double Busted
+The figure to the right shows an example of a double busted rectangle in Gilead Sciences (GILD) on the weekly scale.
+The rectangle appears between the red lines in mid January and extending into February. Price pokes its head out the top of the rectangle at A and rises to B. That move is no more
+than 10%.
+Price then closes below the bottom of the rectangle at the candle shown at C. This busts the rectangle for the first time.
+Price rebounds and moves up, closing above the top blue line, busting the rectangle for the second time at D. The stock could drop and cross the rectangle again, busting it for
+a third time, but so far, that hasn't happened.
+For a double bust, look for these elements.
+Price busts a rectangle for the first time (point C in this figure).Price must move no more than 10% before reversing (the drop from the bottom blue line to the low at candle C).Price reverses direction again, closing either above the top or below the bottom of the rectangle (The move from C to a close above the top trendline, at D).Price moves more than 10% in the new direction.
+If price fails to move more than 10% in the new direction, then it could be a triple busted rectangle.
+More
+Busted Rectangle: Triple Busted
+Loews (L) on the daily scale, pictured on the right, is an example of a triple busted rectangle.
+The rectangle is outlined in red on the far left of the chart. Price closes below the bottom trendline at A, making a downward breakout. Price drifts down to B, but that move
+is no more than 10% from the bottom of the rectangle. Then the stock rises to C, busting the rectangle for the first time. The rise above the top blue line (the top of the rectangle) is no more than 10%.
+Price moves down to D where it closes below the bottom blue line (below the bottom of the rectangle). This busts the rectangle for the second time.
+The move from the blue line to the low after D is no more than 10% before price reverses.
+Price climbs to E where it closes above the top of the rectangle, busting it for the third time. At this point, for testing purposes, I stop counting. However, this stock busts the
+rectangle a fourth time and heads lower, completing the busting cycle at four when price moves more than 10% in the new direction.
+Notice that the two green lines highlight a double busted rectangle. Price breaks out downward, rises to G where it busts the rectangle for the first time and then drops to
+H where it closes below the bottom of the rectangle. This busts it for the second time. Price then drops more than 10% below the bottom of the rectangle, completing the busted count
+process.
+For a triple (or more) busted rectangle, look for the following:
+Find a double busted rectangle except that price fails to move more than 10% after the second bust (the up and down moves to D in this example).Price reverses direction again and closes below the bottom or above the top of the chart pattern, busting it for a third time (E).If price fails to move by more than 10% before reversing and closing on the opposite side of the rectangle, additional up and down busted cycles may continue.
+More
+Busted Rectangles: Performance
+Here's a few statistics from the book. This is for rectangle tops with downward breakouts (so they bust upward) in bull markets.
+51% of rectangle tops will bustOf those that bust...66% will single bust...3% will double bust...31% of them will triple bustSingle busted patterns will see price rise by 71% on averageNon-busted rectangle tops will see price rise by 51% on average
+More
+Busted Rectangles: Trading
+How could you trade a busted rectangle? The figure on the right gives an example.
+A small rectangle appears in June 2011 in Zebra Technologies (ZBRA). Price breaks out upward from this pattern. Price does not rise by much (no more than 10%) before
+reversing.
+Price busts the rectangle at A when it closes below the bottom of the rectangle. Price continues dropping to B, bounces, and completes its drop to C (so far).
+If you placed an order to short the stock a penny below the bottom of the rectangle, that would have gotten you into the stock at 39.67.
+Once the down trend got going and you recognized a straight-line run down, then placing a stop a penny above the prior candle would work well. That would take you out
+of the trade when price moved above the top of candle B. The low at B is 30.03 and the exit price is 32.38.
+Thus this trade could have made 18% (39.67 to 32.38).
+More
+-- Thomas Bulkowski

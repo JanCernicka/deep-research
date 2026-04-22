@@ -1,0 +1,39 @@
+Statistics updated on 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns,
+pictured on the right. That book gives a complete review of the chart pattern, compared to what is described below.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+The bump-and-run reversal bottom is a chart pattern that is a surprisingly good performer in both bull (ranking best for performance) and bear markets (ranking second best). 
+It has a low break even failure rate and high average rise after the breakout. Discovered by Thomas Bulkowski in 1999.
+Important ResultsIdentification GuidelinesTrading TipsExampleSee AlsoBump-and-Run Reversal Bottom
+Bump-and-Run Reversal Bottom: Important Bull Market Results
+Overall performance rank: 1 (best) out of 39
+Break even failure rate: 9%
+Average rise: 55%
+Throwback rate: 61%
+Percentage meeting price target (pattern's top): 76%
+The above numbers are based on 1,099 perfect trades. See theglossaryfor definitions.
+Bump-and-Run Reversal Bottom: Identification Guidelines
+Consult the associated figure on the right. The numbers cited should be used as guidance, not firm rules. For example, if the lead-in trendline drops by more than 45 degrees, it can be fine.
+CharacteristicDiscussionBARR BottomArithmetic scaleUse the arithmetic chart, not the semi logarithmic one because you will use it to measure vertical distances.ShapeA frying pan, tilted down, with the handle on the left.TrendlineDuring the beginning of the pattern, price often follows a down-sloping trendline that ranges from 0 to 45 degrees (rarely more).Lead-in phaseThe handle portion of the frying pan is called thelead-inphase as it leads in to the bump 
+	phase. The chart to the lower right shows the location.Lead-in heightMeasures from the trendline drawn across the highs to the handle low. Select the widest distance between the trendline and the low, measured
+	vertically, in the first quarter of the chart pattern. The chart to the right shows an example. The height is between the two blue dots.Lead-in durationAt least a month (average is 35 days), but this varies widely.Bump phaseThis is the frying pan. The down-sloping trendline deepens to 60 degrees or more. Price drops rapidly then levels out and turns around, 
+    forming a rounded turn. Price may pause at the 0 to 45-degree trendline (see Trendline above) before moving higher. The chart to the right shows the location of the bump phase.Bump heightMeasured from the trendline to the lowest low, vertically, and it should be at least twice the lead-in height (but allow variation). The chart to the right shows
+    the measure between the two blue dots.Uphill runAfter the bump phase, price begins an uphill run. I show the run phase on the chart to the right.VolumeHigh during the start of the pattern, the bump start, and upward breakout.ConfirmationThe pattern confirms when price closes above the down-sloping trendline. Do NOT accept any patterns which does not show a close above the blue 
+    trendline (after pattern's end).
+More
+Bump-and-Run Reversal Bottom: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleThe highest high in the pattern (point A in the chart to the right) is the target.BreakoutBuy when price closes above the down-sloping 0 to 45-degree trendline, B. Alternatively, draw several trendlines 
+	parallel to and lead-in height below the top trendline (the green arrows at E). Buy when price fails to close below the next lower trendline and rises above the adjacent, higher 
+	trendline (C).Old highWhen price rises to the old high (A, where the pattern begins) consider selling if the stock shows weakness.ThrowbackThrowbacks hurt performance. The link to the left explains what to look for and thislinkdiscusses performance.Dual bumpA second downward bump occurs 12% of the time. The bump would begin at B, round downward before joining back with the trendline and staging an upward breakout.
+More
+Bump-and-Run Reversal Bottom: Example
+The chart on the right shows an example of a bump and run reversal bottom chart pattern.
+Price begins the pattern at A and forms the lead-in phase followed by the bump phase. The lead-in height (C) measured vertically, is less than half the bump phase height (D), 
+also measured vertically, as required.
+The two measure from the trendline to the lowest low directly below (not to where the green arrows point, but the low price directly below).
+Price breaks out upward (where the price bar and red line intersect in November) and throws back within a few days, but eventually fulfills the measure rule by climbing to B, near the launch price of A.
+-- Thomas Bulkowski
+More

@@ -1,0 +1,45 @@
+For more information on this pattern, readEncyclopedia of Chart Patterns,
+pictured on the right.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Statistics updated on 8/26/2020.
+Diamonds are as tough to spot as night crawlers in the grass on a summer night. Most often, you'll find diamond bottoms in a bull market with an upward breakout. A redeeming 
+quality of diamond bottoms is that a quick rise sometimes follows a quick decline.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Diamond BottomScore your chart pattern forperformance by clickinghere
+Diamond Bottoms: Important Bull Market Results
+Overall performance rank for up/down breakouts: 27 out of 39/1 (best) out of 36
+Break even failure rate for up/down breakouts: 13%; 15%
+Average rise/decline: 39%; 19%
+Throwback/pullback rate: 52%; 67%
+Percentage meeting price target for up/down breakouts: 73%; 55%
+The above numbers are based on 477 perfect trades. See theglossaryfor definitions.
+Diamond Bottoms: Identification Guidelines
+CharacteristicDiscussionPrice trendDownward leading to the pattern.ShapeLooks like a diamond, but usually one tilted to the side.TrendlinesPrices form higher peaks and lower valleys (abroadening pattern) in the first part of the pattern, then price action narrows with lower peaks and higher
+valleys. Trendlines outline many of the peaks and valleys, forming a diamond shape.TouchesPrices will touch each trendline once or twice. Don't worry if your lines cross some of the price outliers.Volume trendDownward trend 67% of the time.BreakoutUpward 74% of the time, when price closes outside one of the trendline boundaries.
+More
+Diamond Bottoms: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RulePrice TrendHalf StaffMeasure ruleSee the measure rule figure to the right. Compute the height from the
+highest peak (A) to the lowest valley (B) in the pattern and then multiply it by the above 'percentage meeting price target.'
+Add it (upward breakouts) or subtract it (downward breakouts) from the breakout price (blue line) to get the price target (C).Price trendSee the price trend figure to the right. If price makes a quick, nearly vertical drop (A) leading to the diamond and the 
+breakout is upward, expect price to recover back to the price at which it started the plunge (B). Also, price must have something to 
+reverse. Diamonds with short-term (less than three months) or intermediate-term (three to six months) price trends leading to the diamond perform best, depending on market condition
+and breakout direction.Half staffSee the half staff figure to the right. If the diamond 
+acts as a continuation pattern, meaning that price exits (CtoDin the same direction as 
+it entered the pattern (AtoB), then the diamond can act as a half-staff
+pattern (half the move is still ahead). The move after the breakout (CD) will often fall 
+short, so look for overhead resistance or underlying support where price might stall.Price velocityHigh velocity moves after the pattern often follow high velocity moves leading to the pattern.Yearly low, middleFor best performance, avoid diamonds with breakouts near theyearly high.Volume trendA fallingvolume trendfor upward breakouts results in the best post breakout performance.ThrowbacksandpullbacksThrowbacksandpullbackshurt post breakout performance.
+More
+Diamond Bottoms: Example
+The above figure shows an example of a diamond bottom chart pattern. Many times the diamond chart pattern is skewed 
+or pushed to one side, making diamonds difficult to spot. In this example, outliersAandBhide the diamond shape.
+Notice that price atDtries to climb back to the launch pointCbut does not quite make it. That is typical behavior so plan accordingly when you trade. This diamond bottom also
+shows a U-shaped volume pattern.
+-- Thomas Bulkowski
+More

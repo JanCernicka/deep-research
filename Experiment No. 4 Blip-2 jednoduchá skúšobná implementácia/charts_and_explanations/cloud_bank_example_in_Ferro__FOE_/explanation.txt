@@ -1,0 +1,10 @@
+The above figure shows an example of a cloud bank, C, on the weekly scale. Notice that the horizontal pattern stretches as far back as 1992. Price touches the 
+red trendline multiple times over the years. The bottom of the cloud bank is at 14 with a top at about 30.
+Note that I use the semi-log scale which tends to expand or compress large moves (in this case, compresses those at the top of the chart and expands them on the bottom).
+The stock reached the lowest low near 1, making a potential profit huge ($13 profit to $1 of risk). However, I suggest you wait for price to rise above the 30-week simple moving average.
+(I use the simple moving average because I have found it tends to hug price better when it turns than does the exponential moving average.)
+Waiting is almost always a good decision even though you will be buying in at a higher price. What you don't want to do is buy as price keeps tumbling in a bear market, and the 30-week moving
+average helps prevent that.
+If you waited for price to cross the 30-week moving average before buying, that would have signaled a buy at about $3.50. Price returned to the bottom of the cloud in October 2010 and
+has climbed to a high of 25.50 in November 2017. As I write this in August 2018, it still is working to climb above the top of the cloud.-- Thomas Bulkowski
+More

@@ -1,0 +1,4 @@
+2 / 3
+Circled in red is the V pivot, a 3-bar pattern. I show this chart because the pivot appears in an upward price trend. My computer program 
+    still calls this a reversal because price changes trend from slightly downward to up (it's at the bottom of a retrace).
+Another example appears on the next slide.

@@ -1,0 +1,8 @@
+Overall performance rank (1 is best): not ranked, but it if were, the rank would be 4 out of 40
+Break even failure rate: 9%
+Average rise: 51%
+Throwback rate: 66%
+Percentage meeting price target: 86%
+The above numbers are based on 755 perfect trades. See the
+glossary
+for definitions.

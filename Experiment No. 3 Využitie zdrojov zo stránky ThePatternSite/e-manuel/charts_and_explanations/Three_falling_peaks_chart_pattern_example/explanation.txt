@@ -1,0 +1,9 @@
+The above figure shows an example of the three falling peaks chart pattern. Peaks 1, 2, and 3 mark the three peaks of
+the chart pattern. Point 4 is the confirmation price, the price at which squiggles on the stock chart become a three falling
+peaks chart pattern.
+Taking the height from peak 1 (the highest high in the three falling peaks chart pattern) and valley 4 (the lowest
+low between the three peaks), multiplying it by 23% (the percentage meeting price target from Important Bull Market
+Results table) gives a target of about 77. When the stock opened after the company issued an
+earnings warning, price gapped lower and reached the target the same day. Basing a new target on the full height (point 1 minus point 4, subtracted
+from point 4) gives a target of about 69. The stock reached that target within the month.
+-- Thomas Bulkowski

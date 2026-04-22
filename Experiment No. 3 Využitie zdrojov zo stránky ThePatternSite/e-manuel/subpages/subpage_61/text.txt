@@ -1,0 +1,48 @@
+Added lessons: 5/22/2024.
+For more information on this pattern, readEncyclopedia of Chart Patterns, 3rd Edition.
+If you click on the link and then buy the book (or anything else) while you're there, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Performance of descending broadening wedges is near the bottom of the list. You'll find found most often with upward breakouts in a bull market. Downward breakouts are rare. As with 
+other broadening patterns, partial rises and declines predict the breakout direction. Partial declines work particularly well, but are difficult to distinguish from the pauses that 
+normally occur as price bounces from trendline to trendline.
+Important ResultsIdentification GuidelinesTrading TipsExampleTrading LessonsSee AlsoDescending Broadening Wedge
+Descending Broadening Wedges: Important Bull Market Results
+Overall performance rank for up/down breakouts (1 is best): 27 out of 39/29 out of 36
+Break even failure rate for up/down breakouts: 18%/35%
+Average rise/decline: 39%/13%
+Throwback/pullback rate: 62%/64%
+Percentage meeting price target for up/down breakouts: 83%/32%
+The above numbers are based on 757 perfect trades. See theglossaryfor definitions.
+Descending Broadening Wedge: Identification Guidelines
+CharacteristicDiscussionPrice trendCan be up or down leading to the pattern.ShapeA megaphone tilted down.TrendlinesBoth trendlines slope downward.TouchesFor proper identification, look for atleastfive trendline touches (three or more touches of one trendline, two or more of the other) at minor highs or lows. Price cutting through a trendline doesn't count as a touch (that happens most at the start and breakout of the pattern).Volume trendTrends upward.
+More
+Descending Broadening Wedge: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleFor upward breakouts, use the highest peak (A) in the chart pattern as the target. For downward 
+breakouts, compute the difference between the highest peak (A) and the lowest valleyBin the chart pattern to get the height. Multiply the height by the above "percentage meeting price target" and then subtract
+it from the lowest valley (B) to get a price target.Intraformation tradeShort at the top (1) when price heads down. Cover at the bottom trendline (2).Buy at 3rd touchWhen price touches the bottom trendline for the third time (see point3) and begins rising, buy. Price may 
+breakout on the following trip across the chart pattern.Short at the topWhen price touches the top trendline (1) and begins falling, sell or sell short.Partial riseA partial rise works just 36% of the time, so don't rely on it.Partial declineA partial decline works 79% of the timePrice trendFor upward breakouts, the best performing patterns are those with a long-term (more than six months) rise leading to the pattern.Yearly lowFor both breakout directions, the best performing are those with breakouts within a third of the yearly low, but the results are close.Volume trendDownward breakouts favor a rising volume trend and upward breakouts show better performance when volume trends downward throughout the pattern.BreakoutThe breakout direction is upward 72% of the time.ThrowbacksandpullbacksPullbackshurt performance. Throwbacks see no performance difference.
+More
+Descending Broadening Wedge: Example
+The above figure shows an example of a descending broadening wedge chart pattern. The formation begins at pointA. This long and loose descending broadening wedge is typical for this chart pattern type. 
+A partial decline forms atB, and that might be the only redeeming feature of this chart
+pattern. However, price breaks out upward and reaches the target within a week of the breakout. The target appears as 
+the dashedgreenline on the chart.
+Descending Broadening Wedge: Trading Lessons
+I present the information in slider format, so be sure to click the left or right arrows to view another slide.
+For targets, I used the pattern's height added to the top of the pattern (Patternz software automatically calculates this for you). This is different from the measure rule target which is the top of the pattern 
+for upward breakouts.
+Descending Broadening Wedge: Lessons Summary
+Not shown in the slide list is that patterns that form after a long uptrend may be closer to the trend's end than the start. Try to gauge if
+the up trend is long (like a year or more) and if the pattern is closer to the end than the beginning of the trend. Because we can't know when the trend will end, you're guessing. But if the uptrend has been
+in existence for a long time, then the risk of failure is higher.
+Slide 1. Busted patterns work.Slide 2. Trade upward breakouts.Slide 3. Long at the bottom?Slide 4. Beware steep patterns.Slide 5. An example of a steep wedge.Slide 6. Avoid delayed upward breakouts.Slide 7. Retrace in uptrend works.Slide 8. Place stop a penny below pattern's bottom.
+1 / 8This chart shows an example of a busted (or soon to be busted) descending broadening wedge. Price breaks out downward, drops some but not much, before reversing and staging an upward breakout.Next slide please.2 / 8Trade upward breakouts, not ones that breakout downward (by that I mean it's best to enter a long trade when price breaks out above the top trendline. I avoid going short). A breakout happens when price closes above the top trendline, like that shown. 
+    In this example, the stock retraced but remained a few cents
+    above a stop loss order placed a penny below the bottom of the chart pattern. This one went on to make a nice gain.Next slide please.3 / 8Be careful going long at the bottom trendline. If you buy HON at point 1, you can ride it up to the top trendline, 2. Sell there. If you hang on, you might have an upward breakout or you could
+    watch your stock tumble to 3. At 4, it slides below the bottom of the chart pattern and likely hits a stop placed there. Price bounces to the green circle before dropping to 5.The problem with buying at a bottom trendline touch is that the stock could breakout downward. If you bought at 3, for example, expecting an upward bounce, it broke out of the pattern downward instead.The inset shows an example of a wedge with a downward breakout.Next slide please.4 / 8Beware steep patterns. If a wedge has steep trendlines, the pattern's height makes for a taller price target. Shallower patterns seem to work better (more reliable, but I haven't tested this) and the 
+    price target is closer.Here I show a shallow descending broadening wedge. Not shown but the stock went onto a big gain.Next slide please for a steep pattern.5 / 8Compare the slope of this descending broadening wedge with the prior chart. This has trendlines with a steep slope. The breakout, in this example, is upward but the pattern fails to reach its target
+    calculated by the height of the pattern added to the price at the top of the pattern. Sometimes, you may wish to use the top of the pattern as the target for unusually tall wedges.Next slide please.6 / 8Here's an example of where the upward breakout happens well after the pattern ends. Price collapses and the trade fails. Avoid those situations, like this one, where the breakout is delayed.Next slide please.7 / 8A downward retrace (where the wedge sits in this example) in an uptrend works well when the uptrend resumes. This type of setup seems to work well (when the wedge forms in the retrace and price breaks out upward).Next slide please.8 / 8Place a stop loss order a penny below the bottom of the chart pattern to help limit a loss.Dne Eht (The End spelled backwards)❮❯
+-- Thomas Bulkowski
+More

@@ -1,0 +1,13 @@
+
+Below is the monthly chart of the Dow Jones Industrial Average 30 from 2000 to 2012 which shows
+the downtrend example. This Average recorded the highest of US$13,930 on October, 2007 and
+then came the 2008 financial crisis triggered by the bankruptcy of Lehman Brothers, and fell down
+to US$7,062 on February, 2009.
+Line 1 drawn from A to B and extended.
+Line 2 drawn from B to C and extended was added because the pitch of falling became much faster.
+The turning point of the stock price was the price just over the Line 2 and after that the price was
+rising up tremendously. Especially, the time when the price crossed over Line 1, the market became
+more confident on the uptrend.
+There are several methods of trend line analysis like level line analysis, channel line analysis
+focusing on the detailed movement, fan line analysis focusing on the long-term wave of movement
+and levelling-off trend analysis.

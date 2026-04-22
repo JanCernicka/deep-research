@@ -1,0 +1,53 @@
+401kCovered callsPut optionsShort ETFsCashMoney market fundsCDs
+MattressSee Also
+Updated 4/10/2019.
+If you are invested in the stock market, whether through individual stock ownership or through a 401K or other retirement vehicle, you will want to protect those assets. How do
+you do that? Here are some thoughts, but you will want to check with an expert and do your own research before making changes to your financial empire.
+Asset Protection: 1. 401k
+Many times funds are invested in the company’s stock but sometimes retirement plans give you the option of investing in other securities, such as mutual funds. While you may believe
+that your company will be the next Google, it can also become the next Enron (bankrupt).
+It pays to diversify.
+Talk to the department in your company that handles your retirement funds and see what
+investment options you have. If possible, do not allow your 401k to become top heavy in stock of the company you work for. Otherwise, should the company run into trouble, so could you.
+Asset Protection: 2. Covered calls
+If you expect a stock you own to move little or drop some, then perhaps a covered call is the way to go. It gives the option buyer the right to purchase
+ your stock at a set price. If the stock is below the strike price at expiration, the option expires worthless and you get to keep not only premium you charged for that right but also
+ the stock. If the price is above the exercise price at expiration, you will be forced to sell the underlying stock, but you get to keep the option premium.
+Conservative investors use covered calls to boost their investment returns.
+Before you write (sell) a call, be sure that you won’t mind selling the underlying stock should the price of the stock rise.
+Think of the tax implications (short term versus long term holdings). Not all stocks are optionable.
+Donotget enthusiastic about covered calls and start selling naked calls. That means you sell a call in a stock you don't own. Yes, you collect the premium, but should the stock
+soar, you will be stuck at buying the stock at a price higher than you paid.
+If you are unfamiliar with covered calls, then do research on options before selling a call. For example, if you owned 100 shares of IBM, you would not sell 100 call options because
+one option covers 100 shares.
+Asset Protection: 3. Put options
+If you own a stock and want to protect it in case its price declines, consider buying a put. A put gives you the right to sell the stock at a certain price for a limited time.
+Use puts instead of calls when you fear your stock could drop substantially. An investment consultant I spoke with suggests taking 10% of the stock’s price and
+subtracting that from the current price to get the strike price with an expiration date 2 months out. The downside of puts is that they can expire worthless and cost money to buy in the first
+place. Think of put options as a limited time insurance policy, but an expensive one.
+Asset Protection: 4. Short ETFs
+I have mentioned these many times in myblogand have traded them when I thought the market was going to drop. If you cannot write an option on a utility stock you own,
+for example, then there maybe a short ETF that covers utilities. I avoid low volume ones unless you have a special need. If you see the word "Ultra" in the title, that
+usually means the fund is twice as volatile (leveraged) as the underlying securities. So, you can make or lose a lot twice as fast as normal. For that reason, trade these with care.
+Also, recognize that the ultra series and even the more leveraged ETFs (there are 3x leverage available now), that are best as short-term vehicles. Holding them for the long term
+will likely not give you the return you expect. I blogged about this tracking error in February 2009.
+Asset Protection: 5. Cash
+This is one of my favorites. Rarely am I completely invested in the stock market. With my core "buy-and-hold" stocks (usually utility stocks), I keep them and
+usually ride out the downturn because I may hold them for years, collecting their dividends. With my other stocks (position trades or swing trades),
+I just sell them as they hit their profit targets or get stopped out. Then I remain in cash.
+Asset Protection: 6. Money market funds
+This is where you park your cash when it is not invested. As the holders of the Reserve fund found out, money market funds can break the buck. That means a dollar invested in
+the fundcouldreturn less than a buck when you want to withdraw it.
+To help avoid that, check to see if the fund has a parent company. Often the parent will pump cash into the fund so it maintains $1 a share. The Reserve fund had no such parent,
+so breaking the buck was a lot easier for them (which they did, returning something like 97 cents for every dollar invested).
+And while you are at it, make sure your broker is covered by SIPC and has additional insurance to cover any shortfalls. If they bought additional insurance of $10 million and they
+have a million customers, the insurance won't go far unless it covers each account separately, so keep that in mind.
+Asset Protection: 7. CDs
+This is another method of parking your cash, and I would not mention it except that if you own a CD, make sure it is worth less than $100,000 (or $250,000, depending on the FDIC insurance
+maximum).
+If considering buying a CD over that amount,
+then I suggest you spread it around to as many banks as necessary so that each CD is fully insured by the FDIC. And also verify that your bank is FDIC insured. Some are not.
+Asset Protection: Mattress
+I do not consider this a viable asset protection scheme, but I want to share a news item with you. A woman, I think in England, stuffed her mattress with money during her life.
+As a surprise, her sons bought her a new mattress, and threw out the old one, not knowing it was full of cash. At last report, they were still searching for it at the landfill.
+-- Thomas Bulkowski

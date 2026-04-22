@@ -1,0 +1,6 @@
+The above figure shows an example of a diamond bottom chart pattern. Many times the diamond chart pattern is skewed 
+or pushed to one side, making diamonds difficult to spot. In this example, outliers A and 
+B hide the diamond shape.Notice that price at D tries to climb back to the launch point C but does not quite make it. That is typical behavior so plan accordingly when you trade. This diamond bottom also
+shows a U-shaped volume pattern.
+-- Thomas Bulkowski
+More

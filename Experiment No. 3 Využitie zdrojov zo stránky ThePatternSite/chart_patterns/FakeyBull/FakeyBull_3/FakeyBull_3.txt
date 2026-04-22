@@ -1,0 +1,11 @@
+Place a buy stop a penny above the top (high) of candle 1. For example, if candle 1 has a high price of $10.00, then place a buy stop at $10.01.
+I show the buy stop in the figure on the right as a thin green line (the confirmation line, but entry should be a penny above candle 1).
+If price drops below the low of day 4, cancel the buy stop. You're not looking at a bullish fakey.
+In my review of this pattern, too many pattern see price continue lower. That's why price
+must reverse (move higher) immediately
+after candle 4.
+I show failure of the potential pattern as the thin red line in the figure.
+This pattern has a very high failure rate: 47%. That means almost half of all patterns will see price rise less than 5% above the top of the bullish fakey before reversing and closing
+below the bottom of the pattern.
+Also, consider looking for bullish fakey patterns which rest on support, or look at the price trend leading to the start of the pattern (that is, a rising or falling inbound trend). 
+I haven't evaluated any of these situations in my analysis of the bullish fakey.

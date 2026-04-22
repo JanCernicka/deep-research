@@ -1,0 +1,56 @@
+Initial release: 12/27/24.
+The 2-tall pattern is a variation of the2-dancepattern. While investigating the 2-dance, I found that the 2-tall pattern outperforms, so this sheet takes a closer look.
+SummaryIntroductionIdentification, TradingTarget Exit TestingTarget Exit, Stock PerformanceTarget Exit, ETF PerformanceTarget Exit, Cryptocurrency PerformanceSee Also2-Tall
+2-Tall: Summary
+The 2-tall pattern is a double bar pattern, with both bars at least twice (or 1.5x) as tall as the one-month average height. Because of the height, it'll be hard to find in ETFs and cryptocurrency.
+In stocks, though, it performs well regardless of the inbound price trend. However, you'll find that, on average, 2-tall patterns acting as reversals of the downtrend do best.
+2-Tall: Introduction
+The 2-tall pattern is easy to recognize, and the charts accompanying this article give examples. Look for two adjacent price bars that are unusually tall. What doesunusually tallmean?
+I computed the average height of the price bars a month (22 price bars) before the start of the 2-tall pattern. The 2-tall pattern has a height that is at least twice as tall as the average, but even 1.5 times the height
+works well and more prolific.Bothprice bars must meet the minimum height restriction.
+I only tested upward breakouts from the pattern, not downward ones.
+2-Tall: Identification and Trading Guidelines
+For finding and trading the 2-tall pattern, the following table shows suggestions.
+CharacteristicDiscussionPrice trendUp or down leading to the start of the 2-tall, but downtrends with upward breakouts (reversals of the downtrend) work best.ShapeTwo tall (at least 1.5 times the 1-month average price bar height, but for the best performance, look for twice the average) and adjacent price bars. ForTarget Exit Testing, 
+	I used twice the height of the 1-month average price bar height.BreakoutI only tested upward breakouts. A breakout happens when price rises above the top of the higher of the two price bars in the pattern.TradingPlace a buy stop a penny above the top of the higher of the two price bars in the pattern, and a stop loss order a penny below the bottom of the lowest of the two.Target ExitI used a price target to exit the trade at twice the height of the 2-tall pattern added to the top of it. I ignored potential trades that put the target more than 20% away 
+	(unrealistic gain).VehicleI tested this in stocks, ETFs, and cryptocurrency, and it performed well in each, but ETFs and cryptocurrency trades were rare.SimilarThis pattern is similar topipeson the daily chart, but has fewer restrictions than pipes. The 2-tall pattern trades on the daily charts while pipes do best on the weekly.
+	It's possible that 2-tall will do well on the weekly scale, too, but I haven't checked.
+2-Tall: Target Exit Testing
+To test the 2-tall pattern, I used the same method as I used to test other small patterns. Once identified as a valid 2-tall pattern (meaning two tall (at least twice the 1-month average height) and 
+adjacent price bars), I used a buy stop placed a penny above the top of the highest bar in the pattern. A stop loss placed a penny below the bottom of the price bar helped limit any loss. I sold the security 
+if it reached a price that was at least twice as high as the 2-tall pattern added to the top of it. See the adjacent figure. The height of the pattern is the vertical distance between the two green lines 
+(highest price bar to lowest price bar in the pair).
+Because I used the daily chart, I discarded any trade which showed a buy and sale on the same day. In actual trading, you might find that a trade entry
+and exit triggered on the same day, but I couldn't tell which came first, so I disallowed the condition.
+In the tests that follow, I measured only upward breakouts in bull markets. The benchmark uses the same securities as the 2-tall but picks two adjacent, any size, price bars, selected so their number didn't overload the
+spreadsheet (meaning I skipped x number, picked one, skipped another x number, and so on). I tested from 1990 to December 2024, in many securities. Few securities had data over that entire span. Also, at the time the
+pattern appeared, the low price had to be above $5 (meaning no penny stocks).
+2-Tall: Target Exit, Stock Performance
+Notice how tall the 2-tall pattern is in the example in 3M stock. Such a tall pattern makes for a far-away target. If the stock reaches the target, the profits will be better than with closer targets (such as we
+see with the benchmark).
+The day after the 2-tall pattern appears, the stock breaks out upward and we buy in (using a buy stop that waits for price to reach or exceed a penny above the top of the 2-tall pattern.
+A stop loss order sits a penny below the bottom of the lower of the two price bars.
+In this example, the stock climbs far enough to trigger the limit order at the exit price.
+The following table shows the trading results using the testing method already described.
+Testing the 2-Tall in Stocks with Height ExitMetric2-Tall InUptrendUptrendBenchmark2-Tall InDowntrendDowntrendBenchmarkTrades3,4386,0183,0245,373Average profit/loss per trade$142.63$48.01$214.49$68.70Win/loss ratio42%40%46%42%Average hold time (days)56155615Winning trades1,4592,4021,3902,262Average gain of winners13%7%13%7%Average hold time of winners (days)69198120Losing trades1,9793,6161,6343,111Average loss-7%-4%-7%-4%Average hold time of losers (days)45134613
+With thousands of trades, the 2-tall pattern substantially outperforms (by about 3 to 1) the benchmark pattern. The 2-tall in a downtrend does even better, with a per-trade average profit of $214.49 versus $68.70 for
+the benchmark.
+2-Tall: Target Exit, ETF Performance
+This trade in an exchange traded fund looks similar to the prior chart in that we're dealing with tall price bars in the 2-tall pattern. The breakout is upward when the stock touches the price of the buy stop.
+In this example, the stock drops to the stop-loss order, which triggers a losing trade.
+This is the same test as the prior one except I used 94 exchange traded funds (ETFs) instead of common stocks.
+Testing the 2-Tall in ETFs with Height ExitMetric2-Tall InUptrendUptrendBenchmark2-Tall InDowntrendDowntrendBenchmarkTrades5076,6758385,631Average profit/loss per trade$179.25$48.84$(42.03)$51.31Win/loss ratio51%45%38%45%Average hold time (days)42134213Winning trades2602,9803192,548Average gain of winners7%4%8%5%Average hold time of winners (days)52176019Losing trades2473,6955193,083Average loss-4%-3%-6%-3%Average hold time of losers (days)29114213
+The results of good performance continue in ETFs, at least for the pattern in uptrends ($179.25 versus $48.84). In downtrends, you'll want to avoid trading the pattern because it loses $42.03, on average, each trade.
+Please note that the number of 2-tall trades are few compared to the benchmark. You'll find it rare that exchange traded funds make large daily price swings because they are composed of many securities. I think
+that's why the 2-tall pattern has few trades.
+2-Tall: Target Exit, Crypto Performance
+Here's another example of the 2-tall pattern, except it appears in a cryptocurrency.
+Entry happens the day after the 2-tall pattern completes with an upward breakout. A stop loss is in place to help limit losses (compared to a mental stop, held in your head). The target is twice the height of
+the 2-tall pattern added to the top of it. The currency rises far enough to trip the limit order for a tidy profit.
+Testing the 2-Tall in Cryptocurrency with Height ExitMetric2-Tall InUptrendUptrendBenchmark2-Tall InDowntrendDowntrendBenchmarkTrades582,491102,650Average profit/loss per trade$779.98$214.65$192.51$147.18Win/loss ratio67%47%50%43%Average hold time (days)257257Winning trades391,18251,140Average gain of winners15%12%12%11%Average hold time of winners (days)1661147Losing trades191,30951,510Average loss-7%-6%-8%-6%Average hold time of losers (days)156507
+Don't be excited by the huge performance of the 2-tall pattern in cryptocurrencies. Why? Because trades are few, at 58 in uptrends and only 10 in downtrends. I'd ignore the results if you want to hang
+onto your wallet, purse, or your shirt/blouse.
+The few trades wallop the benchmark, however, with the average trade gaining $779.98 versus the benchmark $214.65. I think patterns like the 2-tall are rare in crypto-land because of their height. The price bars
+in Crypto can be quite tall so expecting two of them to be twice as tall as the average is, well, a tall order. Do you see how I workedtallin there?
+-- Thomas Bulkowski
+See AlsoSmall pattern performance.Updated daily list of short patterns.2-line candlestick patternsHow did I testsmall patterns in stocks, ETFs, and cryptocurrency?These are two-bar price patterns.2-dance2-didHook reversal, uptrendHook reversal, downtrendKey reversal, uptrendKey reversal, downtrendInside DaysOutside DaysOpen-close reversal, uptrendOpen-close reversal, downtrendPipe topPipe bottomPivot point reversal uptrendPivot point reversal, downtrendUpside weekly reversalsDownside weekly reversalsSupport this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰I have flabby thighs, but fortunately my stomach covers them.

@@ -1,0 +1,32 @@
+Statistics updated 8/26/2020.
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right.
+If you click on the above link and then buy anything while at Amazon.com, the referral will help support this site.Thanks.
+-- Tom Bulkowski
+$ $ $
+Descending scallops are backward J-shaped chart patterns which occur most often in downward trends.
+Important Results
+Identification Guidelines
+Trading Tips
+Example
+See Also
+Descending ScallopScore your chart pattern forperformance by clickinghere
+Descending Scallop: Important Bull Market Results
+Overall performance rank for up/down breakouts (1 is best): 29 out of 39/12 out of 36
+Break even failure rate for up/down breakouts: 14%/18%
+Average rise/decline: 39%/16%
+Throwback/pullback rate: 67%/65%
+Percentage meeting price target for up/down breakouts: 52%/34%
+The above numbers are based on over 2,000 of perfect trades. See theglossaryfor definitions.
+Descending Scallop: Identification Guidelines
+CharacteristicDiscussionPrice trendUsually downward leading to the descending scallop but you'll see them in retraces of an uptrend, too.ShapeThe descending scallop looks like the backward letter J. Find two peaks with a rounded valley in between and the left peak higher than the right one.Breakout, confirmationA close above the top of the chart pattern (it used to be the right lip) or below the lowest valley (downward breakout) signals a breakout, confirming the pattern as a valid one.
+	The pattern breaks out downward 78% of the time.
+Descending Scallop: Trading Tips
+Consult the associated figure on the right.
+Trading TacticExplanationThe Measure RuleMeasure ruleCompute the height from the highest peak in the pattern (A) to the lowest valley (B) and then multiply it by the above 'percentage meeting price target.' Add it to the price 
+					of the right peak (upward breakouts, point C) or subtract it from the lowest valley (downward breakouts, point B) to get a target price (D).Breakout volumeDescending scallops with upward breakouts on heavy volumeoutperform.GapsTrade descending scallops with breakout daygaps.HeightTrade tall patterns with downward breakouts, short patterns with upward breakouts.StopsFor upward breakouts, place a stop below the lowest valley (B) if it's not too far away. For downward breakouts, a stop above 
+					the right peak (C) works well.ReversalDescending scallops acting as reversals of the downward price trend (that is, breakout upward after a downtrend) do best.
+Descending Scallop: Example
+Two descending scallop chart patterns appear in the figure above. The first one begins at point A and ends at B. The second begins at B and completes at C. Both scallops breakout downward 
+when price closes below the bottom of the associated chart pattern.
+-- Thomas Bulkowski

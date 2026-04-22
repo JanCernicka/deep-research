@@ -1,0 +1,3 @@
+The chart on the right shows how I tested performance in cryptocurrencies.
+I highlighted the PPRD in the red box. A buy stop placed a penny above the top of the PPRD triggers a day after the pattern ends. A stop loss placed a penny below the bottom of the pattern  
+does not trigger in this example. Rather, the currency rises far enough to sell at the target. The target is twice the height of the 2-bar pattern added to the highest price in the pattern.

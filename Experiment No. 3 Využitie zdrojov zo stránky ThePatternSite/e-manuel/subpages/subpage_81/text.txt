@@ -1,0 +1,27 @@
+My book,Swing and Day Trading,
+has a section on trading channels titled, "Trading Using Channels." You can find it starting on page 15. Be sure to bring popcorn...
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+When price trends upward or downward and fits between two parallel trendlines, the chart pattern is called a channel. Seerectangle topsorrectangle bottomsfor horizontal channels.
+Identification GuidelinesTrading TipsExampleSee AlsoUp and Down Channels
+Channel: Identification Guidelines
+CharacteristicDiscussionPrice trendThe price trend leading to the channel can be from any direction.ShapeA pipe tilted up or down, but not horizontal. Seerectangle topsorrectangle bottomsfor horizontal channels.TrendlinesThe two trendlines should be parallel or nearly so. Both should tilt upward or both should tilt downward.TouchesPrice should touch each trendline at least twice as distinct peaks or valleys.CrossingPrice should cross the pattern from trendline to trendline, nearly filling the available space.BreakoutOccurs when price closes outside the trendline boundary and can be in any direction.
+More
+Channel: Trading Tips
+I haven't studied channels for performance (statistics). My feeling is that they are a lot like rectangles. Just after you enter the perfect trade, price moves in a different direction 
+and you take a loss.
+Consult the associated figure on the right.
+Trading TacticExplanationUp ChannelDown ChannelUp sloping channelsTrade up channels from the long side. Buy when price rebounds at the bottom trendline (pointA) and hope the breakout 
+is upward (this works for tall channels). If price turns at the top trendline (B), then sell. Avoid going short in an up-sloping channel. If price pierces the 
+channel, such as it does in the figure, then sell a long position or consider going short then. For position traders, ride the channel up from the bottom and sell if 
+the breakout is downward from the channel (see theBuyandSellnotations in the figure.Down sloping channelsTrade down channels from the short side. Short when price turns down at the top trendline (pointA) and be ready to cover as 
+price nears the bottom trendline (B). Avoid going long when price is inside a down-sloping channel. For position traders, short at the 
+top of the channel (Sellin the figure), and cover when price breaks out upward from the channel (Buy).Partial riseIf you can determine that a partial rise has formed, then trade it. Expect the breakout to be downward. The link to the left provides more information.Partial declineIf you can determine that a partial decline has formed, then trade it. Expect the breakout to be upward. The link to the left provides more information.StopsIf price closes outside the channel in the adverse direction, then close out the trade and consider trading in the direction of the new trend.
+More
+Channel: Example
+The above figure shows an example of an upward price channel. Price makes a strong up move in December, and then forms a channel
+at a shallower angle than the prior ascent. That momentum loss is a warning. When price closes below the bottom of the
+channel, that is the sell signal. Price drops rapidly before beginning a slow recovery.
+-- Thomas Bulkowski
+More

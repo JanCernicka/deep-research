@@ -1,0 +1,7 @@
+I show a PPRD pattern in the figure, in the red box.
+Entry for the upward breakout (the only direction tested) uses a buy stop placed a penny above the top of the chart pattern. A stop loss order placed a penny below the bottom of the chart 
+pattern helps limit losses. The target exit (sell point) is found by computing the height of the PPRD, multiplying by two, and adding it to the top of the PPRD.
+In this example, the stock is stopped out, causing a losing trade.
+For a more detailed explanation of the method I used to test the pattern, see the
+link.
+

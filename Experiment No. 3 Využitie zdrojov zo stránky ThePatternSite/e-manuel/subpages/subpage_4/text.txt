@@ -1,0 +1,58 @@
+Initial release: 12/19/24.
+The 2-did pattern is a subset of the2-Dancepattern. While exploring the 2-dance pattern, I found thatinside days(a chart pattern) worked well, 
+so this sheet explores the combination of a 2-dance pattern and an inside day, called a 2-did.
+SummaryIntroductionIdentification, TradingTarget Exit TestingTarget Exit, Stock PerformanceTarget Exit, ETF PerformanceTarget Exit, Cryptocurrency PerformanceSee Also2-Did
+2-Did: Summary
+The most important questions with this candle pattern is does it outperform an inside day and the 2-price bar benchmark? The short answer is yes, but only in stocks (because of few trades in ETFs and cryptocurrencies).
+Let's compare the 2-did pattern to the inside day.
+Comparing 2-Did with Inside DayMetric2-Did inUptrendUptrendInside Day2-Did inDowntrendDowntrendInside DayAverage profit/loss per trade, stocks$103.39$62.43$112.40$77.46Average profit/loss per trade, ETFs$4.57$27.88$(28.90)$41.90Average profit/loss per trade, cryptocurrency$596.54*$156.42$351.89**$82.96
+Notes: * 32 trades, ** 10 trades.
+Let me explain the above results. I compared the performance of the 2-did pattern against the garden varietyinside day. The 2-did is more rare than the inside day because of the minimum 
+height restriction placed on the 2-did (50% taller than the average price bar).
+The 2-did beat the performance of the inside day in stocks. For ETFs, I think it underperforms because ETFs don't usually have two unusually tall (adjacent) days, so samples are comparably few and 
+performance suffers.
+In the crypto space, the number of trades (10 and 32) is too few to base an analysis for the 2-did. The inside day, by comparison, has more than 1,500 cryptocurrency samples. Even though the 2-did performs well, 
+don't believe the results.
+2-Did: Introduction
+The 2-did pattern has two tall (50% taller than the average height of the prior month's price bars) and adjacent price bars. The second bar is aninside day. That is, the second 
+price bar is inside the trading range of the prior price bar, like that shown in the figure.
+2-Did: Identification and Trading Guidelines
+CharacteristicDiscussionPrice trendUp or down leading to the start of the 2-did, but downtrends with upward breakouts (reversals of the downtrend) work best.ShapeTwo tall (at least 1.5 times the 1-month average price bar height) and adjacent price bars.Inside DayThe height of the second bar in the pair must be inside the prior day's high-low range. No ties allowed.TradingPlace a buy stop a penny above the top of the first price bar in the pattern, and a stop loss order a penny below the bottom of the first price bar.VehicleTrade this only in stocks but it might have value in cryptocurrencies. It will be rare in ETFs and they don't perform well there.
+2-Did: Target Exit Testing
+For finding the 2-did pattern, look at the image on the right.
+Restrictions are few on the two price bars. Each price bar in the 2-bar pattern (AB) must be more than 1.5 times the height of the average price bar measured one month (22 price bars) before the start of the 2-did pattern.
+The second price bar (B) is inside the high-low trading range of the first bar (A).
+Because I used the daily chart, I discarded any trade which showed a buy and sale on the same day. In actual trading, you might find that a trade entry
+and exit triggered on the same day, but I couldn't tell which came first, so I disallowed the condition.
+In the tests that follow, I measured only upward breakouts in bull markets. The benchmark uses the same securities as the 2-did but picks two adjacent, any size, price bars, selected so their number didn't overload the
+spreadsheet (meaning I skipped x number, picked one, skipped another x number, and so on). I tested from 1990 to December 2024, in many securities. Few securities had data over that entire span. Also, at the time the
+pattern appeared, the low price had to be above $5 (meaning no penny stocks).
+2-Did: Target Exit, Stock Performance
+This is an example of a 2-did pattern in a stock. Notice that the price bars are much taller than most others in the month before the pattern appears. The second price bar is inside the high-low range of the first 
+bar in the pattern.
+For testing, I placed a buy stop a penny above the first price bar (the taller of the two bars) and a stop loss order a penny below the first price bar. An order to sell was set by computing the height of the 
+2-did pair added to the top of it.
+In the figure, you can see the stop loss order placement and the entry price brackets the first price bar of the 2-did. The day after the pattern completed, the stock triggered the buy stop to enter the trade. 
+Price advanced up the chart and trigged the target exit.
+Let's compare performance in stocks with the 2-did pair versus the benchmark. The benchmark represents randomly selected, 2-adjacent price bars in the same stocks traded over the same period as the 2-did patterns.
+Testing the 2-Did in Stocks with Height ExitMetric2-Did InUptrendUptrendBenchmark2-Did InDowntrendDowntrendBenchmarkTrades1,8906,0181,8025,373Average profit/loss per trade$103.39$48.01$112.40$68.70Win/loss ratio41%40%42%42%Average hold time (days)40154015Winning trades7802,4027592,262Average gain of winners11%7%12%7%Average hold time of winners (days)49195820Losing trades1,1103,61610433,111Average loss-6%-4%-7%-4%Average hold time of losers (days)34133113
+In the test, I used 497 stocks with data from January 1990 to December 2024 but not all stocks covered the entire period.
+The 2-did pattern substantially outperformed the benchmark ($103.39 versus $48.01 in uptrends). Downtrends produced a higher average profit, $112.40 per trade. Because the breakout is upward, the downtrend
+2-did pattern acts as a reversal and it performs better than the continuation version (up breakout in an uptrend) of the 2-did.
+The reason for the high profit is the requirement that the 2-did pair be tall. That sets a higher target, meaning higher profit, but it's also harder to reach the target (higher percentage loss).
+2-Did: Target Exit, ETF Performance
+Pictured is a 2-did trade in ITA, which is an exchange traded fund.
+The trading rules for ETFs were the same as for stocks. I placed a stop loss order a penny below the bottom of the 2-did and a buy stop a penny above the top of it.
+The chart shows the trade opened two days after the 2-did completed with an upward breakout.
+About five weeks later, the ETF climbed far enough to reach the sale price, leaving a profitable trade behind. The exit was timely. The ETF dropped after the sale.
+Does the performance of the 2-did pattern work better in ETFs than in stocks? Let's take a look at the results in the following table.
+This is the same test as the prior one except I used 94 exchange traded funds (ETFs) instead of common stocks.
+Testing the 2-Did in ETFs with Height ExitMetric2-Did InUptrendUptrendBenchmark2-Did InDowntrendDowntrendBenchmarkTrades1836,6753885,631Average profit/loss per trade$4.57$48.84$(28.90)$51.31Win/loss ratio38%45%38%45%Average hold time (days)30133013Winning trades702,9801472,548Average gain of winners6%4%7%5%Average hold time of winners (days)27174419Losing trades1133,6952413,083Average loss-3%-3%-5%-3%Average hold time of losers (days)19112713
+Because of the identification restrictions on the 2-did pattern (tall price bars), few trades happened. The results were particularly bad for downward breakouts, substantially underperforming the
+benchmark with the average trade losing $28.90.
+Don't trade the 2-did in ETFs. You'll have a hard time finding them, anyway.
+2-Did: Target Exit, Crypto Performance
+I show the 2-did in cryptocurrency BTC-USD (bitcoin) on the daily scale.
+Trading followed the same rules as already described.
+Entry triggered almost two weeks after the 2-did completed. After a week or so of moving sideways, the currency skyrocketed and climbed far enough to reach the exit.
+However, there were too few trades in the crypto-securities I followed, so I don't show numerical results.-- Thomas BulkowskiSee AlsoSmall pattern performance.Updated daily list of short patterns.2-line candlestick patternsHow did I testsmall patterns in stocks, ETFs, and cryptocurrency?These are two-bar price patterns.2-dance2-tallHook reversal, uptrendHook reversal, downtrendKey reversal, uptrendKey reversal, downtrendInside DaysOutside DaysOpen-close reversal, uptrendOpen-close reversal, downtrendPipe topPipe bottomPivot point reversal uptrendPivot point reversal, downtrendUpside weekly reversalsDownside weekly reversalsSupport this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰I have flabby thighs, but fortunately my stomach covers them.

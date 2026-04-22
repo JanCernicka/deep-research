@@ -1,0 +1,3 @@
+The above chart shows a bullish AB=CD pattern on the daily scale. Price peaks at A at 49.82, drops to B at 45.37 and retraces to C at 49.29. The ABC retrace measures (49.29-45.37)/(49.82-45.37) or 88%, close to the 88.6% retrace from the 
+Identification Guidelines table.
+D has a low of 43.40, although the next day price makes a lower low. Does D reach the predicted measure rule target? Let's find out.The AB drop is 49.82-45.37 or 4.45. Subtracting this from C gives 44.84. So, D is below the target. In other words, the ABC move correctly predicted point D.Although the stock made a lower low the next day, it has moved higher, reluctantly it seems, to a high of 52.43 on May 1, 2018 before moving lower again.-- Thomas Bulkowski

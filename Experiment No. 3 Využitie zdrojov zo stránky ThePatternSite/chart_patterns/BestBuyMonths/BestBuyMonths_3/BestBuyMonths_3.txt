@@ -1,0 +1,4 @@
+3 / 6
+This is a chart of the Dow industrials, showing the percentage of up closes each month. The best time to buy is September because it ends the month lower most often than the other months.
+The best sell month is December, which closes higher more than 70% of the time.
+The next chart shows the Nasdaq composite.

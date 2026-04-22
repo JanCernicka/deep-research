@@ -1,0 +1,55 @@
+My book,Encyclopedia of Chart Patterns, 3rd Edition, pictured on the right, covers double bottom chart patterns extensively.
+Some of the information I share with you here.
+If you click on the above link and then buy the book (or anything) while at Amazon.com, the referral will help support this site. Thanks.
+-- Tom Bulkowski
+$ $ $
+Added trading lessons and article updated on 4/17/24.
+Overview
+Results
+Identification Guidelines
+Trading Tips
+Example
+Trading Lessons
+See Also
+Adam & Eve Double Bottoms: Overview
+Adam is a term that describes how the bottom looks, in this case, a narrow, pointed bottom, perhaps with a one-day downward spike. Eve bottoms are more rounded looking and wider. If they
+have spikes, they tend to be more numerous and shorter. Many times the difference between Adam and Eve is the width of each over their entire height. Adam bottoms tend to remain narrow but
+Eve bottoms widen over their height. When trying to decide which is which, ask yourself if the two bottoms appear different or similar. With Adam & Eve, the two should look
+different (the first bottom is narrow and the second is wide).
+Adam & Eve Double Bottoms: Bull Market Results
+Overall performance rank (1 is best): 17 out of 39Break even failure rate: 12%Average rise: 43%Throwback rate: 67%Percentage meeting price target: 69%The above numbers are based on 1,020 perfect trades. See theglossaryfor definitions.Score your chart patternfor performance
+Adam & Eve Double Bottoms: Identification Guidelines
+CharacteristicDiscussionAdam & Eve Double Bottom ConfirmationPrice trendDownward leading to the pattern.ShapeTwo distinct valleys that look different. Adam bottoms appear first and are narrow, V-shaped, sometimes with one long price spike. Eve bottoms appear after 
+	Adam and are wide and more rounded looking. Spikes that appear tend to be more numerous and shorter on Eve bottoms.PeakThe rise between bottoms should measure at least 10%, but allow variations.Tallpatterns perform better. The link discusses 
+	performance of short and tall chart patterns.Bottom priceThe price variation between bottoms is small. The two valleys should appear to bottom near the same price.SeparationThe average separation between bottoms is almost two months.ConfirmationThe double bottom confirms as a true double bottom once price closes above the peak between the two valleys. See the figure to the right. Without confirmation 
+	you do not have an Adam & Eve double bottom, just squiggles on a chart.VolumeUsually higher on formation of the left valley.
+More
+Adam & Eve Double Bottoms: Trading Tips
+A trading setup related to double bottoms and throwbacks is locatedhere.
+Trading TacticExplanationMeasure Rule for Adam & Eve Double BottomsMeasure ruleThe link to the left gives more information about the measure rule. Compute the height from the highest peak between the two 
+	bottoms (point A in the figure to the right) to the lowest valley (B) in the Adam & Eve double bottom and then multiply it by the above 'percentage meeting price target.'
+    Add the result to the breakout price (A, the highest peak in the pattern) to get the price target (C).Price reversalPrice must have something to reverse, so if the decline leading to the double bottom is small, expect a small rise.Big WLook for a double bottom with a tall left side, one with a steep decline and few or no price consolidations along the way. 
+    Expect price to return to near where the downtrend began. The link to the left discusses the Big W chart pattern.ConfirmationWait for confirmation -- price to close above the peak between the valleys. If you don't wait, there's a 48% chance that price will continue lower without confirming the double bottom.Adam & Eve Double Bottom HandleHandleSometimes price will confirm the double bottom then waffle up and down, forming a handle. When price breaks out of this region, it often moves up in a strong trend. 
+    See the chart to the right.Flat baseExpect a large rise if the double bottom appears after a long, flat base. Use the weekly scale to find the flat base -- the double bottom will look like a 
+    pothole in a road. The figure to the right shows an example.TrendsA short-term decline leading to the double bottom results in the best post breakout performance.Yearly highThe best performance comes from pattern with breakouts within a third of the yearly high. The link to the left provides 
+    performance statistics and thislinkprovides more information about buying near the yearly low.Flat BaseVolume trendA downward volume trend suggests good post breakout performance. The link to the left gives an example and shows other 
+    chart patterns that outperform after a downward volume trend.ThrowbacksThrowbacks hurt post breakout performance. The link to the left gives an explanation of a throwback and 
+    thislinkprovides performance statistics.
+More
+Adam & Eve Double Bottoms: Example
+The figure on the right shows an example of an Adam & Eve double bottom chart pattern. This is a perfect example.
+The Adam valley is pointed and narrow whereas Eve is wide and flat.
+The contrast between the two is startling enough that it will probably
+keep you awake at night wondering how such a pattern could occur.
+Confirmation, when the squiggles turn into a true Adam & Eve double bottom, occurs when price closes above
+the blue line shown in the figure. Price makes a hefty advance thereafter in this example.
+Double Bottom: Trading Lessons
+I present the information in slider format, so be sure to click the left or right arrows to view another slide.
+Lessons Summary
+Slide 1. Buy a bullish double bottom during a retrace of the primary uptrend.Slide 2. Avoid a bullish reversal in a primary downtrend.
+1 / 2This chart shows an example of a double bottom forming as part of a retrace in an uptrend. The two thick red lines show the primary trend, which is up (daily scale). From time to time, a stock will pause
+    and retrace a portion of the gain as the stock rises. In this case, the retrace formed a reversal pattern called a double bottom (DB on the chart). (Patternz found this double bottom, but it's probably better called
+    atriple bottom.)This setup, where the upward breakout from a double bottom rejoins the uptrend can lead to substantial gains (not always, of course). But it's a setup worth looking for.The next chart shows the opposite example.2 / 2In this example, price is dropping (shown by the thick red lines). A double bottom acts as a reversal of the downtrend (because price moves UP to A, confirming the double bottom as a valid reversal), 
+    but when the stock rejoins the current, the reversal collapses and the stock continues lower (to B).This is a setup that you'll want to avoid.The end.❮❯
+-- Thomas Bulkowski
+More

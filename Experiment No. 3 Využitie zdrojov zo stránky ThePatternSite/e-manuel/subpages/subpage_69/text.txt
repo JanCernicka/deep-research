@@ -1,0 +1,27 @@
+Revised 12/29/2020.
+The third edition of this bookEncyclopedia of Chart Patternshas a table in most chapters
+discussing busted pattern performance.
+$ $ $
+Links To Busted Chart Patterns
+Busted performance. A comparison to themselves and other chart patterns.
+Busted ascending trianglesBusted descending trianglesBusted double bottomsBusted double topsBusted head-and-shoulders BottomsBusted head-and-shoulders TopsBusted rectanglesBusted symmetrical trianglesBusted triple bottomsBusted triple tops
+Table of Contents
+Latest ReleasesWhat Are Busted Chart Patterns?Busted Pattern ElementsBusting a Bust?Links To Busted Chart PatternsSee Also
+Updated Releases
+December 29, 2020:Busted Performance. A comparison to themselves and other chart patterns.December 28, 2020:Busted Head-And-Shoulders BottomsDecember 28, 2020:Busted Head-And-Shoulders TopsDecember 29, 2020:Busted RectanglesDecember 28, 2020:Busted double tops
+What Are Busted Chart Patterns?
+A busted chart pattern is one in which price breaks out in one direction from a chart pattern, but moves no more than 10% before reversing and breaking out in the new direction.
+A "breakout" means a close above the top or a close below the bottom of a chart pattern. This measure is used so that all busted chart patterns can be compared on an apples-to-apples
+basis.
+The idea behind a busted chart pattern is that the move is often stronger from a failed chart pattern than from one that works. For example, in my book,Encyclopedia of Chart Patterns Second Edition,
+pictured on the right, the average rise from 286 triple bottoms in a bull market is 37%.
+The average rise from 145 failed triple tops in bull markets, is 42%.
+Why does better performance happen? I can only guess at the cause. Perhaps you have heard of the belief that the market likes to confound the most people. If everyone expects the market to
+drop, it rises instead. A triple top is supposed to break out downward, and it does. But when the drop is meager and price rises, it takes on a life of its own and soars.
+Unfortunately, like all market techniques, busted chart patterns are not perfect, meaning that they fail to perform as expected, too.
+More
+Busted Pattern ElementsAll busted chart patterns share these elements, but the benchmarks are arbitrary, set by me years ago.Price breaks out in the normal manner with price closing below the bottom (downward breakout), above the top (upward breakout), or outside of a trendline boundary
+ of a chart pattern (such as a symmetrical triangle which uses two trendlines to mark the breakout).Price continues no more than 10% in the breakout direction.Price reverses direction.Price closes on the side opposite the breakout direction. If the breakout is downward, then price busts the pattern when it closes above the top 
+of the pattern. For upward breakouts, price must close below the lowest low in the chart pattern to bust it.Examples of busted chart patterns are included in thelinks above.Busting a Bust?A chart pattern can bust multiple times. For example, price breaks out downward then soars and busts out upward, reverses and moves lower for a double bust. If it
+drops no more than 10% before shooting upward and closing above the top of the pattern, it's a triple bust. This type of up and down motion can continue for months.How often does it occur? Research using triple tops shows that single busts happen 19% of the time. Double and triple busts occur 1% of the time, each. A triple bust includes those
+busting three or more times.-- Thomas BulkowskiMoreSee AlsoBusted pattern setup.After the breakout reverses, trade the new direction.More busted chart patternsVisit the visual chart pattern index to hunt for other chart patterns.The alphabetical chart pattern index covers more topics than the visual index.What do you know about event patterns?Support this site! Clicking any of the books (below) takes you toAmazon.comIf you buy ANYTHING while there, they pay for the referral.Legal notice for paid links: "As an Amazon Associate I earn from qualifying purchases."My Stock Market BooksInvest for Two-Comma WealthChart Patterns: After the BuyEncyclopedia of Chart Pattern, 3rd EditionFundamental Analysis and Position TradingGetting Started in Chart Patterns, 2nd EditionSwing and Day TradingTrading BasicsMy NovelsBumper's StoryForesightHead's LawRemember MeCopyright© 2005-2024 by Thomas N. Bulkowski. All rights reserved.Disclaimer: You alone are responsible for your investment decisions. SeePrivacy/Disclaimerfor more information.Some pattern names are registered trademarks of their respective owners.HomeAdvertiseContactPrivacy/Disclaimer☰Chili: It's not just for breakfast anymore!

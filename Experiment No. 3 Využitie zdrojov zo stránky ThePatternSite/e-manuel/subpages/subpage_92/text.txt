@@ -1,0 +1,34 @@
+For more information on this pattern, readEncyclopedia of Chart Patterns Second Edition,
+pictured on the right, pages 844 to 854. That chapter gives a complete review of the chart pattern, including tour, identification guidelines, focus on failures, performance statistics, trading tactics, and sample trade. Below is just a sliver of the information contained in the book.
+The inverted dead-cat bounce is the name for this event pattern. Price makes a dramatic rise, 
+from 5% to 20% or more, before declining at a more leisurely rate.
+Identification Guidelines
+Trading Tips
+Example
+Other Examples
+See Also
+Inverted Dead-Cat Bounce
+Inverted Dead-Cat Bounce: Identification Guidelines
+CharacteristicDiscussionPrice riseLook for an event that causes price to jump at least 5% but it can be 20%, 50%, or even higher. Avoid those stocks with takeover rumors as they tend
+to stay high or move even higher.Higher highPrice typically moves higher the day following the event.DeclineAfter that, price tends to decline.
+More
+Inverted Dead-Cat Bounce: Trading Tips
+The following is based on
+                                    tens of thousands of samples covering both a bull and bear market. Since it uses 
+                                    averages, your results will vary. Trade it
+                                    appropriately for the situation. I have seen a number of cases in which price 
+                                    continues to climb after an event. Thus, a sale
+                                    after the initial price rise might cause you to miss a substantial upward move. 
+                                    Trade this one carefully.
+Trading TacticExplanationMeasureMeasure the close-to-close price difference from the day before the event to the event day (the day price 
+shoots upward). Then match the percentage rise with the one in the left column below.5% riseSell the day after the initial rise. Buy back in during week 2 for a rise that lasts through week 4.10% riseSell the day after the initial rise. Price trends lower thereafter.15% riseSell the day after the initial rise. Price may bottom on day 3. Buy back in and hold until week 4 when price peaks.20% riseSell the day after the initial rise. Buy back on days 3 or 11 and sell early in week 2 or week 4. Price trends downward at the end of week 4.
+More
+Inverted Dead-Cat Bounce: Example
+The above figure shows an example of an inverted dead-cat bounce event pattern. Price soars by 28%, measured close 
+to close. The company reaffirmed earnings projections for the year and said earnings would be at the high end of the
+range. A broker downgraded the stock but that did not prevent price from jumping up. Price made a new high a day later
+and then started a slide back down. Price reached a high of 15 before dropping to a low of 9.95, a decline of over 33%.
+-- Thomas Bulkowski
+More
+Inverted Dead-Cat Bounce: Other Examples
+CNO 2.0. I made 90% but it took 2 months.CNO 1.0. I made 110% in 6 days.YRC Worldwide. I made 34% in 1 day.Inverted dead-cat bounce in WIRE as trade exit.
